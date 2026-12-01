@@ -100,6 +100,12 @@
 [opnpc3,rogue] // Rogue
 @attempt_pick_pocket(npc_type);
 
+[opnpc3,curator]
+if (map_members = ^false) {
+    mes(^mes_members_thieving);
+    return;
+}
+
 [opnpc3,viking_man] @attempt_pick_viking_pocket(npc_type);
 [opnpc3,viking_man2] @attempt_pick_viking_pocket(npc_type);
 [opnpc3,viking_man3] @attempt_pick_viking_pocket(npc_type);

@@ -25,6 +25,12 @@
 [opnpc3,farmer1] // Farmer
 @attempt_pick_pocket(npc_type);
 
+[opnpc3,farmer2] // Farmer
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,farmer3] // Farmer
+@attempt_pick_pocket(npc_type);
+
 [opnpc3,guard1] // Guard
 @attempt_pick_pocket(npc_type);
 

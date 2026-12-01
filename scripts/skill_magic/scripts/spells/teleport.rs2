@@ -56,10 +56,11 @@ if (p_finduid(uid) = true) {
     if (~pre_tele_checks(coord) = false) {
         return;
     }
+
     if (afk_event = ^true) {
         ~macro_event_general_spawn(~macro_event_set_random);
-        return;
     }
+    
     // delete runes and give xp
     ~delete_spell_runes($spell_data);
     ~give_spell_xp($spell_data);
@@ -79,6 +80,7 @@ p_delay(1);
 if (inv_getobj(worn, ^wearpos_rhand) = trollromance_toboggon_waxed & inv_freespace(inv) <= 0) { // Matches OSRS behaviour
     obj_add(coord, trollromance_toboggon_waxed, 1, 1000);
 }
+
 p_delay(0);
 ~p_telejump_safe($coord);
 
@@ -95,6 +97,12 @@ if(~inzone_coord_pair_table(mortton_temple_zones, coord) = true) {
 if (~in_castlewars_game(coord) = true | ~in_castlewars_waitingroom(coord) = true) {
     return;
 }
+
+if (afk_event = ^true) {
+    ~lost_and_found_entry_point($coord);
+    return;
+}
+
 p_telejump($coord);
 cam_reset;
 anim(null, 0);
@@ -155,6 +163,10 @@ if (~inzone_coord_pair_table(random_event_mime_zones, $coord) = true) {
 }
 if (~inzone_coord_pair_table(random_event_maze_zones, $coord) = true) {
     say("I need to find the center of the maze!"); // https://www.youtube.com/watch?v=SFugJO98ap4
+    return(false);
+}
+if (~inzone_coord_pair_table(random_event_lost_and_found_zones, $coord) = true) {
+    ~mesbox("Placeholder text!");
     return(false);
 }
 if (~in_duel_arena($coord) = true) {

@@ -271,6 +271,7 @@
 [macro_evil_bob_var]
 
 [macro_transmit]
+transmit=yes
 
 [varp_532]
 

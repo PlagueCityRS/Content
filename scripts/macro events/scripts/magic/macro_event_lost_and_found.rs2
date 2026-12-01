@@ -1,0 +1,79 @@
+// https://www.youtube.com/watch?v=Pc0gLKWblPQ (aug 2008)
+// https://www.youtube.com/watch?v=BX_WYBKR-MU (june 2007)
+// https://youtu.be/UyvSgfLSOLw?t=701 (2007 WIP Build)
+
+[proc,lost_and_found_entry_point](coord $destination)
+%macro_event_target_coord = $destination;
+~randomize_appendages;
+p_teleport(0_36_74_34_11);
+cam_reset;
+anim(null, 0);
+~macro_events_set_tabs; //Was not originally in mapzone trigger I think. https://www.youtube.com/watch?v=ROQJPpb7Qrc
+mes("There has been a fault in the teleportation matrix. Please operate the odd");
+mes("appendage out to be forwarded to your destination.");
+~mesbox("There has been a fault in the teleportation matrix. Please operate the|odd appendage out to be forwarded to your destination.");
+
+// Enter map trigger: 
+[mapzone,0_36_74]
+%macro_event = ^macro_lost_and_found;
+~macro_events_set_tabs;
+@music_playbyregion(coord);
+
+[mapzoneexit,0_36_74]
+~macro_events_varps_reset;
+~initalltabs;
+
+[oploc1,lost_n_found_lever_1] @check_appendage(0);
+[oploc1,lost_n_found_lever_2] @check_appendage(1);
+[oploc1,lost_n_found_lever_3] @check_appendage(2);
+[oploc1,lost_n_found_lever_4] @check_appendage(3);
+
+[label,check_appendage](int $lever)
+if ($lever = %xplamp) {
+    @maco_lost_and_found_complete;
+}
+~randomize_appendages;
+mes("You operate the appendage to no good effect.");
+mes("The Operators of the Teleportation Matrix remind you to operate the ODD");
+mes("appendage to be forwarded to your destination.");
+~mesbox("You operate the appendage to no good effect. The Operators of the|Teleportation Matrix remind you to operate the ODD appendage to|be forwarded to your destination.");
+
+[label,maco_lost_and_found_complete]
+~player_teleport_normal(%macro_event_target_coord);
+//TODO: Give 2x runes of spell originally casted or 8-14 noted rune essence if teleporting to/from ess mine (based on macro_event_target_coord?)
+~doubleobjbox(lawrune, airrune, "Abyssal Services apologise for any inconvenience. Please|accept these runes in way of recompense.", 150);
+~objbox(cert_blankrune, "Abyssal Services apologise for any inconvenience. Please|accept these runes in way of recompense.", 200, 0, divide(^objbox_height, 4));
+
+
+[proc,randomize_appendages]
+def_int $type = random(4);
+def_int $odd_out = random(4);
+def_int $orientation = random(2);
+
+def_int $state1 = calc(($type * 2) + $orientation);
+def_int $state2 = calc($odd_out * 2);
+
+if ($type ! $odd_out) {
+    $state2 = calc($state2 + $orientation);
+} else if ($orientation = 0) {
+    $state2 = calc($state2 + 1);
+}
+
+%lost_n_found_lever_n = $state1;
+%lost_n_found_lever_e = $state1;
+%lost_n_found_lever_s = $state1;
+%lost_n_found_lever_w = $state1;
+
+%xplamp = random(4);
+switch_int (%xplamp) {
+    case 0 : %lost_n_found_lever_n = $state2;
+    case 1 : %lost_n_found_lever_e = $state2;
+    case 2 : %lost_n_found_lever_s = $state2;
+    case 3 : %lost_n_found_lever_w = $state2;
+}
+
+
+[debugproc,lnf]
+if (p_finduid(uid) = true) {
+    ~lost_and_found_entry_point(0_50_50_32_32);
+}

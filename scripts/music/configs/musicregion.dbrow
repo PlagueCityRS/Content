@@ -164,6 +164,11 @@ table=musicregion
 data=mapsquare,0_36_54_0_0
 data=musicdata,music_Gnomeball
 
+[musicregion_36_74]
+table=musicregion
+data=mapsquare,0_36_74_0_0
+data=musicdata,music_Scape_Cave
+
 [musicregion_36_153]
 table=musicregion
 data=mapsquare,0_36_153_0_0

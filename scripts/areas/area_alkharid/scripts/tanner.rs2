@@ -205,7 +205,7 @@ if ($hides_to_be_tanned = 1) {
     mes("The tanner tans your cowhide."); // osrs
 } else {
     mes("The tanner tans <tostring($hides_to_be_tanned)> cowhides for you.");
-    if ($hides > $hides_to_be_tanned) {
+    if ($hides > $total_hides) {
         mes("You have run out of cowhides."); //osrs
     }
 }
@@ -232,7 +232,7 @@ if ($hides_to_be_tanned = 1) {
     mes("The tanner tans your cowhide."); // osrs
 } else {
     mes("The tanner tans <tostring($hides_to_be_tanned)> cowhides for you.");
-    if ($hides > $hides_to_be_tanned) {
+    if ($hides > $total_hides) {
         mes("You have run out of cowhides."); //osrs
     }
 }
@@ -271,7 +271,7 @@ if (inv_total(inv, coins) < $cost & $count > $hides_to_be_tanned) {
     return;
 }
 mes($hides_to_be_tanned_message);
-if ($count > $hides_to_be_tanned) {
+if ($count > $total_snake_hides) {
     mes("You have run out of snake hides."); //osrs
 }
 
@@ -307,7 +307,7 @@ if (inv_total(inv, coins) < $cost & $count > $hides_to_be_tanned) {
     return;
 }
 mes($hides_to_be_tanned_message);
-if ($count > $hides_to_be_tanned) {
+if ($count > $total_dragon_hides) {
     mes("You have run out of <$colour> dragonhides."); //osrs
 }
 

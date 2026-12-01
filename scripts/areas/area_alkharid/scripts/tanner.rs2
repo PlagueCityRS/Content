@@ -2,9 +2,9 @@
 // need to update the werewolf tanner, and need to
 // leave the tanner in the Ranger's guild on the old setup through dialogue.
 
-[opnpc1,ellis_tanner]
+[opnpc1,_tanning]
 // Treasure Trail
-if(map_members = ^true & inv_total(inv, trail_clue_easy_simple008) = 1) {
+if(map_members = ^true & inv_total(inv, trail_clue_easy_simple008) = 1 & npc_type = ellis_tanner) {
     @trail_tanner;
 }
 ~chatnpc("<p,happy>Greetings friend. I am a manufacturer of leather.");
@@ -35,17 +35,17 @@ switch_int (~p_choice2_header("Can I buy some leather then?", 1, "Leather is rat
         ~chatplayer("<p,bored>Thanks, I'll bear it in mind.");
 }
 
-[opnpcu,ellis_tanner]
+[opnpcu,_tanning]
 switch_obj(last_useitem) {
     case cow_hide, dragonhide_green, dragonhide_blue, dragonhide_red, dragonhide_black, village_snake_hide : @tan_leather_choices;
     case leather, hard_leather, dragon_leather, dragon_leather_blue, dragon_leather_red, dragon_leather_black, village_snake_skin : ~chatnpc("<p,confused>Err... I have no use for that, I make the stuff!");
     case default : ~chatnpc("<p,confused>Er... Thanks, but no thanks!");
 }
 
-[opnpc3,ellis_tanner]
+[opnpc3,_tanning]
 @tan_leather_choices;
 
-// // https://web.archive.org/web/20040804232357/http://runehq.com/viewcityguide.php?id=00390
+// https://web.archive.org/web/20040804232357/http://runehq.com/viewcityguide.php?id=00390
 [label,tan_leather_choices]
 // https://web.archive.org/web/20060507213058/http://runescape.salmoneus.net:80/cities/images/canifistannery.jpg
 if_openmain(tanner);
@@ -88,41 +88,40 @@ if(npc_type = werewolftanner) {
     if_settext(tanner:tanning_h_price, "20 coins");
 }
 
-if (inv_total(inv, cow_hide) = 0 | inv_total(inv, coins) < 2) {
+if (inv_total(inv, cow_hide) = 0 | inv_total(inv, coins) < ^tanner_soft_leather_cost) {
     if_setcolour(tanner:tanning_a_text, ^red_rgb);
     if_setcolour(tanner:tanning_a_price, ^red_rgb);
 }
 
-if (inv_total(inv, cow_hide) = 0 | inv_total(inv, coins) < 5) {
+if (inv_total(inv, cow_hide) = 0 | inv_total(inv, coins) < ^tanner_hard_leather_cost) {
     if_setcolour(tanner:tanning_b_text, ^red_rgb);
     if_setcolour(tanner:tanning_b_price, ^red_rgb);
 }
 
-if (inv_total(inv, village_snake_hide) = 0 | inv_total(inv, coins) < 25) {
+if (inv_total(inv, village_snake_hide) = 0 | inv_total(inv, coins) < ^tanner_snakehide_cost | map_members = ^false) {
     if_setcolour(tanner:tanning_d_text, ^red_rgb);
     if_setcolour(tanner:tanning_d_price, ^red_rgb);
 }
 
-if (inv_total(inv, dragonhide_green) = 0 | inv_total(inv, coins) < 45) {
+if (inv_total(inv, dragonhide_green) = 0 | inv_total(inv, coins) < ^tanner_dragonhide_cost | map_members = ^false) {
     if_setcolour(tanner:tanning_e_text, ^red_rgb);
     if_setcolour(tanner:tanning_e_price, ^red_rgb);
 }
 
-if (inv_total(inv, dragonhide_blue) = 0 | inv_total(inv, coins) < 45) {
+if (inv_total(inv, dragonhide_blue) = 0 | inv_total(inv, coins) < ^tanner_dragonhide_cost  | map_members = ^false) {
     if_setcolour(tanner:tanning_f_text, ^red_rgb);
     if_setcolour(tanner:tanning_f_price, ^red_rgb);
 }
 
-if (inv_total(inv, dragonhide_red) = 0 | inv_total(inv, coins) < 45) {
+if (inv_total(inv, dragonhide_red) = 0 | inv_total(inv, coins) < ^tanner_dragonhide_cost  | map_members = ^false) {
     if_setcolour(tanner:tanning_g_text, ^red_rgb);
     if_setcolour(tanner:tanning_g_price, ^red_rgb);
 }
 
-if (inv_total(inv, dragonhide_black) = 0 | inv_total(inv, coins) < 45) {
+if (inv_total(inv, dragonhide_black) = 0 | inv_total(inv, coins) < ^tanner_dragonhide_cost  | map_members = ^false) {
     if_setcolour(tanner:tanning_h_text, ^red_rgb);
     if_setcolour(tanner:tanning_h_price, ^red_rgb);
 }
-
 
 [if_button,tanner:tanning_a_1] @tan_soft_leather(1);
 [if_button,tanner:tanning_a_5] @tan_soft_leather(5);
@@ -245,6 +244,7 @@ if (inv_total(inv, coins) < $cost & $hides > $hides_to_be_tanned) {
 def_int $total_snake_hides = min($count, inv_total(inv, village_snake_hide));
 def_int $cost = ^tanner_snakehide_cost;
 if(%temp = ^true) $cost = ^tanner_snakehide_cost;
+
 if ($total_snake_hides < 1) {
     mes("You don't have any snake hides to tan."); // osrs
     return;
@@ -280,8 +280,9 @@ def_int $total_dragon_hides = min($count, inv_total(inv, $dragonhide));
 def_string $colour = oc_param($dragonhide, color);
 def_int $cost = ^tanner_dragonhide_cost;
 if(%temp = ^true) $cost = ^werewolftanner_dragonhide_cost;
+
 if ($total_dragon_hides < 1) {
-    mes("You don't have any <$colour> dragonhides to tan."); // osrs
+    mes("You don't have any <lowercase(oc_name($dragonhide))>s to tan."); // osrs
     return;
 }
 

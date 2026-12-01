@@ -6,6 +6,7 @@ data=npc,man3
 data=npc,al_kharid_man
 data=npc,ardougnian_male1
 data=npc,rimmington_hengel
+data=npc,death_man_indoors1
 data=level,1
 data=experience,80
 data=stun_ticks,8

@@ -6468,6 +6468,7 @@ recol4d=15781
 recol5s=18991
 recol5d=30582
 wanderrange=0
+members=yes
 
 [dt_bandit_shopkeeper]
 vislevel=hide

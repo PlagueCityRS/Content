@@ -4125,6 +4125,8 @@ recol4s=7298
 recol4d=10368
 recol5s=32735
 recol5d=21104
+moverestrict=indoors
+members=yes
 
 [favour_hammerspike_stoutbeard]
 vislevel=hide

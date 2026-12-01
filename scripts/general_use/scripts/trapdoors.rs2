@@ -9,8 +9,9 @@
 [oploc2,trapdoor_open] 
 @close_trapdoor(trapdoor);
 
+// https://youtu.be/2uJ4OqatL24?t=14
 [oploc1,vampire_trap1]
-mes("You open the trapdoor");
+mes("You open the trapdoor.");
 sound_synth(door_open, 1, 0);
 // Temp note: dur does not need updated ? @indio
 loc_change(vampire_trap2, 500);

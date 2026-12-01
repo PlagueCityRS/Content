@@ -10,17 +10,16 @@
 @close_trapdoor(trapdoor);
 
 [oploc1,vampire_trap1]
-@open_trapdoor(vampire_trap2);
+mes("You open the trapdoor");
+sound_synth(door_open, 1, 0);
+// Temp note: dur does not need updated ? @indio
+loc_change(vampire_trap2, 500);
 
 [oploc1,vampire_trap2]
-switch_coord (loc_coord) {
-    case 0_48_50_46_44 : @climb_trapdoor(0_48_150_46_44);
-}
-@climb_trapdoor(movecoord(coord(), 0, 0, 6400));
+p_telejump(0_48_150_46_44);
 
 [oploc2,vampire_trap2]
 @close_trapdoor(vampire_trap1);
-
 
 [label,open_trapdoor](loc $trapdoor_open)
 mes("The trapdoor opens...");

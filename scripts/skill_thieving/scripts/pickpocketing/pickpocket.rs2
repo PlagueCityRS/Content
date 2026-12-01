@@ -121,6 +121,9 @@ if (map_members = ^false) {
     return;
 }
 
+[opnpc3,lost_tribe_sigmund]
+mes("Sigmund doesn't seem to have anything of value.");
+
 [opnpc3,viking_man] @attempt_pick_viking_pocket(npc_type);
 [opnpc3,viking_man2] @attempt_pick_viking_pocket(npc_type);
 [opnpc3,viking_man3] @attempt_pick_viking_pocket(npc_type);

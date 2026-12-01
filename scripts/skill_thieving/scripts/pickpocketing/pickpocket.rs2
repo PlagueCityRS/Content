@@ -40,6 +40,21 @@
 [opnpc3,guard2] // Guard
 @attempt_pick_pocket(npc_type);
 
+[opnpc3,jail_guard_1] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_2] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_3] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_4] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_5] // Guard
+@attempt_pick_pocket(npc_type);
+
 [opnpc3,warrior_woman] // Warrior woman
 @attempt_pick_pocket(npc_type);
 

@@ -17,12 +17,18 @@ def_int $duration = ~player_projectile(npc_coord, coord, uid, curse_travel, 31, 
 // osrs is 100 but 70 lines up better with our different sound synth
 spotanim_pl(curse_impact, 124, 70);
 // IncompleteProjectile(id = 109, startHeight = 31, endHeigsht = 31, delay = 61, angle = 16, distOffset = 128)	
-p_delay(4);
+p_delay(1);
 // select random coord
 def_coord $coord = enum(int, coord, essence_mine_teleports, random(enum_getoutputcount(essence_mine_teleports)));
 // select random coord at a radius of 1
 $coord = map_findsquare($coord, 0, 1, ^map_findsquare_lineofsight);
-p_telejump($coord);
+if (true = ^true) {
+    ~lost_and_found_entry_point($coord, 1);
+} else {
+    p_delay(3);
+    p_telejump($coord);
+}
+
 
 // portal
 [oploc1,blankrunestone_exit_portal]

@@ -2,7 +2,21 @@
 // https://www.youtube.com/watch?v=BX_WYBKR-MU (june 2007)
 // https://youtu.be/UyvSgfLSOLw?t=701 (2007 WIP Build)
 
-[proc,lost_and_found_entry_point](coord $destination)
+[proc,lost_and_found_entry_point](coord $destination, int $tele_type)
+if_close;
+p_stopaction;
+~tele_checks;
+
+if ($tele_type = 0) {
+    sound_synth(teleport_all, 1, 0);
+    anim(human_castteleport, 0);
+    spotanim_pl(teleport_casting, 92, 0);
+} else if ($tele_type = 1) {
+    
+}
+
+
+p_delay(1);
 %macro_event_target_coord = $destination;
 ~randomize_appendages;
 p_teleport(0_36_74_34_11);
@@ -75,5 +89,5 @@ switch_int (%xplamp) {
 
 [debugproc,lnf]
 if (p_finduid(uid) = true) {
-    ~lost_and_found_entry_point(0_50_50_32_32);
+    ~lost_and_found_entry_point(0_50_50_32_32, 0);
 }

@@ -57,8 +57,8 @@ if (p_finduid(uid) = true) {
         return;
     }
 
-    if (afk_event = ^true) {
-        ~macro_event_general_spawn(~macro_event_set_random);
+    if (true = ^true) {
+        @macro_randomteleport(map_findsquare(db_getfield($spell_data, magic_spell_table:tele_coord, 0), 0, 2, ^map_findsquare_lineofwalk), 0);
     }
     
     // delete runes and give xp
@@ -95,11 +95,6 @@ if(~inzone_coord_pair_table(mortton_temple_zones, coord) = true) {
 }
 
 if (~in_castlewars_game(coord) = true | ~in_castlewars_waitingroom(coord) = true) {
-    return;
-}
-
-if (afk_event = ^true) {
-    ~lost_and_found_entry_point($coord);
     return;
 }
 
@@ -184,3 +179,4 @@ if(inv_total(inv, thanainabarrel) > 0) {
     return (true);
 }
 return(true);
+

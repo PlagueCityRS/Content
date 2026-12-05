@@ -48849,22 +48849,6 @@ active=no
 model=loc_8694
 active=no
 
-[farmdoor]
-name=Door
-desc=The door is closed.
-model=loc_8695
-active=yes
-op1=Open
-raiseobject=no
-
-[farmdooropen]
-name=Door
-desc=The door is open.
-model=loc_8695
-active=yes
-op1=Close
-raiseobject=no
-
 [farm_cookingshelf]
 model=walldecor_cookingshelf
 recol1s=6240
@@ -48882,13 +48866,6 @@ name=Sink
 desc=After working with livestock, why not wash your hands?
 model=loc_8699
 length=2
-blockrange=no
-
-[farm_table]
-name=Table
-desc=For putting things on.
-model=loc_8700
-width=2
 blockrange=no
 
 [farm_table_meat]
@@ -49044,19 +49021,6 @@ recol6d=12581
 sharelight=yes
 active=no
 mirror=yes
-
-[farm_fireplace]
-name=Fireplace
-desc=A grand old fireplace.
-model=furniture_grandfireplace
-recol1s=31457
-recol1d=15653
-recol2s=27201
-recol2d=14596
-recol3s=26209
-recol3d=13539
-length=3
-anim=grandfireplace
 
 [hay_bale]
 name=Hay Bale

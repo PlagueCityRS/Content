@@ -15265,6 +15265,7 @@ param=shop_delta,1
 param=shop_title,Sarah's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [farming_shopkeeper_2]
 name=Vanessa
@@ -15299,6 +15300,7 @@ param=shop_delta,1
 param=shop_title,Vanessa's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [farming_shopkeeper_3]
 name=Richard
@@ -15334,6 +15336,7 @@ param=shop_delta,1
 param=shop_title,Richard's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [farming_shopkeeper_4]
 name=Alice
@@ -15367,6 +15370,7 @@ param=shop_delta,1
 param=shop_title,Alice's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [macro_combilock_pirate]
 name=Capt' Arnav
@@ -15460,7 +15464,25 @@ recol2s=21104
 recol2d=15717
 recol3s=15855
 recol3d=13603
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_chicken_dark_brown]
 name=Chicken
@@ -15481,7 +15503,25 @@ recol3s=15855
 recol3d=10466
 recol4s=31201
 recol4d=28257
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_chicken_tan]
 name=Chicken
@@ -15502,7 +15542,25 @@ recol3s=15855
 recol3d=16806
 recol4s=31201
 recol4d=28257
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_pig_1]
 vislevel=hide

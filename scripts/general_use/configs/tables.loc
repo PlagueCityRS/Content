@@ -304,3 +304,11 @@ model=cave_loc_2791
 width=2
 active=yes
 category=usable_table
+
+[farm_table]
+name=Table
+desc=For putting things on.
+model=loc_8700
+width=2
+blockrange=no
+category=usable_table

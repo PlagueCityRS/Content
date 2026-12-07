@@ -16081,31 +16081,6 @@ iop2=Wear
 manwear=obj_5521_manwear,0
 womanwear=obj_5521_womanwear,0
 
-[tiara_mould]
-name=Tiara mould
-desc=A mould for tiaras.
-model=obj_5523
-2dzoom=700
-2dyan=1024
-2dxan=400
-cost=100
-
-[tiara]
-name=Tiara
-desc=Makes me feel like a Princess.
-model=obj_5525
-iop2=Wear
-wearpos=hat
-weight=1kg
-2dyof=-25
-2dzoom=480
-2dxan=232
-manwear=obj_5525_manwear,0
-womanwear=obj_5525_womanwear,0
-manhead=obj_5525_manhead
-womanhead=obj_5525_manhead
-cost=100
-
 [roguesden_body]
 name=Rogue top
 desc=Black banded leather armour, a rogue's dream!

@@ -4402,46 +4402,6 @@ ambient=40
 blockwalk=no
 blockrange=no
 
-[loc_5551]
-name=Willow
-desc=A droopy tree.
-model=loc_5551
-width=2
-length=2
-mapscene=3
-op1=Chop down
-op3=hidden
-
-[loc_5552]
-name=Willow
-desc=These trees are found near water.
-model=loc_5551
-width=2
-length=2
-mirror=yes
-mapscene=3
-op1=Chop down
-op3=hidden
-
-[loc_5553]
-name=Willow
-desc=These trees are found near water.
-model=loc_5553
-width=2
-length=2
-mapscene=3
-op1=Chop down
-op3=hidden
-
-[willow_tree2or3or4_stump]
-name=Tree Stump
-desc=This is what is left of a willow tree.
-model=loc_5554
-width=2
-length=2
-mapscene=3
-op3=hidden
-
 [hanging_tapestry1]
 name=Hanging tapestry
 desc=I don't know art, but I like it!
@@ -4638,19 +4598,6 @@ model=loc_5353
 length=2
 width=2
 
-[log_withaxe]
-name=Logs
-desc=Someone's been chopping logs.
-model=loc_5581
-recol1s=15855
-recol1d=8354
-op1=Take-axe
-
-[log_withoutaxe]
-name=Logs
-desc=Someone's been chopping logs.
-model=loc_5582
-
 [wheat_tall]
 name=Wheat
 desc=Baby bread.
@@ -4663,6 +4610,7 @@ ambient=10
 op2=Pick
 blockwalk=no
 blockrange=no
+category=wheat
 
 [wheat_small]
 name=Wheat
@@ -4677,6 +4625,7 @@ resizez=100
 offsetx=20
 blockwalk=no
 blockrange=no
+category=wheat
 
 [wheat_smallest]
 name=Wheat
@@ -4691,6 +4640,7 @@ resizez=100
 offsetx=30
 blockwalk=no
 blockrange=no
+category=wheat
 
 [dugupsoil1_light_no_glow]
 model=floor_dugupsoil1
@@ -17673,6 +17623,8 @@ model=loc_7049
 op1=Open
 active=yes
 blockrange=no
+category=gate_main_closed
+param=next_loc_stage,farming_openfencegate_l
 
 [farming_fencegate_r]
 name=Gate
@@ -17682,6 +17634,8 @@ mirror=yes
 op1=Open
 active=yes
 blockrange=no
+category=gate_outer_closed
+param=next_loc_stage,farming_openfencegate_r
 
 [farming_openfencegate_l]
 name=Gate
@@ -17690,6 +17644,8 @@ model=loc_7049
 op1=Close
 active=yes
 blockrange=no
+category=gate_main_open
+param=next_loc_stage,farming_fencegate_l
 
 [farming_openfencegate_r]
 name=Gate
@@ -17698,6 +17654,8 @@ model=loc_7049
 mirror=yes
 op1=Close
 blockrange=no
+category=gate_outer_open
+param=next_loc_stage,farming_fencegate_r
 
 [seed_stall]
 name=Seed Stall
@@ -21741,42 +21699,6 @@ resizey=150
 resizex=150
 mapscene=5
 
-[willow_tree_stump_new]
-name=Tree Stump
-desc=This is what is left of a willow tree.
-model=loc_7399
-width=2
-length=2
-mapscene=3
-op3=hidden
-
-[maple_tree_stump_new]
-name=Tree Stump
-desc=This is what is left of a maple tree.
-model=loc_7400
-width=2
-length=2
-mapscene=3
-op3=hidden
-
-[magic_tree_stump_new]
-name=Tree Stump
-desc=This is what is left of a magic tree.
-model=loc_7401
-width=2
-length=2
-mapscene=3
-op3=hidden
-
-[yew_tree_stump_new]
-name=Tree Stump
-desc=This is what is left of a yew tree.
-model=loc_7402
-width=3
-length=3
-mapscene=3
-op3=hidden
-
 [farming_applebarrel_empty]
 name=Apple Barrel
 desc=An empty barrel.
@@ -23540,6 +23462,7 @@ length=2
 hillskew=yes
 op1=Climb-over
 blockrange=no
+category=stile
 
 [farming_fermenting_vat]
 name=Fermenting Vat
@@ -48926,22 +48849,6 @@ active=no
 model=loc_8694
 active=no
 
-[farmdoor]
-name=Door
-desc=The door is closed.
-model=loc_8695
-active=yes
-op1=Open
-raiseobject=no
-
-[farmdooropen]
-name=Door
-desc=The door is open.
-model=loc_8695
-active=yes
-op1=Close
-raiseobject=no
-
 [farm_cookingshelf]
 model=walldecor_cookingshelf
 recol1s=6240
@@ -48959,13 +48866,6 @@ name=Sink
 desc=After working with livestock, why not wash your hands?
 model=loc_8699
 length=2
-blockrange=no
-
-[farm_table]
-name=Table
-desc=For putting things on.
-model=loc_8700
-width=2
 blockrange=no
 
 [farm_table_meat]
@@ -49121,19 +49021,6 @@ recol6d=12581
 sharelight=yes
 active=no
 mirror=yes
-
-[farm_fireplace]
-name=Fireplace
-desc=A grand old fireplace.
-model=furniture_grandfireplace
-recol1s=31457
-recol1d=15653
-recol2s=27201
-recol2d=14596
-recol3s=26209
-recol3d=13539
-length=3
-anim=grandfireplace
 
 [hay_bale]
 name=Hay Bale
@@ -52413,44 +52300,6 @@ model=loc_9033
 hillskew=yes
 blockrange=no
 
-[mahoganytree]
-name=Mahogany
-desc=A beautiful old mahogany tree.
-model=loc_9034
-recol1s=5218
-recol1d=3136
-width=3
-length=3
-op1=Chop down
-op3=hidden
-mapscene=1
-
-[mahogany_stump]
-name=Tree stump
-desc=This once was a beautiful tree.
-model=loc_9035
-recol1s=5218
-recol1d=3136
-width=3
-length=3
-
-[teaktree]
-name=Teak
-desc=A beautiful old teak tree.
-model=loc_9036
-recol1s=5218
-recol1d=12576
-mapscene=1
-op1=Chop down
-op3=hidden
-
-[teak_stump]
-name=Tree stump
-desc=This tree has been cut down.
-model=loc_9037
-recol1s=5218
-recol1d=12576
-
 [tbwcu_bamboo_door_l]
 name=Hardwood Grove Doors
 desc=A set of large, sturdy wooden doors.
@@ -54781,17 +54630,6 @@ forcedecor=yes
 active=yes
 op1=Jump-over
 
-[loc_9295]
-name=Obstacle pipe
-desc=A pipe I can squeeze through.
-model=outdoorfurniture_obstical_doublepipe_foranim
-retex1s=wall
-retex1d=mossybricks
-recol2s=6342
-recol2d=5248
-op1=Squeeze-through
-width=2
-
 [loc_9296]
 name=Rocks
 desc=A rocky outcrop.
@@ -54817,25 +54655,6 @@ recol1s=12580
 recol1d=7329
 hillskew=yes
 forcedecor=yes
-
-[loc_9299]
-name=Fence
-desc=Ornate railing.
-model=loc_9299
-sharelight=yes
-hillskew=yes
-active=yes
-op1=Squeeze-through
-
-[lumbridge_sc_fencejump]
-name=Fence
-desc=Wooden fencing.
-model=loc_9300
-sharelight=yes
-hillskew=yes
-blockrange=no
-op1=Jump-over
-active=yes
 
 [yanille_castlewall_sc]
 name=Castle wall
@@ -54943,36 +54762,6 @@ occlude=yes
 op1=Climb-into
 active=yes
 
-[falador_sc_castlewall_north]
-name=Underwall tunnel
-desc=A tunnel leading under the wall.
-model=loc_9301
-sharelight=yes
-wallwidth=32
-occlude=yes
-op1=Climb-into
-active=yes
-
-[varrock_sc_tunnel_west]
-name=Underwall tunnel
-desc=An underwall tunnel.
-model=loc_9302
-sharelight=yes
-wallwidth=32
-occlude=yes
-op1=Climb-into
-active=yes
-
-[varrock_sc_tunnel_east]
-name=Underwall tunnel
-desc=An underwall tunnel.
-model=loc_9302
-sharelight=yes
-wallwidth=32
-occlude=yes
-op1=Climb-into
-active=yes
-
 [loc_9313]
 name=Odd markings
 desc=Looks suspicious.
@@ -54995,18 +54784,6 @@ offsetx=64
 offsety=0
 offsety=0
 op1=Squeeze-past
-
-[lumbridge_sc_stepstone]
-name=Stepping stone
-desc=I can jump from this stepping stone.
-model=floor_steppingstone
-op1=Jump-from
-active=yes
-forcedecor=yes
-offsetx=10
-offsety=0
-offsetz=10
-op1=Jump-onto
 
 [loc_9316]
 name=Rocks
@@ -55090,15 +54867,6 @@ sharelight=yes
 forcedecor=yes
 op1=Walk-across
 
-[loc_9325]
-name=Crevice
-desc=Just another crack in the wall.
-model=cavern_loc_1418
-sharelight=yes
-hillskew=yes
-active=yes
-op1=Squeeze-through
-
 [loc_9326]
 name=Strange floor
 desc=Funny looking holes that don't look too inviting.
@@ -55149,23 +54917,6 @@ active=yes
 sharelight=yes
 forcedecor=yes
 op1=Walk-across
-
-[alkharid_mine_sc_top]
-name=Rocks
-desc=A rocky outcrop.
-model=loc_9296
-hillskew=yes
-active=yes
-op1=Climb
-
-[alkharid_mine_sc_bottom]
-name=Rocks
-desc=A rocky outcrop.
-model=loc_9298
-hillskew=yes
-forcedecor=yes
-active=yes
-op1=Climb
 
 [alkharid_mine_sc_top_falloff]
 model=loc_9298

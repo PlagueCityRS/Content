@@ -191,6 +191,8 @@
 [rcu_pouch_degradation_giant]
 
 [abyssal_warp]
+transmit=yes
+scope=perm
 
 [abyssal_miniquest]
 

@@ -31689,102 +31689,6 @@ recol6d=28497
 maxrange=30
 wanderrange=15
 
-[skeletal_wyvern1]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3068i2
-model3=npc_3068i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern2]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3069
-model2=npc_3069i2
-model3=npc_3069i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern3]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3068i2
-model3=npc_3070
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern4]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3071
-model3=npc_3069i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
 [icegiant_low_wanderrange]
 size=2
 walkanim=giant_walk
@@ -31800,6 +31704,26 @@ recol1d=22431
 // Accurate to RS3
 wanderrange=3
 wanderrange=5
+attack=40
+defence=40
+strength=40
+hitpoints=70
+huntrange=2
+respawnrate=60
+huntmode=cowardly
+param=attackrate,5
+param=attackbonus,29
+param=strengthbonus,31
+param=slashdefence,3
+param=crushdefence,2
+param=damagetype,^slash_style
+param=attack_anim,giant_attack
+param=defend_anim,giant_block
+param=death_anim,giant_death
+param=attack_sound,giant_attack
+param=defend_sound,giant_hit
+param=death_sound,giant_death
+param=death_drop,big_bones
 param=slayer_category,^slayer_icegiant
 
 [icewarrior_low_wanderrange]
@@ -31828,9 +31752,29 @@ recol5s=3171
 recol5d=9023
 recol6s=6342
 recol6d=9023
+category=ice_warrior
 // Accurate to RS3
 wanderrange=3
 wanderrange=5
+attack=47
+defence=47
+strength=47
+hitpoints=59
+huntrange=5
+respawnrate=60
+huntmode=cowardly
+param=stabdefence,30
+param=slashdefence,40
+param=crushdefence,20
+param=magicdefence,10
+param=rangedefence,30
+param=damagetype,^slash_style
+param=attack_anim,human_sword_transslash
+param=defend_anim,human_sword_transdef
+param=death_anim,human_transdeath
+param=attack_sound,hacksword_slash
+param=defend_sound,ice_warrior_hit
+param=death_sound,ice_warrior_death
 param=slayer_category,^slayer_icewarrior
 
 [devious_monk_hooded]

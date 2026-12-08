@@ -23120,14 +23120,6 @@ multiloc=62,vat_cider_mature
 multiloc=64,vat_bad_ale
 multiloc=65,vat_bad_cider
 
-[farming_counter]
-name=Counter
-desc=Items are for sale here.
-model=loc_7496
-width=2
-blockrange=no
-ambient=15
-
 [farming_counter_mory]
 name=Counter
 desc=Items are for sale here.
@@ -48860,13 +48852,6 @@ model=walldecor_cookingutensils
 recol1s=6241
 recol1d=14695
 ambient=50
-
-[farm_sink]
-name=Sink
-desc=After working with livestock, why not wash your hands?
-model=loc_8699
-length=2
-blockrange=no
 
 [farm_table_meat]
 name=Table

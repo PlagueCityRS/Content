@@ -180,3 +180,5 @@ data=talisman,death_talisman
 data=altar_coord,0_50_50_21_18
 data=enter_coord,0_50_50_21_18,0,2,0
 data=exit_coord,0_50_50_21_18,0,2,0
+data=tiara_experience,500
+data=tiara,tiara_death

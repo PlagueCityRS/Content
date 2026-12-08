@@ -3837,6 +3837,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=300
 maxrange=310
+members=yes
 
 [wilderness_capeseller_2]
 name=Ian
@@ -3861,6 +3862,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=17767
+members=yes
 
 [wilderness_capeseller_3]
 name=Larry
@@ -3884,6 +3886,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=5
 maxrange=5
+members=yes
 
 [wilderness_capeseller_4]
 name=Darren
@@ -3906,6 +3909,7 @@ head1=chat_male_head_mediumhair
 head2=chat_male_jaw_goaty
 recol1s=14801
 recol1d=21107
+members=yes
 
 [wilderness_capeseller_5]
 name=Edward
@@ -3930,6 +3934,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=14626
+members=yes
 
 [wilderness_capeseller_6]
 name=Richard
@@ -3955,6 +3960,7 @@ recol1d=21107
 recol2s=24075
 recol2d=14626
 wanderrange=3
+members=yes
 
 [wilderness_capeseller_7]
 name=Neil
@@ -3979,6 +3985,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=18856
+members=yes
 
 [wilderness_capeseller_8]
 name=Edmond
@@ -4002,6 +4009,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=300
 maxrange=310
+members=yes
 
 [wilderness_capeseller_9]
 name=Simon
@@ -4024,6 +4032,7 @@ head1=chat_male_head_mediumhair
 head2=chat_male_jaw_long
 recol1s=14801
 recol1d=21107
+members=yes
 
 [wilderness_capeseller_10]
 name=Sam
@@ -4046,6 +4055,7 @@ head1=chat_male_head_otherhelmetopen
 head2=chat_male_jaw_long
 recol1s=14801
 recol1d=21107
+members=yes
 
 [mm_lumdo_final_battle]
 name=Lumdo

@@ -64,27 +64,38 @@ if (p_finduid(uid) = true) {
     }
 
     if ($obj = tiara_air) {
-        ~rc_tiara_setvar(0);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_air, 0);
     } else if ($obj = tiara_mind) {
-        ~rc_tiara_setvar(1);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_mind, 1);
     } else if ($obj = tiara_water) {
-        ~rc_tiara_setvar(2);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_water, 2);
     } else if ($obj = tiara_earth) {
-        ~rc_tiara_setvar(3);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_earth, 3);
     } else if ($obj = tiara_fire) {
-        ~rc_tiara_setvar(4);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_fire, 4);
     } else if ($obj = tiara_body) {
-        ~rc_tiara_setvar(5);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_body, 5);
     } else if ($obj = tiara_cosmic) {
-        ~rc_tiara_setvar(6);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_cosmic, 6);
     } else if ($obj = tiara_law) {
-        ~rc_tiara_setvar(7);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_law, 7);
     } else if ($obj = tiara_nature) {
-        ~rc_tiara_setvar(8);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_nature, 8);
     } else if ($obj = tiara_chaos) {
-        ~rc_tiara_setvar(9);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_chaos, 9);
     } else if ($obj = tiara_death) {
-        ~rc_tiara_setvar(10);
+        ~rc_tiara_setvar_reset;
+        %abyssal_warp = setbit(%rc_no_tally_required_death, 10);
     }
 
     ~update_all($previous);

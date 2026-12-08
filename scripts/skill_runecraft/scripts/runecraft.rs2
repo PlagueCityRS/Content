@@ -238,9 +238,6 @@ if ($last = tiara & inv_total(inv, $talisman) > 0) {
 }
 stat_advance(runecraft, db_getfield($data, runecraft_table:tiara_experience, 0));
 mes("You bind the power of the talisman into your Tiara.");
-[proc,rc_tiara_setvar](int $bit)(int)
-~rc_tiara_setvar_reset;
-%abyssal_warp = setbit(%abyssal_warp, $bit);
 
 [proc,rc_tiara_setvar_reset]
 %abyssal_warp = null;

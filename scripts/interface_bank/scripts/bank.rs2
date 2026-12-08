@@ -9,10 +9,10 @@ if(%bankinsert = 1) {
 } else {
     inv_movetoslot(bank, bank, last_slot, last_targetslot);
 }
-[if_button,bank_main:com_94] %bankcert = 0;
-[if_button,bank_main:com_93] %bankcert = 1;
-[if_button,bank_main:com_99] %bankinsert = 0;
-[if_button,bank_main:com_100] %bankinsert = 1;
+[if_button,bank_main:com_93] %bankcert = 0;
+[if_button,bank_main:com_92] %bankcert = 1;
+[if_button,bank_main:com_98] %bankinsert = 0;
+[if_button,bank_main:com_99] %bankinsert = 1;
 [if_close,bank_main] @closebank;
 
 [label,openbank]

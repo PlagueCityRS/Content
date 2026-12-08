@@ -404,7 +404,7 @@ members=yes
 cost=100
 tradeable=no
 
-[cert_tiara_law]
+[broken_tiara]
 name=Broken tiara
 recol1s=2340
 recol1d=25073

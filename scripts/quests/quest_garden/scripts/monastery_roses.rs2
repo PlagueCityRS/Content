@@ -1,0 +1,14 @@
+[oploc1,garden_roses_pink]
+@attempt_take_seed;
+
+[oploc1,garden_roses_red]
+@attempt_take_seed;
+
+[oploc1,garden_roses_white]
+@attempt_take_seed;
+
+[label,attempt_take_seed]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}

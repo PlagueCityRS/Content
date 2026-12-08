@@ -20642,39 +20642,6 @@ recol6d=18957
 wanderrange=3
 maxrange=5
 
-[queen_ellamaria]
-name=Ellamaria
-desc=Queen Ellamaria of Varrock.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=garden_queen_ready
-vislevel=hide
-op1=Talk-to
-alwaysontop=yes
-model1=npc_2581
-model2=woman_head_longhair
-model3=obj_6184_womanwear
-model4=woman_torsoextra_cloak
-model5=obj_6184_womanwear2
-model6=woman_hands_basic
-model7=npc_2581i2
-model8=woman_feet_basic
-head1=chat_female_head_longhair
-head2=npc_2581_head
-recol1s=25537
-recol1d=20513
-recol2s=14724
-recol2d=2310
-recol3s=2340
-recol3d=2310
-recol4s=8320
-recol4d=29380
-recol5s=28609
-recol5d=29380
-recol6s=14801
-recol6d=29380
-wanderrange=3
-maxrange=5
-
 [garden_trolley_saradomin]
 name=Trolley
 desc=This statue of Saradomin has been 'borrowed' for a while.
@@ -20806,28 +20773,6 @@ recol5s=15855
 recol5d=8354
 wanderrange=0
 maxrange=0
-
-[brother_althric]
-name=Brother Althric
-desc=A holy man.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=human_ready
-op1=Talk-to
-alwaysontop=yes
-vislevel=hide
-model1=man_head_bald
-model2=man_feet_basic
-model3=man_jaw_none
-model4=man_torso_basic
-model5=man_arms_longsleeves
-model6=man_hands_basic
-model7=man_legs_robe_narrow
-head1=chat_male_head_bald
-recol1s=2340
-recol1d=13539
-recol2s=14724
-recol2d=13539
-wanderrange=0
 
 [garden_cutscene_aggressor]
 name=PKMaster0036

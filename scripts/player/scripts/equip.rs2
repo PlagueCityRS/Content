@@ -64,37 +64,26 @@ if (p_finduid(uid) = true) {
     }
 
     if ($obj = tiara_air) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_air, 0);
     } else if ($obj = tiara_mind) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_mind, 1);
     } else if ($obj = tiara_water) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_water, 2);
     } else if ($obj = tiara_earth) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_earth, 3);
     } else if ($obj = tiara_fire) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_fire, 4);
     } else if ($obj = tiara_body) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_body, 5);
     } else if ($obj = tiara_cosmic) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_cosmic, 6);
     } else if ($obj = tiara_law) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_law, 7);
     } else if ($obj = tiara_nature) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_nature, 8);
     } else if ($obj = tiara_chaos) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_chaos, 9);
     } else if ($obj = tiara_death) {
-        ~rc_tiara_setvar_reset;
         %abyssal_warp = setbit(%rc_no_tally_required_death, 10);
     }
 
@@ -123,11 +112,6 @@ if (p_finduid(uid) = true) {
     }
     inv_moveitem(worn, inv, $obj, sub($count, $overflow));
     ~unequip_effect($obj, ^true);
-
-    if ($obj = tiara_air | $obj = tiara_mind | $obj = tiara_water | $obj = tiara_body | $obj = tiara_earth | $obj = tiara_fire | $obj = tiara_cosmic | $obj = tiara_nature | $obj = tiara_chaos | $obj = tiara_law | $obj = tiara_death) {
-        ~rc_tiara_setvar_reset;
-    }
-
 }
 
 [proc,unequip_effect](obj $obj, int $update_all)
@@ -150,6 +134,39 @@ if($obj = trollromance_toboggon_waxed) {
 }
 if($obj = mm_sigil) {
     cleartimer(teleport_mm_sigil);
+}
+if ($obj = tiara_air) {
+    %rc_no_tally_required_air = 0;
+}
+if ($obj = tiara_mind) {
+    %rc_no_tally_required_mind = 0;
+}
+if ($obj = tiara_water) {
+    %rc_no_tally_required_water = 0;
+}
+if ($obj = tiara_body) {
+    %rc_no_tally_required_body = 0;
+}
+if ($obj = tiara_earth) {
+    %rc_no_tally_required_earth = 0;
+}
+if ($obj = tiara_fire) {
+    %rc_no_tally_required_fire = 0;
+}
+if ($obj = tiara_cosmic) {
+    %rc_no_tally_required_cosmic = 0;
+}
+if ($obj = tiara_nature) {
+    %rc_no_tally_required_nature = 0;
+}
+if ($obj = tiara_chaos) {
+    %rc_no_tally_required_chaos = 0;
+}
+if ($obj = tiara_law) {
+    %rc_no_tally_required_law = 0;
+}
+if ($obj = tiara_death) {
+    %rc_no_tally_required_death = 0;
 }
 if($update_all = ^true) ~update_all($obj);
 if ($obj = castlewars_saradomin_banner | $obj = castlewars_zamorak_banner) {

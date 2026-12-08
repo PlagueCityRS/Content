@@ -238,19 +238,3 @@ if ($last = tiara & inv_total(inv, $talisman) > 0) {
 }
 stat_advance(runecraft, db_getfield($data, runecraft_table:tiara_experience, 0));
 mes("You bind the power of the talisman into your Tiara.");
-
-[proc,rc_tiara_setvar_reset]
-%abyssal_warp = null;
-%rc_no_tally_required_air = null;
-%rc_no_tally_required_blood = null;
-%rc_no_tally_required_body = null;
-%rc_no_tally_required_chaos = null;
-%rc_no_tally_required_cosmic = null;
-%rc_no_tally_required_death = null;
-%rc_no_tally_required_earth = null;
-%rc_no_tally_required_fire = null;
-%rc_no_tally_required_law = null;
-%rc_no_tally_required_mind = null;
-%rc_no_tally_required_nature = null;
-%rc_no_tally_required_soul = null;
-%rc_no_tally_required_water = null;

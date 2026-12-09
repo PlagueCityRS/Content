@@ -4826,34 +4826,6 @@ vislevel=hide
 model1=npc_1833
 wanderrange=10
 
-[swamp_candle_guy]
-vislevel=hide
-name=Candle seller
-desc=Has an odd smell about him.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=human_ready
-op1=Talk-to
-model1=man_head_dredlocks
-model2=man_jaw_long
-model3=man_torso_apronfat
-model4=man_arms_buff
-model5=man_hands_basic
-model6=man_legs_turnups
-model7=man_feet_boots
-head1=chat_male_head_mediumhair
-head2=chat_male_jaw_goaty
-recol1s=6273
-recol1d=4128
-recol2s=14801
-recol2d=24075
-recol3s=14724
-recol3d=21173
-recol4s=2340
-recol4d=2114
-recol5s=7298
-recol5d=2114
-wanderrange=2
-
 [easter05_bunny]
 name=Easter Bunny
 desc=Cute and friendly.

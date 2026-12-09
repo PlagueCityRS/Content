@@ -1,0 +1,11 @@
+[oploc1,goblin_cave_entrance]
+@goblin_cave;
+
+[oplocu,goblin_cave_entrance]
+@goblin_cave;
+
+[label,goblin_cave]
+if (map_members = ^false) {
+        mes(^mes_members_feature);
+        return;
+    }

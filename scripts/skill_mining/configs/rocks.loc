@@ -378,8 +378,7 @@ ambient=10
 ambient=20
 category=mining_rock_normal
 param=next_loc_stage_mining,blurite_rock_empty
-param=macro_gas,macro_bluriterock
-// missing proper macro. uses old rock model.
+// macro removed due to missing updated model.
 
 [bluriterock2]
 name=Rocks
@@ -398,8 +397,7 @@ ambient=10
 ambient=20
 category=mining_rock_normal
 param=next_loc_stage_mining,blurite_rock_empty2
-param=macro_gas,macro_bluriterock
-// missing proper macro. uses old rock model.
+// macro removed due to missing updated model.
 
 [bluriterock3]
 name=Rocks
@@ -418,8 +416,7 @@ ambient=10
 ambient=20
 category=mining_rock_normal
 param=next_loc_stage_mining,blurite_rock_empty3
-param=macro_gas,macro_bluriterock
-// missing proper macro. uses old rock model.
+// macro removed due to missing updated model.
 
 [blurite_rock_empty]
 name=Rocks
@@ -488,7 +485,6 @@ recol1s=6342
 recol1d=15407
 param=next_loc_stage_mining,rocks2
 param=macro_gas,macro_gemrock
-
 
 [macro_copperrock1]
 name=Rocks

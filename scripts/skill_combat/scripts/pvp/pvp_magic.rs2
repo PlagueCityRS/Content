@@ -47,6 +47,14 @@ if (p_finduid(uid) = true) {
     }
 }
 
+// These checks run on target clicks; selecting the spell alone stays silent.
+[opplayert,magic:com_448]
+if (~check_members_world = false) return;
+[applayert,magic:com_448]
+if (~check_members_world = false) return;
+[opplayert,magic:teleport_block]
+if (~check_members_world = false) return;
+
 [proc,pvp_default_spell](int $spell)
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~pvp_combat_spell_checks($spell_data) = false) {

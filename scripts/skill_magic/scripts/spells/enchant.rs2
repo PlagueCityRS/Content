@@ -3,6 +3,10 @@
 [opheldt,magic:enchant_lvl3]@magic_spell_enchant(^enchant_lvl3, last_slot);
 [opheldt,magic:enchant_lvl4]@magic_spell_enchant(^enchant_lvl4, last_slot);
 [opheldt,magic:enchant_lvl5]@magic_spell_enchant(^enchant_lvl5, last_slot);
+[opheldt,magic:com_497]
+if (~check_members_world = false) {
+    return;
+}
 
 [label,magic_spell_enchant](int $spell, int $slot)
 if_settabactive(^tab_magic);

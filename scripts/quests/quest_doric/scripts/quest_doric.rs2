@@ -98,8 +98,10 @@ if (inv_total(inv, clay) > 5 & inv_total(inv, copper_ore) > 3 & inv_total(inv, i
 %doricquest = ^doric_complete;
 stat_advance(mining, 13000);
 session_log(^log_adventure, "Quest complete: Doric's Quest");
-~send_quest_complete(questlist:doric, steel_pickaxe, 250, ^doric_questpoints, "You have completed\\nDoric's Quest!");
-
+~send_quest_complete(questlist:doric, steel_pickaxe, 250, ^doric_questpoints, "You have completed Doric's Quest!");
+if_settext(questscroll_ver2:com_10, "1300 Mining XP");
+if_settext(questscroll_ver2:com_11, "180 Coins");
+if_settext(questscroll_ver2:com_12, "Use of Doric's Anvils");
 [label,trail_doric]
 // https://www.youtube.com/watch?v=Smadil97tFc
 ~chatnpc("<p,neutral>So, you've come to the right place?");

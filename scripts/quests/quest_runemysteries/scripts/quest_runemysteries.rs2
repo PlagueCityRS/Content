@@ -1,4 +1,6 @@
 [queue,rune_mysteries_complete]
 %runemysteries = ^runemysteries_complete;
 session_log(^log_adventure, "Quest complete: Rune Mysteries");
-~send_quest_complete(questlist:runemysteries, air_talisman, 250, ^runemysteries_questpoints, "You have completed the\\nMysteries Of The Runes Quest!");
+~send_quest_complete(questlist:runemysteries, air_talisman, 250, ^runemysteries_questpoints, "You have completed the Rune Mysteries Quest!");
+if_settext(questscroll_ver2:com_10, "Runecrafting skill");
+if_settext(questscroll_ver2:com_11, "Air talisman");

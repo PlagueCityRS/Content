@@ -58,13 +58,13 @@ while ($count < 4) {
 mes("You attempt to pick the lock on the door.");
 p_delay(0);
 anim(human_openingchest_mid, 0);
-sound_synth(locked, 0, 0);
+sound_synth(locked, 1, 0);
 p_delay(9);
 return(stat_random(thieving, $low, $high));
 
 [label,ps_prison_lock_pick_success](boolean $entering, int $x, int $z, coord $loc_coord)
 anim(null, 0);
-sound_synth(locked, 0, 0);
+sound_synth(locked, 1, 0);
 if (map_members = ^true) {
     stat_advance(thieving, 40);
 }

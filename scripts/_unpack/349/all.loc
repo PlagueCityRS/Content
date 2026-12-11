@@ -56310,12 +56310,6 @@ length=3
 blockrange=no
 blockwalk=no
 
-[port_sarim_jaildoor_inactive]
-model=loc_9562
-blockrange=no
-active=no
-raiseobject=no
-
 [prison_bucket_spilt]
 name=Bucket
 desc=Ewww!

@@ -62,3 +62,11 @@ model=loc_9562
 op1=Open
 op4=Hidden
 op5=Pick-lock
+param=next_loc_stage,port_sarim_jaildoor_inactive
+param=close_sound,grate_close
+
+[port_sarim_jaildoor_inactive]
+model=loc_9562
+blockrange=no
+active=no
+raiseobject=no

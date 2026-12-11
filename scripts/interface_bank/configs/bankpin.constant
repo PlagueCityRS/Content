@@ -1,0 +1,11 @@
+^bankpin_status_none = 0
+^bankpin_status_set = 1
+^bankpin_status_pending_delete = 2
+^bankpin_status_pending_set = 3
+
+^bankpin_mode_bank = 0
+^bankpin_mode_settings = 1
+^bankpin_mode_set_first = 2
+^bankpin_mode_set_confirm = 3
+
+^bankpin_lock_minutes = 10

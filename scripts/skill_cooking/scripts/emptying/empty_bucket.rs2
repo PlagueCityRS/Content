@@ -1,0 +1,8 @@
+[opheld4,bucket_milk] @empty_bucket(last_slot);
+[opheld4,bucket_water] @empty_bucket(last_slot);
+
+[label,empty_bucket](int $last_slot)
+inv_setslot(inv, $last_slot, bucket_empty, 1);
+
+// osrs: 
+mes("You empty the contents of the bucket on the floor.");

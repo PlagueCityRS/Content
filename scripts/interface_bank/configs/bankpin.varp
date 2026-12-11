@@ -1,0 +1,15 @@
+[villrand]
+scope=perm
+
+[bankpin_1]
+
+[bankpin_2]
+scope=perm
+
+// guess
+[bankpin_date]
+scope=perm
+
+// guess
+[bankpin_lockout]
+scope=perm

@@ -1,0 +1,41 @@
+[oploc2,garden_snowdrop_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_delphinium_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_vine_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_white_tree_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_rosebush_patch_red]
+@attempt_inspect_patch;
+
+[oploc2,garden_rosebush_patch_pink]
+@attempt_inspect_patch;
+
+[oploc2,garden_rosebush_patch_white]
+@attempt_inspect_patch;
+
+[oploc2,garden_saradomin_statue_multi]
+@attempt_inspect_patch;
+
+[oploc2,garden_orchid_yellow_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_orchid_pink_patch]
+@attempt_inspect_patch;
+
+[oploc2,garden_king_statue_multi]
+@attempt_inspect_patch;
+
+[oplocu,garden_picnicbench]
+@attempt_inspect_patch;
+
+[label,attempt_inspect_patch]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}

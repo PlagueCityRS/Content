@@ -79,3 +79,11 @@ recol6d=8526
 length=2
 blockrange=no
 category=watersource
+
+[farm_sink]
+name=Sink
+desc=After working with livestock, why not wash your hands?
+model=loc_8699
+length=2
+blockrange=no
+category=watersource

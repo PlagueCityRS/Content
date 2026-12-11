@@ -3837,6 +3837,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=300
 maxrange=310
+members=yes
 
 [wilderness_capeseller_2]
 name=Ian
@@ -3861,6 +3862,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=17767
+members=yes
 
 [wilderness_capeseller_3]
 name=Larry
@@ -3884,6 +3886,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=5
 maxrange=5
+members=yes
 
 [wilderness_capeseller_4]
 name=Darren
@@ -3906,6 +3909,7 @@ head1=chat_male_head_mediumhair
 head2=chat_male_jaw_goaty
 recol1s=14801
 recol1d=21107
+members=yes
 
 [wilderness_capeseller_5]
 name=Edward
@@ -3930,6 +3934,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=14626
+members=yes
 
 [wilderness_capeseller_6]
 name=Richard
@@ -3955,6 +3960,7 @@ recol1d=21107
 recol2s=24075
 recol2d=14626
 wanderrange=3
+members=yes
 
 [wilderness_capeseller_7]
 name=Neil
@@ -3979,6 +3985,7 @@ recol1s=14801
 recol1d=21107
 recol2s=24075
 recol2d=18856
+members=yes
 
 [wilderness_capeseller_8]
 name=Edmond
@@ -4002,6 +4009,7 @@ recol1s=14801
 recol1d=21107
 wanderrange=300
 maxrange=310
+members=yes
 
 [wilderness_capeseller_9]
 name=Simon
@@ -4024,6 +4032,7 @@ head1=chat_male_head_mediumhair
 head2=chat_male_jaw_long
 recol1s=14801
 recol1d=21107
+members=yes
 
 [wilderness_capeseller_10]
 name=Sam
@@ -4046,6 +4055,7 @@ head1=chat_male_head_otherhelmetopen
 head2=chat_male_jaw_long
 recol1s=14801
 recol1d=21107
+members=yes
 
 [mm_lumdo_final_battle]
 name=Lumdo
@@ -4127,97 +4137,6 @@ recol5s=32735
 recol5d=21104
 moverestrict=indoors
 members=yes
-
-[favour_hammerspike_stoutbeard]
-vislevel=hide
-name=Hammerspike Stoutbeard
-desc=He looks quite independent in an aggressive and business like way.
-walkanim=dwarf_walk
-readyanim=dwarf_ready
-op1=Talk-to
-model1=model_2970_npc
-model2=model_2981_npc
-model3=model_2979_npc
-model4=model_2983_npc
-model5=model_2985_npc
-model6=model_2993_npc
-head1=dwarf_chat_model0
-recol1s=15426
-recol1d=8354
-wanderrange=3
-
-[favour_gangster_dwarf]
-name=Dwarf gang member
-desc=A short stout menacing fellow.
-walkanim=dwarf_walk
-readyanim=dwarf_ready
-op1=Talk-to
-op2=Attack
-resizev=129
-resizeh=142
-vislevel=44
-model1=npc_1795
-model2=model_2979_npc
-model3=model_2985_npc
-model4=model_2981_npc
-model5=model_2983_npc
-model6=model_2993_npc
-head1=npc_1795_head
-recol1s=15785
-recol1d=0
-recol2s=15426
-recol2d=0
-wanderrange=5
-maxrange=6
-
-[favour_gangster_dwarf_2]
-name=Dwarf gang member
-desc=A short stout menacing fellow.
-walkanim=dwarf_walk
-readyanim=dwarf_ready
-op1=Talk-to
-op2=Attack
-resizev=125
-resizeh=135
-vislevel=48
-model1=model_2970_npc
-model2=model_2979_npc
-model3=model_2985_npc
-model4=model_2980_npc
-model5=model_2983_npc
-model6=model_2993_npc
-head1=dwarf_chat_model0
-recol1s=15785
-recol1d=0
-recol2s=15426
-recol2d=0
-wanderrange=3
-
-[favour_gangster_dwarf_3]
-name=Dwarf gang member
-desc=A short stout menacing fellow.
-walkanim=dwarf_walk
-readyanim=dwarf_ready
-op1=Talk-to
-op2=Attack
-resizev=128
-resizeh=140
-vislevel=49
-model1=model_2972_npc
-model2=model_2978_npc
-model3=model_2985_npc
-model4=model_2981_npc
-model5=model_2983_npc
-model6=model_2993_npc
-head1=dwarf_chat_model2
-recol1s=15785
-recol1d=0
-recol2s=15426
-recol2d=0
-recol3s=14897
-recol3d=0
-wanderrange=3
-maxrange=6
 
 [favour_phantuwti_farsight]
 vislevel=hide
@@ -4826,34 +4745,6 @@ vislevel=hide
 model1=npc_1833
 wanderrange=10
 
-[swamp_candle_guy]
-vislevel=hide
-name=Candle seller
-desc=Has an odd smell about him.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=human_ready
-op1=Talk-to
-model1=man_head_dredlocks
-model2=man_jaw_long
-model3=man_torso_apronfat
-model4=man_arms_buff
-model5=man_hands_basic
-model6=man_legs_turnups
-model7=man_feet_boots
-head1=chat_male_head_mediumhair
-head2=chat_male_jaw_goaty
-recol1s=6273
-recol1d=4128
-recol2s=14801
-recol2d=24075
-recol3s=14724
-recol3d=21173
-recol4s=2340
-recol4d=2114
-recol5s=7298
-recol5d=2114
-wanderrange=2
-
 [easter05_bunny]
 name=Easter Bunny
 desc=Cute and friendly.
@@ -4985,30 +4876,6 @@ recol2d=17900
 recol3s=9475
 recol3d=9410
 wanderrange=0
-
-[dwarfrock_rolad]
-name=Rolad
-desc=He looks a little absent-minded.
-walkanim=dwarf_walk
-readyanim=dwarf_ready
-alwaysontop=yes
-vislevel=hide
-op1=Talk-to
-model1=npc_dwarf_head2
-model2=model_2980_npc
-model3=model_2978_npc
-model4=npc_1841
-model5=model_2985_npc
-model6=npc_1841i2
-head1=dwarf_chat_model1
-head2=chat_male_headextra_monacle
-recol1s=15855
-recol1d=24242
-recol2s=3171
-recol2d=10469
-recol3s=10434
-recol3d=22945
-wanderrange=3
 
 [dwarfrock_engineer2]
 name=Khorvak, a dwarven engineer
@@ -15232,40 +15099,6 @@ op1=Talk-to
 multivar=golem_a
 multinpc=10,magic_carpet_monkey
 
-[farming_shopkeeper_1]
-name=Sarah
-desc=She sells farming equipment.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=human_ready
-op1=Talk-to
-op3=Trade
-vislevel=hide
-model1=woman_head_bun
-model2=woman_torso_apron
-model3=woman_arms_longsleeves
-model4=woman_hands_basic
-model5=woman_legs_longskirt_narrow
-model6=obj_5345_womanwear
-head1=chat_female_head_bun
-recol1s=32735
-recol1d=20973
-recol2s=2340
-recol2d=11526
-recol3s=14724
-recol3d=17736
-recol4s=14801
-recol4d=24075
-recol5s=6273
-recol5d=13603
-category=shop_keeper
-param=owned_shop,farming_shop_1
-param=shop_sell_multiplier,1000
-param=shop_buy_multiplier,700
-param=shop_delta,1
-param=shop_title,Sarah's Farming shop.
-wanderrange=1
-maxrange=1
-
 [farming_shopkeeper_2]
 name=Vanessa
 desc=She sells farming equipment.
@@ -15299,6 +15132,7 @@ param=shop_delta,1
 param=shop_title,Vanessa's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [farming_shopkeeper_3]
 name=Richard
@@ -15334,6 +15168,7 @@ param=shop_delta,1
 param=shop_title,Richard's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [farming_shopkeeper_4]
 name=Alice
@@ -15367,6 +15202,7 @@ param=shop_delta,1
 param=shop_title,Alice's Farming shop.
 wanderrange=1
 maxrange=1
+members=yes
 
 [macro_combilock_pirate]
 name=Capt' Arnav
@@ -15422,15 +15258,6 @@ recol2d=10434
 recol3s=8423
 recol3d=10434
 
-[sheepdog]
-name=Sheepdog
-desc=Farmer-sheep liaison officer. Go on - give the dog a bone!
-readyanim=sittingdog_ready
-vislevel=hide
-model1=npc_2311
-wanderrange=0
-moverestrict=nomove
-
 [farm_rooster]
 name=Rooster
 desc=He rules the...er...roost.
@@ -15460,7 +15287,25 @@ recol2s=21104
 recol2d=15717
 recol3s=15855
 recol3d=13603
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_chicken_dark_brown]
 name=Chicken
@@ -15481,7 +15326,25 @@ recol3s=15855
 recol3d=10466
 recol4s=31201
 recol4d=28257
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_chicken_tan]
 name=Chicken
@@ -15502,7 +15365,25 @@ recol3s=15855
 recol3d=16806
 recol4s=31201
 recol4d=28257
+category=chicken
 wanderrange=5
+hitpoints=3
+respawnrate=50
+param=attackbonus,-47
+param=strengthbonus,-42
+param=stabdefence,-42
+param=slashdefence,-42
+param=crushdefence,-42
+param=magicdefence,-42
+param=rangedefence,-42
+param=damagetype,^stab_style
+param=attack_anim,chicken_attack
+param=defend_anim,chicken_block
+param=death_anim,chicken_death
+param=attack_sound,chicken_attack
+param=defend_sound,chicken_hit
+param=death_sound,chicken_death
+param=retreat,1
 
 [farm_pig_1]
 vislevel=hide
@@ -20584,39 +20465,6 @@ recol6d=18957
 wanderrange=3
 maxrange=5
 
-[queen_ellamaria]
-name=Ellamaria
-desc=Queen Ellamaria of Varrock.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=garden_queen_ready
-vislevel=hide
-op1=Talk-to
-alwaysontop=yes
-model1=npc_2581
-model2=woman_head_longhair
-model3=obj_6184_womanwear
-model4=woman_torsoextra_cloak
-model5=obj_6184_womanwear2
-model6=woman_hands_basic
-model7=npc_2581i2
-model8=woman_feet_basic
-head1=chat_female_head_longhair
-head2=npc_2581_head
-recol1s=25537
-recol1d=20513
-recol2s=14724
-recol2d=2310
-recol3s=2340
-recol3d=2310
-recol4s=8320
-recol4d=29380
-recol5s=28609
-recol5d=29380
-recol6s=14801
-recol6d=29380
-wanderrange=3
-maxrange=5
-
 [garden_trolley_saradomin]
 name=Trolley
 desc=This statue of Saradomin has been 'borrowed' for a while.
@@ -20748,28 +20596,6 @@ recol5s=15855
 recol5d=8354
 wanderrange=0
 maxrange=0
-
-[brother_althric]
-name=Brother Althric
-desc=A holy man.
-walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
-readyanim=human_ready
-op1=Talk-to
-alwaysontop=yes
-vislevel=hide
-model1=man_head_bald
-model2=man_feet_basic
-model3=man_jaw_none
-model4=man_torso_basic
-model5=man_arms_longsleeves
-model6=man_hands_basic
-model7=man_legs_robe_narrow
-head1=chat_male_head_bald
-recol1s=2340
-recol1d=13539
-recol2s=14724
-recol2d=13539
-wanderrange=0
 
 [garden_cutscene_aggressor]
 name=PKMaster0036
@@ -31633,102 +31459,6 @@ recol6d=28497
 maxrange=30
 wanderrange=15
 
-[skeletal_wyvern1]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3068i2
-model3=npc_3068i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern2]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3069
-model2=npc_3069i2
-model3=npc_3069i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern3]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3068i2
-model3=npc_3070
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
-[skeletal_wyvern4]
-name=Skeletal Wyvern
-desc=A very dangerous pile of animated wyvern bones.
-size=3
-vislevel=140
-walkanim=wyvern_skeleton_walk
-readyanim=wyvern_skeleton_ready
-op2=Attack
-model1=npc_3068
-model2=npc_3071
-model3=npc_3069i3
-recol1s=26425
-recol1d=22233
-recol2s=21140
-recol2d=20119
-recol3s=15855
-recol3d=15893
-recol4s=10570
-recol4d=11665
-recol5s=0
-recol5d=9581
-wanderrange=8
-maxrange=25
-
 [icegiant_low_wanderrange]
 size=2
 walkanim=giant_walk
@@ -31744,6 +31474,26 @@ recol1d=22431
 // Accurate to RS3
 wanderrange=3
 wanderrange=5
+attack=40
+defence=40
+strength=40
+hitpoints=70
+huntrange=2
+respawnrate=60
+huntmode=cowardly
+param=attackrate,5
+param=attackbonus,29
+param=strengthbonus,31
+param=slashdefence,3
+param=crushdefence,2
+param=damagetype,^slash_style
+param=attack_anim,giant_attack
+param=defend_anim,giant_block
+param=death_anim,giant_death
+param=attack_sound,giant_attack
+param=defend_sound,giant_hit
+param=death_sound,giant_death
+param=death_drop,big_bones
 param=slayer_category,^slayer_icegiant
 
 [icewarrior_low_wanderrange]
@@ -31772,9 +31522,29 @@ recol5s=3171
 recol5d=9023
 recol6s=6342
 recol6d=9023
+category=ice_warrior
 // Accurate to RS3
 wanderrange=3
 wanderrange=5
+attack=47
+defence=47
+strength=47
+hitpoints=59
+huntrange=5
+respawnrate=60
+huntmode=cowardly
+param=stabdefence,30
+param=slashdefence,40
+param=crushdefence,20
+param=magicdefence,10
+param=rangedefence,30
+param=damagetype,^slash_style
+param=attack_anim,human_sword_transslash
+param=defend_anim,human_sword_transdef
+param=death_anim,human_transdeath
+param=attack_sound,hacksword_slash
+param=defend_sound,ice_warrior_hit
+param=death_sound,ice_warrior_death
 param=slayer_category,^slayer_icewarrior
 
 [devious_monk_hooded]

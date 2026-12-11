@@ -1,0 +1,69 @@
+[debugproc,bp_set](int $pin)
+if (p_finduid(uid) = false) {
+    return;
+}
+%bankpin_status = ^bankpin_status_set;
+%bankpin_true = $pin;
+%bankpin_next = 0;
+%bankpin_date = 0;
+%bankpin_lockout = 0;
+%bankpin_anticracker = 0;
+%bankpin_unlocked = 0;
+mes("Pin set to <tostring($pin)>");
+
+[debugproc,bp_pendingset](int $pin, int $mins)
+if (p_finduid(uid) = false) {
+    return;
+}
+if ($mins <= 0) {
+    $mins = multiply(7, 1440); 
+}
+%bankpin_status = ^bankpin_status_pending_set;
+%bankpin_true = 0;
+%bankpin_next = $pin;
+%bankpin_date = add(date_minutes, $mins);
+%bankpin_anticracker = 0;
+%bankpin_unlocked = 0;
+mes("Pin <tostring($pin)> pending, active in <tostring($mins)> mins");
+
+[debugproc,bp_pendingdel](int $mins)
+if (p_finduid(uid) = false) {
+    return;
+}
+if (%bankpin_status ! ^bankpin_status_set) {
+    mes("Needs an active pin first");
+    return;
+}
+if ($mins <= 0) {
+    $mins = multiply(~bankpin_delay_days, 1440);
+}
+%bankpin_status = ^bankpin_status_pending_delete;
+%bankpin_date = add(date_minutes, $mins);
+%bankpin_unlocked = 0;
+mes("Pin deletes in <tostring($mins)> mins");
+
+[debugproc,bp_now]
+if (p_finduid(uid) = false) {
+    return;
+}
+if (%bankpin_status ! ^bankpin_status_pending_set & %bankpin_status ! ^bankpin_status_pending_delete) {
+    mes("No pin pending");
+    return;
+}
+%bankpin_date = date_minutes;
+~bankpin_update;
+
+[debugproc,bp_clear]
+if (p_finduid(uid) = false) {
+    return;
+}
+%bankpin_status = ^bankpin_status_none;
+%bankpin_true = 0;
+%bankpin_next = 0;
+%bankpin_date = 0;
+%bankpin_lockout = 0;
+%bankpin_anticracker = 0;
+%bankpin_unlocked = 0;
+%bankpin_guess = 0;
+%bankpin_counter = 0;
+mes("Pin cleared");

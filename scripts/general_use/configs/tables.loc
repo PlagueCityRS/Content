@@ -312,3 +312,12 @@ model=loc_8700
 width=2
 blockrange=no
 category=usable_table
+
+[farming_counter]
+name=Counter
+desc=Items are for sale here.
+model=loc_7496
+width=2
+blockrange=no
+ambient=15
+category=usable_table

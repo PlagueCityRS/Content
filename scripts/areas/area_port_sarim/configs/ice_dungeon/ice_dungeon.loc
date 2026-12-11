@@ -1,0 +1,7 @@
+[wyvern_snow_cave_entrance]
+name=Icy Cavern
+model=loc_10595
+width=3
+length=2
+sharelight=yes
+op1=Enter

@@ -18337,6 +18337,7 @@ head2=chat_male_jaw_goaty
 head3=obj_6182_manhead
 recol1s=14724
 recol1d=30653
+wanderrange=0
 
 [macro_pheasant_onetail]
 name=Pheasant
@@ -18349,6 +18350,23 @@ resizev=30
 vislevel=3
 model1=npc_2459
 model2=npc_2459i2
+category=macro_pheasant
+wanderrange=5
+maxrange=7
+attack=1
+strength=1
+defence=1
+hitpoints=5
+respawnrate=18
+param=attackrate,6
+param=attack_anim,pheasent_attack
+param=defend_anim,pheasent_defend
+param=death_anim,pheasent_death
+param=attack_sound,pheasant_attack
+param=defend_sound,pheasant_hit
+param=death_sound,pheasant_death
+param=death_drop,null
+param=combat_xp_multiplier,0
 
 [macro_pheasant_twotail]
 name=Pheasant
@@ -18362,6 +18380,23 @@ resizev=30
 vislevel=3
 model1=npc_2459
 model2=npc_2460
+category=macro_pheasant
+wanderrange=5
+maxrange=7
+attack=1
+strength=1
+defence=1
+hitpoints=5
+respawnrate=18
+param=attackrate,6
+param=attack_anim,pheasent_attack
+param=defend_anim,pheasent_defend
+param=death_anim,pheasent_death
+param=attack_sound,pheasant_attack
+param=defend_sound,pheasant_hit
+param=death_sound,pheasant_death
+param=death_drop,null
+param=combat_xp_multiplier,0
 
 [macro_pheasant_threetail]
 name=Pheasant
@@ -18375,6 +18410,23 @@ resizev=30
 vislevel=3
 model1=npc_2459
 model2=npc_2461
+category=macro_pheasant
+wanderrange=5
+maxrange=7
+attack=1
+strength=1
+defence=1
+hitpoints=5
+respawnrate=18
+param=attackrate,6
+param=attack_anim,pheasent_attack
+param=defend_anim,pheasent_defend
+param=death_anim,pheasent_death
+param=attack_sound,pheasant_attack
+param=defend_sound,pheasant_hit
+param=death_sound,pheasant_death
+param=death_drop,null
+param=combat_xp_multiplier,0
 
 [macro_pheasant_fourtail]
 name=Pheasant
@@ -18390,6 +18442,23 @@ resizev=30
 vislevel=3
 model1=npc_2459
 model2=npc_2462
+category=macro_pheasant
+wanderrange=5
+maxrange=7
+attack=1
+strength=1
+defence=1
+hitpoints=5
+respawnrate=18
+param=attackrate,6
+param=attack_anim,pheasent_attack
+param=defend_anim,pheasent_defend
+param=death_anim,pheasent_death
+param=attack_sound,pheasant_attack
+param=defend_sound,pheasant_hit
+param=death_sound,pheasant_death
+param=death_drop,null
+param=combat_xp_multiplier,0
 
 [macro_evil_chicken_1]
 name=Evil Chicken

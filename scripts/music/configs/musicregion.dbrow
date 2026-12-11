@@ -474,6 +474,11 @@ table=musicregion
 data=mapsquare,0_40_70_0_0
 data=musicdata,music_Technology
 
+[musicregion_40_74]
+table=musicregion
+data=mapsquare,0_40_74_0_0
+data=musicdata,music_Pheasant_Peasant
+
 [musicregion_40_75]
 table=musicregion
 data=mapsquare,0_40_75_0_0

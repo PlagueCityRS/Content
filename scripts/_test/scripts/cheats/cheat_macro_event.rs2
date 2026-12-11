@@ -19,6 +19,14 @@ if (p_finduid(uid) = false) {
 }
 ~macro_event_general_spawn(~macro_event_set_random);
 
+[debugproc,freaky_forester]
+if_close;
+if (p_finduid(uid) = false) {
+    @please_finish;
+    return;
+}
+~macro_event_freaky_forester_spawn;
+
 [debugproc,random]
 if (p_finduid(uid) = true) {
     %macro_event = ^no_macro_event;

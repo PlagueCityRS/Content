@@ -17764,6 +17764,7 @@ model=loc_7059
 model2=loc_7060
 offsetx=16
 op1=Search
+category=old_bookshelf_toy_horsie
 
 [bookshelf_old_tall3_movedin]
 name=Old Bookshelf
@@ -17814,6 +17815,7 @@ model=loc_7059
 model2=loc_7060
 offsetx=-16
 op1=Search
+category=old_bookshelf_toy_horsie
 
 [bookshelf_old_tall3_movedin2]
 name=Old Bookshelf
@@ -17822,6 +17824,7 @@ model=loc_7059
 model2=loc_7061
 offsetx=-16
 op1=Search
+category=old_bookshelf_tinderbox
 
 [bookshelf_old_short_movedin2]
 name=Old Bookshelf
@@ -17856,6 +17859,7 @@ model=loc_7059
 model2=loc_7059i2
 offsetz=-16
 op1=Search
+category=old_bookshelf_tinderbox
 
 [bookshelf_old_tall2_movedin3]
 name=Old Bookshelf
@@ -17864,6 +17868,7 @@ model=loc_7059
 model2=loc_7060
 offsetz=-16
 op1=Search
+category=old_bookshelf_toy_horsie
 
 [bookshelf_old_tall3_movedin3]
 name=Old Bookshelf
@@ -17872,6 +17877,7 @@ model=loc_7059
 model2=loc_7061
 offsetz=-16
 op1=Search
+category=old_bookshelf_tinderbox
 
 [bookshelf_old_short_movedin3]
 name=Old Bookshelf

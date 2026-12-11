@@ -1,0 +1,5 @@
+[oploc1,vc_manhole_open]
+if (map_members = ^false) {
+    mes(^mes_members_do_that);
+    return;
+}

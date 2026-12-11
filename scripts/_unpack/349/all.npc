@@ -28670,6 +28670,7 @@ recol3d=15790
 recol4s=15362
 recol4d=31651
 wanderrange=2
+members=yes
 
 [vc_pox]
 name=Pox
@@ -28906,6 +28907,7 @@ recol3d=6343
 recol4s=7298
 recol4d=13444
 wanderrange=2
+members=yes
 
 [vc_felkrash_the_bard]
 name=Felkrash

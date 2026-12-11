@@ -106,10 +106,13 @@ mes("You hand over five gold pieces to Shantay.");
 ~chatnpc("<p,neutral>Great Effendi, now please try to keep the peace.");
 mes("Shantay unlocks the door to the cell.");
 
-
 [label,shantay_send_player_to_port_sarim]
+if_close;
+~fade_out;
+p_delay(2);
 mes("You find yourself in a prison.");
-p_telejump(0_47_49_9_46);
+~fade_in;
+p_telejump(0_47_49_6_44);
 facesquare(movecoord(coord, -1, 0, 0));
 
 [label,shantay_can_i_see_what_you_have_to_sell_please]

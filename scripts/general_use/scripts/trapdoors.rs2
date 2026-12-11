@@ -9,18 +9,23 @@
 [oploc2,trapdoor_open] 
 @close_trapdoor(trapdoor);
 
+[oploc1,fai_trapdoor]
+@climb_trapdoor(movecoord(coord(), 0, 0, 6400));
+
 // https://youtu.be/2uJ4OqatL24?t=14
 [oploc1,vampire_trap1]
 mes("You open the trapdoor.");
-sound_synth(door_open, 1, 0);
-// Temp note: dur does not need updated ? @indio
-loc_change(vampire_trap2, 500);
+anim(human_openchest, 0);
+sound_synth(trapdoor_open, 1, 0);
+loc_change(vampire_trap2, 300);
 
 [oploc1,vampire_trap2]
 switch_coord (loc_coord) {
-    case 0_48_50_46_44 : @climb_trapdoor(0_48_150_46_44);
+    case 0_48_50_46_44 : 
+        p_telejump(0_48_150_46_44);
+        return;
 }
-@climb_trapdoor(movecoord(coord(), 0, 0, 6400));
+p_telejump(movecoord(coord(), 0, 0, 6400));
 
 [oploc2,vampire_trap2]
 @close_trapdoor(vampire_trap1);

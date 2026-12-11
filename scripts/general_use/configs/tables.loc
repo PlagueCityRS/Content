@@ -257,7 +257,6 @@ length=5
 blockrange=no
 category=unusable_table
 
-
 [v_bigroundtable_brown]
 name=Table
 desc=It's a banquet table.
@@ -270,7 +269,6 @@ recol1d=14661
 recol2s=13345
 recol2d=11729
 category=unusable_table
-
 
 [bigroundtable_dark]
 name=Table
@@ -305,6 +303,36 @@ width=2
 active=yes
 category=usable_table
 
+[rimmington_wooden_table]
+name=Table
+desc=Generally used for putting things on.
+model=loc_7331
+recol1s=16809
+recol1d=15717
+recol2s=14695
+recol2d=14660
+recol3s=12615
+recol3d=13603
+recol4s=12581
+recol4d=12546
+length=2
+blockrange=no
+category=usable_table
+
+[rimmington_small_wooden_table]
+name=Small Table
+desc=A small wooden table.
+model=loc_9615
+recol1s=16809
+recol1d=15717
+recol2s=14695
+recol2d=14660
+recol3s=12615
+recol3d=13603
+recol4s=12581
+recol4d=12546
+blockrange=no
+category=usable_table
 [farm_table]
 name=Table
 desc=For putting things on.

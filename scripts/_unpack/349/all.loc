@@ -17704,6 +17704,7 @@ desc=Filled to the brim with knowledge.
 model=loc_7058
 model2=loc_7058i2
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_tall]
 name=Old Bookshelf
@@ -17754,6 +17755,7 @@ model=loc_7059
 model2=loc_7059i2
 offsetx=16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_tall2_movedin]
 name=Old Bookshelf
@@ -17778,6 +17780,7 @@ model=loc_7062
 model2=loc_7062i2
 offsetx=16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_short2_movedin]
 name=Old Bookshelf
@@ -17802,6 +17805,7 @@ model=loc_7059
 model2=loc_7059i2
 offsetx=-16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_tall2_movedin2]
 name=Old Bookshelf
@@ -17826,6 +17830,7 @@ model=loc_7062
 model2=loc_7062i2
 offsetx=-16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_short2_movedin2]
 name=Old Bookshelf
@@ -17842,6 +17847,7 @@ model=loc_7062
 model2=loc_7064
 offsetx=-16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_tall_movedin3]
 name=Old Bookshelf
@@ -17882,6 +17888,7 @@ model=loc_7062
 model2=loc_7063
 offsetz=-16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_short3_movedin3]
 name=Old Bookshelf
@@ -17890,6 +17897,7 @@ model=loc_7062
 model2=loc_7064
 offsetz=-16
 op1=Search
+category=old_bookshelf
 
 [bookshelf_old_tall_movedin4]
 name=Old Bookshelf
@@ -53182,6 +53190,7 @@ recol1d=5317
 recol2s=10465
 recol2d=15687
 op1=Search
+category=old_bookshelf
 
 [wom_bookshelf_old_tall_double2]
 name=Old Bookshelf
@@ -53193,6 +53202,7 @@ recol1d=7426
 recol2s=10465
 recol2d=5317
 op1=Search
+category=old_bookshelf
 
 [wom_ornatechair]
 name=Chair

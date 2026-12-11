@@ -1,32 +1,6 @@
 // uses osrs as source for messages as well as rate for books from bookshelves
-[oploc1,bookshelf_old_short_movedin]
-@wom_bookshelf;
 
-[oploc1,bookshelf_old_short_movedin2]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_short2_movedin3]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_short3_movedin2]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_short3_movedin3]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_tall_movedin]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_tall_movedin2]
-@wom_bookshelf;
-
-[oploc1,wom_bookshelf_old_tall_double]
-@wom_bookshelf;
-
-[oploc1,wom_bookshelf_old_tall_double2]
-@wom_bookshelf;
-
-[oploc1,bookshelf_old_tall_double]
+[oploc1,_old_bookshelf]
 @wom_bookshelf;
 
 [oploc1,bookshelf_old_short_withsphinx]

@@ -1,10 +1,19 @@
 // Dialogue is shared between osrs and rs3 unless stated otherwise
 
 [opnpcu,wise_old_man]
+def_int $count1 = inv_total(inv, wom_book_1);
+def_int $count2 = inv_total(inv, wom_book_2);
 if (%wom_task < 1) {
-    ~chatnpc("<p,neutral>Humph! You could at least say hello before|waving your items in my face.");
+    ~chatnpc("<p,shifty>Humph! You could at least say hello before|waving your items in my face.");
 } else {
-    // todo
+    switch_obj (last_useitem) {
+        case wom_book_1, wom_book_2 :
+            ~chatplayer("<p,quiz>Do you think I need to keep this?");
+            ~chatnpc("<p,neutral>That's mine. I'll take it back, thank you very much!");
+            inv_del(inv, wom_book_1, $count1); // matches osrs. if player drops book, reobtains from shelf, and picks up dropped book, del all
+            inv_del(inv, wom_book_2, $count2);
+        case default : ~displaymessage(^dm_default);
+    }
 }
 
 [opnpc1,wise_old_man]

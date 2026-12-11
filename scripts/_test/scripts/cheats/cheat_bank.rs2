@@ -1,7 +1,7 @@
 [debugproc,bank]
 if_close;
 if (p_finduid(uid) = true) {
-    @openbank;
+    @bank_open;
 } else {
     @please_finish;
 }

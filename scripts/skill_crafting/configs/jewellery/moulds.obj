@@ -59,3 +59,13 @@ model=inv_holysymbolmould
 2dxan=320
 weight=1lb
 respawnrate=200
+
+[tiara_mould]
+name=Tiara mould
+desc=A mould for tiaras.
+model=obj_5523
+2dzoom=700
+2dyan=1024
+2dxan=400
+cost=100
+weight=1kg

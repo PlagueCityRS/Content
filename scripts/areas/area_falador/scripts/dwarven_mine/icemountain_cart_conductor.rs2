@@ -1,0 +1,41 @@
+[opnpc1,dwarf_city_train_conductor7]
+@ice_mountain_cart_main;
+
+[label,ice_mountain_cart_main] // all osrs
+def_int $choice = ~p_choice4_header("Who are you?", 1, "Where can you take me?", 2, "I'd like to buy a ticket.", 3, "I have to go.", 4, "Select an option");
+if ($choice = 1) {
+    @conductor_who;
+} else if ($choice = 2) {
+    @conductor_where;
+} else if ($choice = 3) {
+    @conductor_ticket;
+} else if ($choice = 4) {
+    @conductor_havetogo;
+}
+
+[label,conductor_who]
+~chatplayer("<p,quiz>Who are you?");
+~chatnpc("<p,neutral>I'm an employee of Keldagrim Carts. I make sure the carts in this area run on time and that people pay their fares.");
+@ice_mountain_cart_main;
+
+[label,conductor_where]
+~chatplayer("<p,quiz>Where can you take me?");
+if (map_members = ^false) {
+    ~chatnpc("<p,neutral>I can't take you anywhere at the moment.");
+     mes(^mes_members_do_that);
+} else {
+    // Will be updated for P2P launch.
+}
+
+[label,conductor_ticket]
+~chatplayer("<p,neutral>I'd like to buy a ticket.");
+if (map_members = ^false) {
+    ~chatnpc("<p,neutral>I can't sell any more tickets right now, I'm afraid.");
+     mes(^mes_members_do_that);
+} else {
+    // Will be updated for P2P launch.
+}
+
+[label,conductor_havetogo]
+~chatplayer("<p,neutral>I have to go.");
+~chatnpc("<p,happy>Just remember, wherever you go, you go there faster through Keldagrim Carts.");

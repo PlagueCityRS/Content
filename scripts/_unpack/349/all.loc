@@ -57340,36 +57340,6 @@ model=loc_9557
 ambient=20
 active=no
 
-[prison_ladder_up]
-name=Ladder
-desc=It leads up.
-model=loc_5130
-sharelight=yes
-op1=Climb-up
-forceapproach=north
-mapscene=7
-
-[prison_laddertop]
-name=Ladder
-desc=I can climb down this.
-model=loc_9559
-active=yes
-op1=Climb-down
-mapscene=7
-sharelight=yes
-forceapproach=north
-mapscene=7
-
-[prison_trapdoor]
-name=Trapdoor
-desc=I can climb down this.
-model=loc_9560
-active=yes
-op1=Climb-down
-mapscene=7
-sharelight=yes
-forceapproach=south
-
 [prison_poorbed_no_blockwalk]
 name=Bed
 desc=I guess I could sleep in it if I were really tired.
@@ -57386,35 +57356,6 @@ width=2
 length=3
 blockrange=no
 blockwalk=no
-
-[prisonbarsdoor]
-name=Cell door
-desc=A prison cell door.
-model=loc_9562
-blockrange=no
-op1=Open
-
-[prisonbarsdoor_locked]
-name=Cell door
-desc=A locked prison cell door.
-model=loc_9562
-blockrange=no
-op1=Open
-
-[prisonbarsdoor_open]
-name=Cell door
-desc=A prison cell door.
-model=loc_9562
-blockrange=no
-op1=Close
-
-[port_sarim_jaildoor]
-name=Door
-desc=Stops people getting out.
-model=loc_9562
-op1=Open
-op4=Hidden
-op5=Pick-lock
 
 [port_sarim_jaildoor_inactive]
 model=loc_9562
@@ -57565,31 +57506,11 @@ hillskew=yes
 active=no
 ambient=-30
 
-[sarim_spiralstairs]
-name=Staircase
-desc=I can climb up these stairs.
-model=loc_9582
-width=2
-length=2
-op1=Climb-up
-forceapproach=south
-mapscene=7
-ambient=20
-
 [sarim_spiralstairs_fix]
 model=loc_9583
 mapscene=7
 ambient=20
 active=no
-
-[sarim_spiralstairstop]
-name=Staircase
-desc=I can climb down these stairs.
-model=loc_9584
-op1=Climb-down
-forceapproach=east
-mapscene=7
-ambient=20
 
 [sarim_bannister]
 model=loc_9585
@@ -57912,6 +57833,7 @@ forceapproach=east
 offsetx=0
 offsety=0
 offsetz=-16
+category=bookcase
 
 [sarim_bookcase2_offset_northfacing]
 name=Bookcase
@@ -57922,6 +57844,7 @@ forceapproach=east
 offsetx=0
 offsety=0
 offsetz=16
+category=bookcase
 
 [sarim_bookcase2_offset_westfacing]
 name=Bookcase
@@ -57932,6 +57855,7 @@ forceapproach=east
 offsetx=-16
 offsety=0
 offsetz=0
+category=bookcase
 
 [rimmington_artist_easil]
 name=Easel
@@ -57974,35 +57898,6 @@ recol3d=13603
 recol4s=12581
 recol4d=12546
 width=2
-blockrange=no
-
-[rimmington_wooden_table]
-name=Table
-desc=Generally used for putting things on.
-model=loc_7331
-recol1s=16809
-recol1d=15717
-recol2s=14695
-recol2d=14660
-recol3s=12615
-recol3d=13603
-recol4s=12581
-recol4d=12546
-length=2
-blockrange=no
-
-[rimmington_small_wooden_table]
-name=Small Table
-desc=A small wooden table.
-model=loc_9615
-recol1s=16809
-recol1d=15717
-recol2s=14695
-recol2d=14660
-recol3s=12615
-recol3d=13603
-recol4s=12581
-recol4d=12546
 blockrange=no
 
 [rimmington_counter]

@@ -1,0 +1,64 @@
+[prison_ladder_up]
+name=Ladder
+desc=It leads up.
+model=loc_5130
+sharelight=yes
+op1=Climb-up
+forceapproach=north
+mapscene=7
+
+[prison_laddertop]
+name=Ladder
+desc=I can climb down this.
+model=loc_9559
+active=yes
+op1=Climb-down
+mapscene=7
+sharelight=yes
+forceapproach=north
+mapscene=7
+
+[prison_trapdoor]
+name=Trapdoor
+desc=I can climb down this.
+model=loc_9560
+active=yes
+op1=Climb-down
+mapscene=7
+sharelight=yes
+forceapproach=south
+
+[prisonbarsdoor]
+name=Cell door
+desc=A prison cell door.
+model=loc_9562
+blockrange=no
+op1=Open
+category=door_closed
+param=next_loc_stage,prisonbarsdoor_open
+param=close_sound,grate_open
+
+[prisonbarsdoor_locked]
+name=Cell door
+desc=A locked prison cell door.
+model=loc_9562
+blockrange=no
+op1=Open
+
+[prisonbarsdoor_open]
+name=Cell door
+desc=A prison cell door.
+model=loc_9562
+blockrange=no
+op1=Close
+category=door_opened
+param=next_loc_stage,prisonbarsdoor
+param=close_sound,grate_close
+
+[port_sarim_jaildoor]
+name=Door
+desc=Stops people getting out.
+model=loc_9562
+op1=Open
+op4=Hidden
+op5=Pick-lock

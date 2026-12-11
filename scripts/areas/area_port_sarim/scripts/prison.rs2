@@ -1,0 +1,98 @@
+[oploc1,port_sarim_jaildoor]
+mes("The door seems to be fairly well locked.");
+
+[oploc1,prisonbarsdoor_locked]
+mes("The door is securely locked.");
+
+// https://oldschool.runescape.wiki/w/Door_(Port_Sarim_jail)
+[oploc5,port_sarim_jaildoor]
+def_coord $loc_coord = loc_coord;
+def_int $angle = loc_angle;
+def_locshape $shape = loc_shape;
+def_loc $replacement = loc_param(next_loc_stage);
+def_int $x;
+def_int $z;
+$x, $z = ~door_open($angle, loc_shape);
+
+// walk through door, but if entering, walk next to door and then through
+def_boolean $entering = ~check_axis(coord, $loc_coord, $angle);
+
+if ($entering = true) {
+    mes("You simply cannot find a way to pick the lock from this side.");
+    return;
+}
+
+def_int $low = 0;
+def_int $high = 100;
+
+// Award an increased chance if you have a lockpick
+if (inv_total(inv, lockpick) > 0) {
+    $low = add($low, 60);
+    $high = add($high, 200);
+}
+
+def_int $count = 0;
+
+while ($count < 4) {
+    if (~ps_prison_lock_pick_attempt($low, $high) = true) {
+        @ps_prison_lock_pick_success($entering, $x, $z, $loc_coord);
+    }
+
+    // Each fail attempt gives .5 thieving xp
+    if (map_members = ^true) {
+        stat_advance(thieving, 5);
+    }
+
+    $low = add($low, 70);
+    $high = add($high, 75);
+    $count = add($count, 1);
+}
+
+// Tested on RS3 with an account with 5 thieving
+// And OSRS with an account with 1 thieving
+// You will ALWAYS succeed after your fourth failure
+// The RS3 wiki says otherwise, but my 10 attempts say too bad.
+@ps_prison_lock_pick_success($entering, $x, $z, $loc_coord);
+
+[proc,ps_prison_lock_pick_attempt](int $low, int $high)(boolean)
+mes("You attempt to pick the lock on the door.");
+p_delay(0);
+anim(human_openingchest_mid, 0);
+sound_synth(locked, 0, 0);
+p_delay(9);
+return(stat_random(thieving, $low, $high));
+
+[label,ps_prison_lock_pick_success](boolean $entering, int $x, int $z, coord $loc_coord)
+anim(null, 0);
+sound_synth(locked, 0, 0);
+if (map_members = ^true) {
+    stat_advance(thieving, 40);
+}
+mes("You pick the lock on the prison door.");
+
+def_coord $dest = $loc_coord;
+if ($entering = true) {
+    if (coord ! $loc_coord) {
+        p_delay(0);
+        p_teleport($loc_coord);
+        sound_synth(door_open, 1, 0);
+        p_delay(1);
+    } else {
+        p_delay(0);
+        sound_synth(door_open, 1, 0);
+    }
+    $dest = movecoord($loc_coord, $x, 0, $z);
+} else {
+    p_delay(0);
+    sound_synth(door_open, 1, 0);
+}
+
+p_teleport($dest);
+
+[debugproc,test_ps_prison]
+if_close;
+if (p_finduid(uid) = false) {
+    @please_finish;
+    return;
+}
+@shantay_send_player_to_port_sarim;

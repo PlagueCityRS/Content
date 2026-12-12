@@ -1,0 +1,54 @@
+[if_button,questlist:com_52]
+def_string $text;
+
+if(%devious_main = 0) {
+    $text = "@dbl@I can start this quest by speaking to the @dre@Monk@dbl@ who is @dre@East|@dre@of Varrock, @dbl@near the river @dre@Salve.||";
+    
+    $text = append($text, "@dbl@I will need:|");
+
+    if (stat_base(fletching) > 49) {
+        $text = append($text, "@str@Level 50 Fletching|");
+    } else {
+        $text = append($text, "@dre@Level 50 Fletching|");
+    }
+
+    if (stat_base(runecraft) > 49) {
+        $text = append($text, "@str@Level 50 RuneCrafting|");
+    } else {
+        $text = append($text, "@dre@Level 50 RuneCrafting|");
+    }
+
+    if (stat_base(smithing) > 64) {
+        $text = append($text, "@str@Level 65 Smithing|");
+    } else {
+        $text = append($text, "@dre@Level 65 Smithing|");
+    }
+
+    $text = append($text, "@dbl@I also need to have completed the following quests:|");
+
+    if (%doricquest = ^doric_complete) {
+        $text = append($text, "@str@Doric's Quest|");
+    } else  {
+        $text = append($text, "@dre@Doric's Quest|");
+    }
+
+    if (%troll_quest = ^troll_complete) {
+        $text = append($text, "@str@Troll Stronghold|");
+    } else {
+        $text = append($text, "@dre@Troll Stronghold|");
+    }
+
+    if (%quest_wanted = 1) { // Add this whenever we figure out what wanted's completed step is
+        $text = append($text, "@str@Wanted!|");
+    } else {
+        $text = append($text, "@dre@Wanted!|");
+    }
+
+    if (%recruitmentdrive = 1) { // Add this whenever we figure out what recruiment drive's completed step is
+        $text = append($text, "@str@Recruitment Drive|");
+    } else {
+        $text = append($text, "@dre@Recruitment Drive|");
+    }
+}
+
+~quest_journal("Devious Minds", $text);

@@ -1,0 +1,41 @@
+[if_button,questlist:com_32]
+def_string $text;
+
+if(%dwarfrock_main = 0) {
+    $text = "@dbl@I can start this quest by talking to an @dre@old dwarf@dbl@ in the|@dre@Keldagrim mines@dbl@ east of @dre@Rellekka@dbl@ and north of the|@dre@mountain camp@dbl@, underneath the @dre@troll mountains@dbl@. To start|@dbl@This quest I need to have completed:|";
+    if (%fishingcompo = ^fishingcompo_complete) {
+        $text = append($text, "@str@Fishing Contest|");
+    } else  {
+        $text = append($text, "@dre@Fishing Contest|");
+    }
+
+    if (%mcannon = ^mcannon_complete) {
+        $text = append($text, "@str@Dwarf Cannon|");
+    } else {
+        $text = append($text, "@dre@Dwarf Cannon|");
+    }
+    
+    $text = append($text, "@dbl@I must also have:|");
+    
+    if (stat_base(defence) > 29) {
+        $text = append($text, "@str@Level 30 defence|");
+    } else {
+        $text = append($text, "@dre@Level 30 defence|");
+    }
+
+    if (stat_base(mining) > 39) {
+        $text = append($text, "@str@Level 40 mining (higher mining being an advantage)|");
+    } else {
+        $text = append($text, "@dre@Level 40 mining (higher mining being an advantage)|");
+    }
+
+    if (stat_base(smithing) > 49) {
+        $text = append($text, "@str@Level 50 smithing|");
+    } else {
+        $text = append($text, "@dre@Level 50 smithing|");
+    }
+    
+    $text = append($text, "@dbl@The ability to defeat at least a @dre@level 75 enemy@dbl@.");
+}
+
+~quest_journal("Between a Rock...", $text);

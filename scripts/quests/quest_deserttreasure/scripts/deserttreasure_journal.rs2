@@ -1,0 +1,76 @@
+[if_button,questlist:com_35]
+def_string $text;
+
+if(%deserttreasure = 0) {
+    $text = "@dbl@I can start this quest by speaking to @dre@The Archaeologist|@dbl@who is exploring the @dre@Bedabin Camp @dbl@South West of the|@dre@Shantay Pass.|@dbl@To complete this quest I will need:|";
+    
+    if (stat_base(slayer) > 9) {
+        $text = append($text, "@str@Level 10 Slayer|");
+    } else {
+        $text = append($text, "@dre@Level 10 Slayer|");
+    }
+
+    if (stat_base(firemaking) > 49) {
+        $text = append($text, "@str@Level 50 Firemaking|");
+    } else {
+        $text = append($text, "@dre@Level 50 Firemaking|");
+    }
+
+    if (stat_base(magic) > 49) {
+        $text = append($text, "@str@Level 50 Magic|");
+    } else {
+        $text = append($text, "@dre@Level 50 Magic|");
+    }
+
+    if (stat_base(magic) > 52) {
+        $text = append($text, "@str@Level 53 Thieving|");
+    } else {
+        $text = append($text, "@dre@Level 53 Thieving|");
+    }
+
+    $text = append($text, "@dbl@I must have completed the following quests:|");
+
+    if (%itexamlevel = ^itexam_complete) {
+        $text = append($text, "@str@The Digsite Quest|");
+    } else  {
+        $text = append($text, "@dre@The Digsite Quest|");
+    }
+
+    if (%desertrescue = ^desertrescue_complete) {
+        $text = append($text, "@str@The Tourist Trap|");
+    } else {
+        $text = append($text, "@dre@The Tourist Trap|");
+    }
+
+    if (%ikov = ^ikov_completed_lucien | %ikov = ^ikov_completed_armadyl) {
+        $text = append($text, "@str@The Temple of Ikov|");
+    } else {
+        $text = append($text, "@dre@The Temple of Ikov|");
+    }
+
+    if (%desertrescue = ^desertrescue_complete) {
+        $text = append($text, "@str@The Tourist Trap|");
+    } else {
+        $text = append($text, "@dre@The Tourist Trap|");
+    }
+
+     if (%priestperil >= ^priestperil_complete) {
+        $text = append($text, "@str@Priest in Peril|");
+    } else {
+        $text = append($text, "@dre@Priest in Peril|");
+    }
+
+    if (%waterfall_quest = ^waterfall_complete) {
+        $text = append($text, "@str@Waterfall Quest|");
+    } else {
+        $text = append($text, "@dre@Waterfall Quest|");
+    }
+
+    if (%troll_quest = ^troll_complete) {
+        $text = append($text, "@str@Troll Stronghold|");
+    } else {
+        $text = append($text, "@dre@Troll Stronghold|");
+    }
+}
+
+~quest_journal("Desert Treasure", $text);

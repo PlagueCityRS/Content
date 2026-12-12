@@ -1,0 +1,34 @@
+[if_button,questlist:com_28]
+def_string $text;
+
+if(%fenk_quest = 0) {
+    $text = "@dbl@I can start this quest by reading the signpost in the|@dbl@center of @dre@Canifis.|@dbl@I must be able to defeat a @dre@level 51 monster@dbl@, and need the| @dbl@ following skill levels:|";
+    
+    if (stat_base(crafting) > 19) {
+        $text = append($text, "@str@Level 20 Crafting|");
+    } else {
+        $text = append($text, "@dbl@Level 20 @dre@Crafting|");
+    }
+
+    if (stat_base(thieving) > 24) {
+        $text = append($text, "@str@Level 25 Thieving|");
+    } else {
+        $text = append($text, "@dbl@Level 25 @dre@Thieving|");
+    }
+
+    $text = append($text, "@dbl@I also need to have completed the following quests:|");
+
+    if (%priestperil = ^priestperil_complete) {
+        $text = append($text, "@str@Priest in Peril|");
+    } else  {
+        $text = append($text, "@dre@Priest in Peril|");
+    }
+
+    if (%prieststart = ^priest_complete) {
+        $text = append($text, "@str@Restless Ghost|");
+    } else {
+        $text = append($text, "@dre@Restless Ghost|");
+    }
+}
+
+~quest_journal("Creature of Fenkenstrain", $text);

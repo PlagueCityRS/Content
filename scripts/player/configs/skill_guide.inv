@@ -13,7 +13,7 @@ stock10=yew_logs,1
 stock11=cave_goblin_mining_helmet_lit,1
 stock12=magic_logs,1
 
-[skill_guide_agility_courses]
+[skill_guide_agility]
 size=30
 stock1=swamp_toad,1
 stock2=ball_gnomeball_game,1
@@ -712,6 +712,11 @@ stock26=red_dragonhide_body,1
 stock27=black_dragon_vambraces,1
 stock28=black_dragonhide_chaps,1
 stock29=black_dragonhide_body,1
+
+[skill_guide_crafting_weaving]
+size=30
+stock1=sack_empty,1
+stock2=basket_empty,1
 
 [skill_guide_woodcutting]
 size=30

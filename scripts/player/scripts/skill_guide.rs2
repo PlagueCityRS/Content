@@ -19,8 +19,6 @@
 [if_button,stats:runecrafting] @skill_guide(runecraft, 0);
 [if_button,stats:slayer] @skill_guide(slayer, 0);
 [if_button,stats:farming] @skill_guide(farming, 0);
-[if_button,stats:com_225] @skill_guide(slayer, 0);
-[if_button,stats:com_247] @skill_guide(farming, 0);
 
 [label,skill_guide](stat $lookup, int $page)
 db_find(skill_guide_ops:lookup, $lookup);

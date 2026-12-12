@@ -7,12 +7,6 @@ stock3=coif,1
 stock4=dragonhide_body,1
 stock5=adamant_javelin,20
 
-[skill_guide_slayer_monsters]
-size=1
-
-[skill_guide_slayer_equipment]
-size=1
-
 // TODO: confirm stocks, these are from 2012 and OSRS seems inflated
 [slayershop]
 scope=shared
@@ -44,9 +38,6 @@ stock3=mystic_gloves,10
 stock4=mystic_boots,10
 
 [generalshop_phasmatys]
-size=1
-
-[skill_guide_cooking_hotdrinks]
 size=1
 
 [ahoy_generalshop]
@@ -410,9 +401,6 @@ stock13=yanillian_hop_seed,10
 stock14=krandorian_hop_seed,10
 stock15=wildblood_hop_seed,10
 
-[skill_guide_thieving_chests]
-size=1
-
 [skill_guide_prayer]
 size=1
 
@@ -578,57 +566,6 @@ stock22=wildblood_hops,0
 stock23=jute_fibre,0
 stock24=barley,0
 stock25=plant_cure,10
-
-[skill_guide_cooking_brewing]
-size=1
-
-[skill_guide_cooking_vegetables]
-size=1
-
-[skill_guide_crafting_weaving]
-size=1
-
-[skill_guide_farming_veg]
-size=1
-
-[skill_guide_farming_hops]
-size=1
-
-[skill_guide_farming_trees]
-size=1
-
-[skill_guide_farming_fruit_trees]
-size=1
-
-[skill_guide_farming_herbs]
-size=1
-
-[skill_guide_farming_flowers]
-size=1
-
-[skill_guide_farming_bushes]
-size=1
-
-[skill_guide_farming_special]
-size=1
-
-[skill_guide_farming_mushroom]
-size=1
-
-[skill_guide_farming_cactus]
-size=1
-
-[skill_guide_farming_calquat]
-size=1
-
-[skill_guide_farming_spirit_tree]
-size=1
-
-[skill_guide_farming_scarecrow]
-size=1
-
-[skill_guide_farming_belladonna]
-size=1
 
 [lletyageneralshop1]
 size=40
@@ -834,15 +771,6 @@ stock3=kittenobject_black,1
 stock4=kittenobject_browngrey,1
 stock5=kittenobject_bluegrey,1
 
-[skill_guide_agility_courses]
-size=1
-
-[skill_guide_agility_areas]
-size=1
-
-[skill_guide_agility_shortcuts]
-size=1
-
 [tzhaar_shop_general]
 size=1
 
@@ -1024,12 +952,6 @@ stock20=white_halberd,10
 [pillory_rottenfruitshop]
 size=1
 stock0=rotten_tomato,100
-
-[skill_guide_cooking_dairy]
-size=1
-
-[skill_guide_woodcutting_axes]
-size=1
 
 [silvercast_holysymbol]
 size=1

@@ -1499,6 +1499,7 @@ op2=Pick
 blockwalk=no
 blockrange=no
 mapscene=31
+category=wheat
 
 [dugupsoil1]
 model=floor_dugupsoil1
@@ -3814,7 +3815,7 @@ width=2
 name=Grandfather clock
 desc=Tick-tock, it's a clock.
 model=grandfatherclock
-anim=seq_1726
+anim=tic_toc
 
 [weathervane]
 name=Weather vane
@@ -7550,6 +7551,7 @@ length=2
 op1=Chop down
 op3=hidden
 mapscene=0
+param=ent,macro_ent_dramen
 
 [fallentree]
 name=Fallen tree
@@ -10468,7 +10470,7 @@ sharelight=yes
 name=Millstones
 desc=These huge stone discs grind grain to make flour.
 model=mill
-anim=seq_1731
+anim=mill_rotate
 width=2
 length=2
 
@@ -10490,7 +10492,7 @@ width=2
 length=2
 active=yes
 multivar=flour
-multiloc=0,loc_5792
+multiloc=0,millbase_empty
 multiloc=1,millbase_flour
 multiloc=2,millbase_flour
 multiloc=3,millbase_flour
@@ -10541,7 +10543,7 @@ model=milltop2
 width=2
 length=2
 active=no
-anim=seq_1731
+anim=mill_rotate
 
 [milltop3]
 model=mill_top3
@@ -13324,7 +13326,7 @@ op1=Open
 model=basic_wall
 blockrange=no
 
-[inviswall_no_blockrange]
+[invis2x2]
 model=blank
 model2=loc_4909
 width=2

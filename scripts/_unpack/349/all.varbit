@@ -1,114 +1,114 @@
-[varbit_179]
-basevar=varp_396
+[waa_goalcounter]
+basevar=waa_varbits
 startbit=7
 endbit=11
 
-[varbit_180]
-basevar=varp_396
+[waa_playing_skullball]
+basevar=waa_varbits
 startbit=12
 endbit=12
 
-[varbit_181]
-basevar=varp_396
+[waa_nocdcounter]
+basevar=waa_varbits
 startbit=13
 endbit=16
 
-[varbit_182]
-basevar=varp_396
+[waa_balldirection]
+basevar=waa_varbits
 startbit=0
 endbit=2
 
-[varbit_183]
-basevar=varp_396
+[waa_ballcounter]
+basevar=waa_varbits
 startbit=3
 endbit=6
 
-[varbit_184]
-basevar=varp_396
+[waa_ballhitsgoal]
+basevar=waa_varbits
 startbit=17
 endbit=17
 
-[varbit_185]
+[fenk_gardener_directions]
 basevar=fenk_flags
 startbit=31
 endbit=31
 
-[varbit_186]
+[fenk_arms]
 basevar=fenk_flags
 startbit=0
 endbit=0
 
-[varbit_187]
+[fenk_legs]
 basevar=fenk_flags
 startbit=1
 endbit=1
 
-[varbit_188]
+[fenk_torso]
 basevar=fenk_flags
 startbit=2
 endbit=2
 
-[varbit_189]
+[fenk_head]
 basevar=fenk_flags
 startbit=3
 endbit=3
 
-[varbit_190]
+[fenk_needle]
 basevar=fenk_flags
 startbit=4
 endbit=4
 
-[varbit_191]
+[fenk_threads_given]
 basevar=fenk_flags
 startbit=5
 endbit=7
 
-[varbit_192]
+[fenk_coffin]
 basevar=fenk_flags
 startbit=8
 endbit=8
 
-[varbit_193]
+[fenk_spoken_to_gardener]
 basevar=fenk_flags
 startbit=9
 endbit=9
 
-[varbit_194]
+[fenk_conductor_repaired]
 basevar=fenk_flags
 startbit=10
 endbit=10
 
-[varbit_195]
+[fenk_wound_clock]
 basevar=fenk_flags
 startbit=11
 endbit=11
 
-[varbit_196]
+[fenk_counter]
 basevar=fenk_flags
 startbit=12
 endbit=16
 
-[varbit_197]
+[fenk_digresult]
 basevar=fenk_flags
 startbit=17
 endbit=19
 
-[varbit_198]
+[fenk_unlocked_tower]
 basevar=fenk_flags
 startbit=20
 endbit=20
 
-[varbit_199]
+[fenk_unlocked_cavern]
 basevar=fenk_flags
 startbit=21
 endbit=21
 
-[varbit_200]
+[fenk_unlocked_shed]
 basevar=fenk_flags
 startbit=22
 endbit=22
 
-[varbit_201]
+[shadeattack]
 basevar=morttonmulti
 startbit=4
 endbit=4
@@ -118,1527 +118,1527 @@ basevar=gnome_restaurant_progress
 startbit=1
 endbit=1
 
-[varbit_203]
+[fenk_read_signpost]
 basevar=fenk_flags
 startbit=23
 endbit=23
 
-[varbit_204]
+[ahoy_ectotokens_to_collect]
 basevar=ahoy_varbits_1
 startbit=0
 endbit=5
 
-[varbit_205]
+[ahoy_windspeed]
 basevar=ahoy_varbits_1
 startbit=6
 endbit=6
 
-[varbit_206]
+[ahoy_given_manual]
 basevar=ahoy_varbits_1
 startbit=7
 endbit=7
 
-[varbit_207]
+[ahoy_given_robes]
 basevar=ahoy_varbits_1
 startbit=8
 endbit=8
 
-[varbit_208]
+[ahoy_given_book]
 basevar=ahoy_varbits_1
 startbit=9
 endbit=9
 
-[varbit_209]
+[ahoy_signaturecounter]
 basevar=ahoy_varbits_1
 startbit=10
 endbit=14
 
-[varbit_210]
+[ahoy_grinder_status]
 basevar=ahoy_varbits_1
 startbit=15
 endbit=16
 
-[varbit_211]
+[ahoy_subquest_nettletea]
 basevar=ahoy_varbits_1
 startbit=17
 endbit=18
 
-[varbit_212]
+[ahoy_subquest_bow]
 basevar=ahoy_varbits_1
 startbit=19
 endbit=22
 
-[varbit_213]
+[ahoy_templedoor_unlocked]
 basevar=ahoy_varbits_1
 startbit=23
 endbit=23
 
-[varbit_214]
+[ahoy_subquest_toyboat]
 basevar=ahoy_varbits_1
 startbit=24
 endbit=25
 
-[varbit_215]
+[ahoy_killed_lobster]
 basevar=ahoy_varbits_1
 startbit=26
 endbit=26
 
-[varbit_216]
+[ahoy_requested_sheet]
 basevar=ahoy_varbits_1
 startbit=27
 endbit=27
 
-[varbit_217]
+[ahoy_questvar]
 basevar=ahoy_varbits_1
 startbit=28
 endbit=31
 
-[varbit_218]
-basevar=varp_409
+[ahoy_flag_top_actual]
+basevar=ahoy_varbits_2
 startbit=10
 endbit=12
 
-[varbit_219]
-basevar=varp_409
+[ahoy_flag_bottom_actual]
+basevar=ahoy_varbits_2
 startbit=13
 endbit=15
 
-[varbit_220]
-basevar=varp_409
+[ahoy_flag_skull_actual]
+basevar=ahoy_varbits_2
 startbit=16
 endbit=18
 
-[varbit_221]
-basevar=varp_409
+[ahoy_flag_top]
+basevar=ahoy_varbits_2
 startbit=19
 endbit=21
 
-[varbit_222]
-basevar=varp_409
+[ahoy_flag_bottom]
+basevar=ahoy_varbits_2
 startbit=22
 endbit=24
 
-[varbit_223]
-basevar=varp_409
+[ahoy_flag_skull]
+basevar=ahoy_varbits_2
 startbit=25
 endbit=27
 
-[varbit_224]
-basevar=varp_412
+[runedraw_runes_picked]
+basevar=runedraw_varp_1
 startbit=0
 endbit=9
 
-[varbit_225]
-basevar=varp_412
+[runedraw_runes_remaining]
+basevar=runedraw_varp_1
 startbit=10
 endbit=13
 
-[varbit_226]
-basevar=varp_412
+[runedraw_next_slot_right]
+basevar=runedraw_varp_1
 startbit=14
 endbit=17
 
-[varbit_227]
-basevar=varp_412
+[runedraw_next_slot_left]
+basevar=runedraw_varp_1
 startbit=18
 endbit=21
 
-[varbit_228]
-basevar=varp_412
+[runedraw_held_right]
+basevar=runedraw_varp_1
 startbit=22
 endbit=22
 
-[varbit_229]
-basevar=varp_412
+[runedraw_held_left]
+basevar=runedraw_varp_1
 startbit=23
 endbit=23
 
-[varbit_230]
-basevar=varp_413
+[runedraw_score_left]
+basevar=runedraw_varp_2
 startbit=0
 endbit=5
 
-[varbit_231]
-basevar=varp_413
+[runedraw_score_right]
+basevar=runedraw_varp_2
 startbit=6
 endbit=11
 
-[varbit_232]
-basevar=varp_413
+[runedraw_resigned]
+basevar=runedraw_varp_2
 startbit=25
 endbit=25
 
-[varbit_233]
-basevar=varp_413
+[runedraw_won_last_game]
+basevar=runedraw_varp_2
 startbit=26
 endbit=26
 
-[varbit_234]
-basevar=varp_413
+[runedraw_gameover]
+basevar=runedraw_varp_2
 startbit=27
 endbit=27
 
-[varbit_235]
+[ham_thief]
 basevar=marketthief
 startbit=14
 endbit=15
 
-[varbit_236]
+[landinglight1]
 basevar=onesmallfavourmulti
 startbit=1
 endbit=1
 
-[varbit_237]
+[landinglight2]
 basevar=onesmallfavourmulti
 startbit=2
 endbit=2
 
-[varbit_238]
+[landinglight3]
 basevar=onesmallfavourmulti
 startbit=3
 endbit=3
 
-[varbit_239]
+[landinglight4]
 basevar=onesmallfavourmulti
 startbit=4
 endbit=4
 
-[varbit_240]
+[landinglight5]
 basevar=onesmallfavourmulti
 startbit=5
 endbit=5
 
-[varbit_241]
+[landinglight6]
 basevar=onesmallfavourmulti
 startbit=6
 endbit=6
 
-[varbit_242]
+[landinglight7]
 basevar=onesmallfavourmulti
 startbit=7
 endbit=7
 
-[varbit_243]
+[landinglight8]
 basevar=onesmallfavourmulti
 startbit=8
 endbit=8
 
-[varbit_244]
+[checklandinglights]
 basevar=onesmallfavourmulti
 startbit=1
 endbit=8
 
-[varbit_245]
+[jadelight1]
 basevar=onesmallfavourmulti
 startbit=9
 endbit=9
 
-[varbit_246]
+[topazlight1]
 basevar=onesmallfavourmulti
 startbit=10
 endbit=10
 
-[varbit_247]
+[opallight1]
 basevar=onesmallfavourmulti
 startbit=11
 endbit=11
 
-[varbit_248]
+[sapphirelight1]
 basevar=onesmallfavourmulti
 startbit=12
 endbit=12
 
-[varbit_249]
+[jadelight2]
 basevar=onesmallfavourmulti
 startbit=13
 endbit=13
 
-[varbit_250]
+[topazlight2]
 basevar=onesmallfavourmulti
 startbit=14
 endbit=14
 
-[varbit_251]
+[opallight2]
 basevar=onesmallfavourmulti
 startbit=15
 endbit=15
 
-[varbit_252]
+[sapphirelight2]
 basevar=onesmallfavourmulti
 startbit=16
 endbit=16
 
-[varbit_253]
+[rotatingpillarfixed]
 basevar=onesmallfavourmulti
 startbit=20
 endbit=20
 
-[varbit_254]
+[directionalsfixed]
 basevar=onesmallfavourmulti
 startbit=21
 endbit=21
 
-[varbit_255]
+[ornamentfixed]
 basevar=onesmallfavourmulti
 startbit=22
 endbit=22
 
-[varbit_256]
+[all_lights_fixed]
 basevar=onesmallfavourmulti
 startbit=25
 endbit=25
 
-[varbit_257]
+[reward_lamps_used]
 basevar=onesmallfavourmulti
 startbit=29
 endbit=30
 
-[varbit_258]
+[weathervanefixed]
 basevar=onesmallfavourmulti
 startbit=26
 endbit=26
 
-[varbit_259]
+[petracameraview]
 basevar=onesmallfavourmulti
 startbit=18
 endbit=18
 
-[varbit_260]
+[mdaughter_quest_var]
 basevar=mdaughter_var
 startbit=0
 endbit=7
 
-[varbit_261]
+[mdaughter_mud_var]
 basevar=mdaughter_var
 startbit=8
 endbit=8
 
-[varbit_262]
+[mdaughter_relations_var]
 basevar=mdaughter_var
 startbit=9
 endbit=14
 
-[varbit_263]
+[mdaughter_food_var]
 basevar=mdaughter_var
 startbit=15
 endbit=19
 
-[varbit_264]
+[mdaughter_hamal_heardofdeath]
 basevar=mdaughter_var
 startbit=20
 endbit=20
 
-[varbit_265]
+[mdaughter_brundt_done]
 basevar=mdaughter_var
 startbit=21
 endbit=21
 
-[varbit_266]
+[mdaughter_hamal_relations_done]
 basevar=mdaughter_var
 startbit=22
 endbit=22
 
-[varbit_267]
+[mdaughter_bear_discovery]
 basevar=mdaughter_var
 startbit=23
 endbit=23
 
-[varbit_268]
+[mdaughter_bear_mayattack]
 basevar=mdaughter_var
 startbit=24
 endbit=24
 
-[varbit_269]
+[mdaughter_bear_multi_state]
 basevar=mdaughter_var
 startbit=25
 endbit=25
 
-[varbit_270]
+[mdaughter_hamal_heardofbear]
 basevar=mdaughter_var
 startbit=26
 endbit=26
 
-[varbit_271]
+[mdaughter_ragnar_gavenecklace]
 basevar=mdaughter_var
 startbit=27
 endbit=27
 
-[varbit_272]
+[mdaughter_hamal_heardofburial]
 basevar=mdaughter_var
 startbit=28
 endbit=28
 
-[varbit_273]
+[mdaughter_burial_state]
 basevar=mdaughter_var
 startbit=29
 endbit=30
 
-[varbit_274]
+[mdaughter_bearman_autotalk]
 basevar=mdaughter_var
 startbit=31
 endbit=31
 
-[varbit_275]
+[autocast_set]
 basevar=attackstyle_magic
 startbit=0
 endbit=0
 
-[varbit_276]
+[autocast_spell]
 basevar=attackstyle_magic
 startbit=1
 endbit=31
 
-[varbit_277]
+[entered_goblin_caves]
 basevar=goblin_caves
 startbit=0
 endbit=0
 
-[varbit_278]
+[darkness_level]
 basevar=goblin_caves
 startbit=1
 endbit=2
 
-[varbit_279]
+[swamp_caves_roped_entrance]
 basevar=goblin_caves
 startbit=3
 endbit=3
 
-[varbit_280]
+[cave_goblin_trust]
 basevar=goblin_caves
 startbit=4
 endbit=4
 
-[varbit_281]
+[lamp_oil_still_state]
 basevar=goblin_caves
 startbit=5
 endbit=5
 
-[varbit_282]
+[swamp_gas_turns]
 basevar=goblin_caves
 startbit=6
 endbit=8
 
-[varbit_283]
+[know_how_to_make_lanterns]
 basevar=goblin_caves
 startbit=9
 endbit=9
 
-[varbit_284]
+[swamp_candle_guy_conversation]
 basevar=goblin_caves
 startbit=10
 endbit=10
 
-[varbit_285]
+[wallbeast_killer]
 basevar=goblin_caves
 startbit=11
 endbit=11
 
-[varbit_286]
+[zqbevscrollread]
 basevar=zq_map_mechanisms
 startbit=0
 endbit=0
 
-[varbit_287]
+[zqrashscrollread]
 basevar=zq_map_mechanisms
 startbit=1
 endbit=1
 
-[varbit_288]
+[zqlockseen]
 basevar=zq_map_mechanisms
 startbit=3
 endbit=3
 
-[varbit_289]
+[zqtombnotesgot]
 basevar=zq_map_mechanisms
 startbit=4
 endbit=4
 
-[varbit_290]
+[zqnaz1killed]
 basevar=zq_map_mechanisms
 startbit=5
 endbit=5
 
-[varbit_291]
+[zqnaz2killed]
 basevar=zq_map_mechanisms
 startbit=6
 endbit=6
 
-[varbit_292]
+[zqnaz3killed]
 basevar=zq_map_mechanisms
 startbit=7
 endbit=7
 
-[varbit_293]
+[zqplaqueshown]
 basevar=zq_map_mechanisms
 startbit=9
 endbit=9
 
-[varbit_294]
+[zqbonedoor1]
 basevar=zq_map_mechanisms
 startbit=14
 endbit=14
 
-[varbit_295]
+[zqbonedoor2]
 basevar=zq_map_mechanisms
 startbit=15
 endbit=15
 
-[varbit_296]
+[zqbonedoor3]
 basevar=zq_map_mechanisms
 startbit=16
 endbit=16
 
-[varbit_297]
+[easter05_remove_chickens]
 basevar=easter_2005
 startbit=2
 endbit=31
 
-[varbit_298]
+[easter05_rubber_chicken]
 basevar=easter_2005
 startbit=0
 endbit=1
 
-[varbit_299]
+[dwarfrock_quest]
 basevar=dwarfrock_main
 startbit=0
 endbit=7
 
-[varbit_300]
+[dwarfrock_lookingforinfo]
 basevar=dwarfrock_main
 startbit=8
 endbit=8
 
-[varbit_301]
+[dwarfrock_gold_cannonball]
 basevar=dwarfrock_main
 startbit=9
 endbit=9
 
-[varbit_302]
+[dwarfrock_rolad_schematics_heardof]
 basevar=dwarfrock_main
 startbit=10
 endbit=10
 
-[varbit_303]
+[dwarfrock_rolad_schematics_lookingfor]
 basevar=dwarfrock_main
 startbit=11
 endbit=11
 
-[varbit_304]
+[dwarfrock_dondakan_inside_heardof]
 basevar=dwarfrock_main
 startbit=12
 endbit=12
 
-[varbit_305]
+[dwarfrock_schematics_solved]
 basevar=dwarfrock_main
 startbit=13
 endbit=13
 
-[varbit_306]
+[dwarfrock_brothers_introduced]
 basevar=dwarfrock_main
 startbit=14
 endbit=14
 
-[varbit_307]
+[dwarfrock_brothers_toldvictory]
 basevar=dwarfrock_main
 startbit=15
 endbit=15
 
-[varbit_308]
+[dwarfrock_inside_visited]
 basevar=dwarfrock_main
 startbit=16
 endbit=16
 
-[varbit_309]
+[dwarfrock_inside_timeleft]
 basevar=dwarfrock_main
 startbit=17
 endbit=26
 
-[varbit_310]
+[dwarfrock_ferryman1_beenbefore]
 basevar=dwarfrock_main
 startbit=27
 endbit=27
 
-[varbit_311]
+[dwarfrock_ferryman2_beenbefore]
 basevar=dwarfrock_main
 startbit=28
 endbit=28
 
-[varbit_312]
+[dwarfrock_gold_boatman_met]
 basevar=dwarfrock_main
 startbit=29
 endbit=29
 
-[varbit_313]
+[dwarfrock_fired_gold_cannonball]
 basevar=dwarfrock_main
 startbit=30
 endbit=30
 
-[varbit_314]
+[dwarfrock_met_engineer]
 basevar=dwarfrock_main
 startbit=31
 endbit=31
 
-[varbit_315]
+[feud_var_talk_gangs]
 basevar=feud_var_multi
 startbit=0
 endbit=1
 
-[varbit_316]
+[feud_var_comp_gangs]
 basevar=feud_var_multi
 startbit=2
 endbit=3
 
-[varbit_317]
+[feud_var_safe]
 basevar=feud_var_multi
 startbit=4
 endbit=6
 
-[varbit_318]
+[feud_var_drink]
 basevar=feud_var_multi
 startbit=7
 endbit=8
 
-[varbit_319]
+[feud_var_urchin]
 basevar=feud_var_multi
 startbit=9
 endbit=10
 
-[varbit_320]
+[feud_var_mayorsdoor]
 basevar=feud_var_multi
 startbit=12
 endbit=12
 
-[varbit_321]
+[feud_var_drink_found]
 basevar=feud_var_multi
 startbit=13
 endbit=13
 
-[varbit_322]
+[feud_var_menaboss]
 basevar=feud_var_multi
 startbit=14
 endbit=14
 
-[varbit_323]
+[feud_var_banditboss]
 basevar=feud_var_multi
 startbit=15
 endbit=15
 
-[varbit_324]
+[feud_var_witchbothered]
 basevar=feud_var_multi
 startbit=16
 endbit=16
 
-[varbit_325]
+[feud_safe_digit]
 basevar=feud_var_multi
 startbit=17
 endbit=20
 
-[varbit_326]
+[feud_safe_correct]
 basevar=feud_var_multi
 startbit=21
 endbit=21
 
-[varbit_327]
+[feud_sapp_bit]
 basevar=feud_var_multi
 startbit=22
 endbit=22
 
-[varbit_328]
+[feud_hag_list]
 basevar=feud_var_multi
 startbit=23
 endbit=24
 
-[varbit_329]
+[feud_closest_villager]
 basevar=feud_var_multi
 startbit=25
 endbit=26
 
-[varbit_330]
+[feud_distracted]
 basevar=feud_var_multi
 startbit=27
 endbit=27
 
-[varbit_331]
+[feud_ali_money]
 basevar=feud_var_multi
 startbit=28
 endbit=28
 
-[varbit_332]
+[feud_urchin_again]
 basevar=feud_var_multi
 startbit=29
 endbit=29
 
-[varbit_333]
+[feud_kebab_again]
 basevar=feud_var_multi
 startbit=30
 endbit=30
 
-[varbit_334]
+[feud_var]
 basevar=main_feud_var
 startbit=0
 endbit=5
 
-[varbit_335]
+[feud_boss_vis]
 basevar=main_feud_var
 startbit=6
 endbit=6
 
-[varbit_336]
+[feud_boss_vis2]
 basevar=main_feud_var
 startbit=7
 endbit=7
 
-[varbit_337]
+[feud_used_sauce]
 basevar=main_feud_var
 startbit=8
 endbit=8
 
-[varbit_338]
+[feud_bandit_boss_vis]
 basevar=main_feud_var
 startbit=9
 endbit=9
 
-[varbit_339]
+[feud_given_jewels]
 basevar=main_feud_var
 startbit=10
 endbit=10
 
-[varbit_340]
+[feud_npc_multi]
 basevar=main_feud_var
 startbit=11
 endbit=12
 
-[varbit_341]
+[feud_report_drink]
 basevar=main_feud_var
 startbit=13
 endbit=14
 
-[varbit_342]
+[feud_found_trait]
 basevar=main_feud_var
 startbit=15
 endbit=15
 
-[varbit_343]
+[feud_talk_villager]
 basevar=main_feud_var
 startbit=16
 endbit=17
 
-[varbit_344]
+[feud_mayor_invis]
 basevar=main_feud_var
 startbit=18
 endbit=18
 
-[varbit_345]
+[feud_metwitch]
 basevar=main_feud_var
 startbit=19
 endbit=19
 
-[varbit_346]
+[golem_a]
 basevar=golem_quest
 startbit=0
 endbit=4
 
-[varbit_347]
+[golem_b]
 basevar=golem_quest
 startbit=5
 endbit=6
 
-[varbit_348]
+[golem_clay]
 basevar=golem_quest
 startbit=7
 endbit=9
 
-[varbit_349]
+[golem_statuettestatusa]
 basevar=golem_quest
 startbit=10
 endbit=10
 
-[varbit_350]
+[golem_statuettestatusb]
 basevar=golem_quest
 startbit=11
 endbit=11
 
-[varbit_351]
+[golem_statuettestatusc]
 basevar=golem_quest
 startbit=12
 endbit=12
 
-[varbit_352]
+[golem_statuettestatusd]
 basevar=golem_quest
 startbit=13
 endbit=14
 
-[varbit_353]
+[golem_head_open]
 basevar=golem_quest
 startbit=15
 endbit=15
 
-[varbit_354]
+[golem_throne_gems]
 basevar=golem_quest
 startbit=16
 endbit=16
 
-[varbit_355]
+[golem_retrieved_statuette]
 basevar=golem_quest
 startbit=17
 endbit=17
 
-[varbit_356]
+[golem_seen_underground]
 basevar=golem_quest
 startbit=18
 endbit=18
 
-[varbit_357]
+[zaros_spellbook]
 basevar=alternate_spells
 startbit=0
 endbit=0
 
-[varbit_358]
+[deserttreasure]
 basevar=deserttreasuremain
 startbit=0
 endbit=14
 
-[varbit_359]
+[fd_trollchild_intro]
 basevar=deserttreasurevarbit
 startbit=0
 endbit=0
 
-[varbit_360]
+[fd_torch_count1]
 basevar=deserttreasurevarbit
 startbit=1
 endbit=1
 
-[varbit_361]
+[fd_torch_count2]
 basevar=deserttreasurevarbit
 startbit=2
 endbit=2
 
-[varbit_362]
+[fd_torch_count3]
 basevar=deserttreasurevarbit
 startbit=3
 endbit=3
 
-[varbit_363]
+[fd_torch_count4]
 basevar=deserttreasurevarbit
 startbit=4
 endbit=4
 
-[varbit_364]
+[fd_firechest]
 basevar=deserttreasurevarbit
 startbit=5
 endbit=5
 
-[varbit_365]
+[fd_magiclog]
 basevar=deserttreasurevarbit
 startbit=6
 endbit=17
 
-[varbit_366]
+[fd_steelbar]
 basevar=deserttreasurevarbit
 startbit=18
 endbit=23
 
-[varbit_367]
+[fd_glass]
 basevar=deserttreasurevarbit
 startbit=24
 endbit=29
 
-[varbit_368]
+[fd_bones]
 basevar=deserttreasurevarbit
 startbit=30
 endbit=30
 
-[varbit_369]
+[fd_ash]
 basevar=deserttreasurevarbit
 startbit=31
 endbit=31
 
-[varbit_370]
+[fd_charcoal]
 basevar=deserttreasurevarbit2
 startbit=0
 endbit=0
 
-[varbit_371]
+[fd_bloodrune]
 basevar=deserttreasurevarbit2
 startbit=1
 endbit=1
 
-[varbit_372]
+[fdvw_cutscene]
 basevar=deserttreasurevarbit2
 startbit=2
 endbit=2
 
-[varbit_373]
+[fdvw_subquest]
 basevar=deserttreasurevarbit2
 startbit=3
 endbit=6
 
-[varbit_374]
+[fd_fw_warningspam]
 basevar=deserttreasurevarbit2
 startbit=7
 endbit=7
 
-[varbit_375]
+[fd_killed_ninja]
 basevar=deserttreasurevarbit2
 startbit=8
 endbit=8
 
-[varbit_376]
+[fd_killed_firewarrior]
 basevar=deserttreasurevarbit2
 startbit=9
 endbit=9
 
-[varbit_377]
+[fd_icewarrior_dead]
 basevar=deserttreasurevarbit2
 startbit=10
 endbit=10
 
-[varbit_378]
+[fd_icewarrior_trollskilled]
 basevar=deserttreasurevarbit2
 startbit=11
 endbit=15
 
-[varbit_379]
+[fd_icewarrior_bootshint]
 basevar=deserttreasurevarbit2
 startbit=16
 endbit=16
 
-[varbit_380]
+[fd_icewarrior_dadfree]
 basevar=deserttreasurevarbit2
 startbit=17
 endbit=17
 
-[varbit_381]
+[fd_icewarrior_mumfree]
 basevar=deserttreasurevarbit2
 startbit=18
 endbit=18
 
-[varbit_382]
+[fd_icewarrior_subquest]
 basevar=deserttreasurevarbit2
 startbit=19
 endbit=23
 
-[varbit_383]
+[fd_shadowwarrior_quest]
 basevar=deserttreasurevarbit2
 startbit=24
 endbit=28
 
-[varbit_384]
+[fd_banditchest_disarmed]
 basevar=deserttreasurevarbit2
 startbit=29
 endbit=29
 
-[varbit_385]
+[fd_shadowwar_intro]
 basevar=deserttreasurevarbit2
 startbit=30
 endbit=30
 
-[varbit_386]
+[fd_firewargate]
 basevar=deserttreasurevarbit2
 startbit=31
 endbit=31
 
-[varbit_387]
+[fd_column_fire]
 basevar=deserttreasuremain
 startbit=15
 endbit=15
 
-[varbit_388]
+[fd_column_shadow]
 basevar=deserttreasuremain
 startbit=16
 endbit=16
 
-[varbit_389]
+[fd_column_ice]
 basevar=deserttreasuremain
 startbit=17
 endbit=17
 
-[varbit_390]
+[fd_column_blood]
 basevar=deserttreasuremain
 startbit=18
 endbit=18
 
-[varbit_391]
+[fd_got_zaros_staff]
 basevar=deserttreasuremain
 startbit=19
 endbit=19
 
-[varbit_392]
+[fd_mirror_present]
 basevar=deserttreasuremain
 startbit=20
 endbit=20
 
-[varbit_393]
+[fd_ladder_present]
 basevar=deserttreasuremain
 startbit=21
 endbit=21
 
-[varbit_394]
+[fd_pyramid_timer]
 basevar=deserttreasuremain
 startbit=22
 endbit=31
 
-[varbit_395]
+[ics_ent_open]
 basevar=ics_little_multi
 startbit=20
 endbit=20
 
-[varbit_396]
+[thsfm_vanstrom_hide]
 basevar=routequestmulti
 startbit=25
 endbit=25
 
-[varbit_397]
+[ics_little_jar_multi]
 basevar=ics_little_multi
 startbit=0
 endbit=2
 
-[varbit_398]
+[ics_little_carpenter_multi]
 basevar=ics_little_multi
 startbit=3
 endbit=3
 
-[varbit_399]
+[ics_metembalmer]
 basevar=ics_little_multi
 startbit=4
 endbit=4
 
-[varbit_400]
+[ics_little_embalmer_multi]
 basevar=ics_little_multi
 startbit=5
 endbit=7
 
-[varbit_401]
+[ics_gotsalt]
 basevar=ics_little_multi
 startbit=5
 endbit=5
 
-[varbit_402]
+[ics_gotsap]
 basevar=ics_little_multi
 startbit=6
 endbit=6
 
-[varbit_403]
+[ics_gotlinen]
 basevar=ics_little_multi
 startbit=7
 endbit=7
 
-[varbit_404]
+[ics_liverpot_vis]
 basevar=ics_little_multi
 startbit=10
 endbit=10
 
-[varbit_405]
+[ics_lungpot_vis]
 basevar=ics_little_multi
 startbit=11
 endbit=11
 
-[varbit_406]
+[ics_stomachpot_vis]
 basevar=ics_little_multi
 startbit=12
 endbit=12
 
-[varbit_407]
+[ics_intestinespot_vis]
 basevar=ics_little_multi
 startbit=13
 endbit=13
 
-[varbit_408]
+[ics_little_priestvis]
 basevar=ics_little_multi
 startbit=14
 endbit=15
 
-[varbit_409]
+[ics_little_tilecount]
 basevar=ics_little_multi
 startbit=16
 endbit=18
 
-[varbit_410]
+[ics_scarabs]
 basevar=ics_little_multi
 startbit=19
 endbit=19
 
-[varbit_411]
+[ics_metsphinx]
 basevar=ics_little_multi
 startbit=21
 endbit=21
 
-[varbit_412]
+[ics_metcarpenter]
 basevar=ics_little_multi
 startbit=22
 endbit=22
 
-[varbit_413]
+[ics_havecat]
 basevar=ics_little_multi
 startbit=23
 endbit=24
 
-[varbit_414]
+[ics_sphinx_robbedcat]
 basevar=ics_little_multi
 startbit=25
 endbit=25
 
-[varbit_415]
+[ics_wanderermulti]
 basevar=ics_little_multi
 startbit=26
 endbit=27
 
-[varbit_416]
+[ics_outpit]
 basevar=ics_little_multi
 startbit=28
 endbit=28
 
-[varbit_417]
+[ics_sarcophigi_gotstuffcounter]
 basevar=ics_little_multi
 startbit=29
 endbit=31
 
-[varbit_418]
+[ics_little_var]
 basevar=main_ics_var
 startbit=0
 endbit=4
 
-[varbit_419]
+[ics_suntrapgotsalt]
 basevar=main_ics_var
 startbit=5
 endbit=5
 
-[varbit_420]
+[ics_tile1]
 basevar=main_ics_var
 startbit=6
 endbit=6
 
-[varbit_421]
+[ics_tile2]
 basevar=main_ics_var
 startbit=7
 endbit=7
 
-[varbit_422]
+[ics_tile3]
 basevar=main_ics_var
 startbit=8
 endbit=8
 
-[varbit_423]
+[ics_tile4]
 basevar=main_ics_var
 startbit=9
 endbit=9
 
-[varbit_424]
+[ics_tile5]
 basevar=main_ics_var
 startbit=10
 endbit=10
 
-[varbit_425]
+[ics_tile6]
 basevar=main_ics_var
 startbit=11
 endbit=11
 
-[varbit_426]
+[ics_tile7]
 basevar=main_ics_var
 startbit=12
 endbit=12
 
-[varbit_427]
+[ics_tile8]
 basevar=main_ics_var
 startbit=13
 endbit=13
 
-[varbit_428]
+[ics_tile9]
 basevar=main_ics_var
 startbit=14
 endbit=14
 
-[varbit_429]
+[ics_tile10]
 basevar=main_ics_var
 startbit=15
 endbit=15
 
-[varbit_430]
+[ics_tile11]
 basevar=main_ics_var
 startbit=16
 endbit=16
 
-[varbit_431]
+[ics_tile12]
 basevar=main_ics_var
 startbit=17
 endbit=17
 
-[varbit_432]
+[ics_tile13]
 basevar=main_ics_var
 startbit=18
 endbit=18
 
-[varbit_433]
+[ics_tile14]
 basevar=main_ics_var
 startbit=19
 endbit=19
 
-[varbit_434]
+[ics_tile15]
 basevar=main_ics_var
 startbit=20
 endbit=20
 
-[varbit_435]
+[ics_tile16]
 basevar=main_ics_var
 startbit=21
 endbit=21
 
-[varbit_436]
+[ics_tile17]
 basevar=main_ics_var
 startbit=22
 endbit=22
 
-[varbit_437]
+[ics_tile18]
 basevar=main_ics_var
 startbit=23
 endbit=23
 
-[varbit_438]
+[ics_tile19]
 basevar=main_ics_var
 startbit=24
 endbit=24
 
-[varbit_439]
+[ics_tile20]
 basevar=main_ics_var
 startbit=25
 endbit=25
 
-[varbit_440]
+[ics_tile21]
 basevar=main_ics_var
 startbit=26
 endbit=26
 
-[varbit_441]
+[ics_tile22]
 basevar=main_ics_var
 startbit=27
 endbit=27
 
-[varbit_442]
+[ics_tile23]
 basevar=main_ics_var
 startbit=28
 endbit=28
 
-[varbit_443]
+[ics_tile24]
 basevar=main_ics_var
 startbit=29
 endbit=29
 
-[varbit_444]
+[ics_tile25]
 basevar=main_ics_var
 startbit=30
 endbit=30
 
-[varbit_445]
+[ics_tilechecker]
 basevar=main_ics_var
 startbit=6
 endbit=30
 
-[varbit_446]
+[ics_stateofmind]
 basevar=main_ics_var
 startbit=31
 endbit=31
 
-[varbit_447]
+[ics_talked_cataboutpro]
 basevar=ics_little_multi_extra
 startbit=0
 endbit=2
 
-[varbit_448]
+[ics_chestempty]
 basevar=ics_little_multi_extra
 startbit=3
 endbit=3
 
-[varbit_449]
+[ics_specvis]
 basevar=ics_little_multi_extra
 startbit=4
 endbit=4
 
-[varbit_450]
+[ics_givensphinxstatue]
 basevar=ics_little_multi_extra
 startbit=5
 endbit=5
 
-[varbit_451]
+[tog_juna_bowl]
 basevar=tog_minigame
 startbit=0
 endbit=1
 
-[varbit_452]
+[tog_juna_stories]
 basevar=tog_minigame
 startbit=2
 endbit=5
 
-[varbit_453]
+[tog_minigame_collecting]
 basevar=tog_minigame
 startbit=6
 endbit=6
 
-[varbit_454]
+[tog_time_left_tenths]
 basevar=tog_minigame
 startbit=7
 endbit=11
 
-[varbit_455]
+[tog_tears_collected]
 basevar=tog_minigame
 startbit=12
 endbit=20
 
-[varbit_456]
+[tog_qp_before_return]
 basevar=tog_minigame
 startbit=22
 endbit=31
 
-[varbit_457]
+[barrows_killed_ahrim]
 basevar=barrows_kills
 startbit=0
 endbit=0
 
-[varbit_458]
+[barrows_killed_dharok]
 basevar=barrows_kills
 startbit=1
 endbit=1
 
-[varbit_459]
+[barrows_killed_guthan]
 basevar=barrows_kills
 startbit=2
 endbit=2
 
-[varbit_460]
+[barrows_killed_karil]
 basevar=barrows_kills
 startbit=3
 endbit=3
 
-[varbit_461]
+[barrows_killed_torag]
 basevar=barrows_kills
 startbit=4
 endbit=4
 
-[varbit_462]
+[barrows_killed_verac]
 basevar=barrows_kills
 startbit=5
 endbit=5
 
-[varbit_463]
+[barrows_killed_monster]
 basevar=barrows_kills
 startbit=6
 endbit=15
 
-[varbit_464]
+[barrows_killed_count]
 basevar=barrows_kills
 startbit=17
 endbit=31
 
-[varbit_465]
+[barrows_chamber_a]
 basevar=barrows
 startbit=6
 endbit=6
 
-[varbit_466]
+[barrows_chamber_c]
 basevar=barrows
 startbit=7
 endbit=7
 
-[varbit_467]
+[barrows_chamber_g]
 basevar=barrows
 startbit=8
 endbit=8
 
-[varbit_468]
+[barrows_chamber_i]
 basevar=barrows
 startbit=9
 endbit=9
 
-[varbit_469]
+[barrows_door_a]
 basevar=barrows
 startbit=10
 endbit=10
 
-[varbit_470]
+[barrows_door_b]
 basevar=barrows
 startbit=11
 endbit=11
 
-[varbit_471]
+[barrows_door_c]
 basevar=barrows
 startbit=12
 endbit=12
 
-[varbit_472]
+[barrows_door_d]
 basevar=barrows
 startbit=13
 endbit=13
 
-[varbit_473]
+[barrows_door_e]
 basevar=barrows
 startbit=14
 endbit=14
 
-[varbit_474]
+[barrows_door_f]
 basevar=barrows
 startbit=15
 endbit=15
 
-[varbit_475]
+[barrows_door_g]
 basevar=barrows
 startbit=16
 endbit=16
 
-[varbit_476]
+[barrows_door_h]
 basevar=barrows
 startbit=17
 endbit=17
 
-[varbit_477]
+[barrows_door_i]
 basevar=barrows
 startbit=18
 endbit=18
 
-[varbit_478]
+[barrows_door_j]
 basevar=barrows
 startbit=19
 endbit=19
 
-[varbit_479]
+[barrows_door_k]
 basevar=barrows
 startbit=20
 endbit=20
 
-[varbit_480]
+[barrows_door_l]
 basevar=barrows
 startbit=21
 endbit=21
 
-[varbit_481]
+[barrows_door_m]
 basevar=barrows
 startbit=22
 endbit=22
 
-[varbit_482]
+[barrows_door_n]
 basevar=barrows
 startbit=23
 endbit=23
 
-[varbit_483]
+[barrows_door_o]
 basevar=barrows
 startbit=24
 endbit=24
 
-[varbit_484]
+[barrows_door_p]
 basevar=barrows
 startbit=25
 endbit=25
 
-[varbit_485]
+[barrows_puzzle]
 basevar=barrows
 startbit=29
 endbit=31
 
-[varbit_486]
+[tog_hacky_fix]
 basevar=tog_minigame
 startbit=21
 endbit=21
 
-[varbit_487]
+[zogre]
 basevar=zombie_ogre
 startbit=0
 endbit=4
 
-[varbit_488]
+[thzfe_prismsearch]
 basevar=zombie_ogre
 startbit=5
 endbit=7
 
-[varbit_489]
+[thzfe_innkeepermugshown]
 basevar=zombie_ogre
 startbit=8
 endbit=8
 
-[varbit_490]
+[thzfe_innkeeperportraitshown]
 basevar=zombie_ogre
 startbit=9
 endbit=9
 
-[varbit_491]
+[thzfe_shownnecrobook]
 basevar=zombie_ogre
 startbit=10
 endbit=10
 
-[varbit_492]
+[thzfe_shownhambook]
 basevar=zombie_ogre
 startbit=11
 endbit=11
 
-[varbit_493]
+[thzfe_showntankard]
 basevar=zombie_ogre
 startbit=12
 endbit=12
 
-[varbit_494]
+[thzfe_shownsignedportrait]
 basevar=zombie_ogre
 startbit=13
 endbit=13
 
-[varbit_495]
+[thzfe_sithik_transformed]
 basevar=zombie_ogre
 startbit=14
 endbit=15
 
-[varbit_496]
+[thzfe_blocking_barricade]
 basevar=zombie_ogre
 startbit=16
 endbit=16
 
-[varbit_497]
+[thzfe_zogre_thief]
 basevar=zombie_ogre
 startbit=17
 endbit=18
 
-[varbit_498]
+[thzfe_makecuredisease]
 basevar=zombie_ogre
 startbit=19
 endbit=19
 
-[varbit_499]
+[thzfe_makebrutalarrow]
 basevar=zombie_ogre
 startbit=20
 endbit=20
 
-[varbit_500]
+[thzfe_makecompozogrebow]
 basevar=zombie_ogre
 startbit=21
 endbit=21
 
-[varbit_501]
+[thzfe_coffinmessage]
 basevar=zombie_ogre
 startbit=22
 endbit=22
 
-[varbit_502]
+[thzfe_sold_balm]
 basevar=zombie_ogre
 startbit=23
 endbit=23
 
-[varbit_503]
+[thzfe_brentle_skele]
 basevar=zombie_ogre
 startbit=24
 endbit=25
 
-[varbit_504]
+[thzfe_prismsold]
 basevar=zombie_ogre
 startbit=26
 endbit=26
 
-[varbit_505]
+[thzfe_cut_scene]
 basevar=zombie_ogre
 startbit=27
 endbit=27
 
-[varbit_506]
+[thzfe_chompyspit]
 basevar=zombie_ogre
 startbit=28
 endbit=30
 
-[varbit_507]
+[thzfe_grish_warning_yes]
 basevar=zombie_ogre
 startbit=31
 endbit=31
@@ -1763,142 +1763,142 @@ basevar=varp_462
 startbit=24
 endbit=31
 
-[varbit_532]
+[lost_tribe_quest]
 basevar=lost_tribe
 startbit=0
 endbit=10
 
-[varbit_533]
+[lost_tribe_returned_brooch]
 basevar=lost_tribe
 startbit=12
 endbit=12
 
-[varbit_534]
+[lost_tribe_ham]
 basevar=lost_tribe
 startbit=13
 endbit=14
 
-[varbit_535]
+[lost_tribe_mistag_denial]
 basevar=lost_tribe
 startbit=15
 endbit=15
 
-[varbit_536]
+[lost_tribe_maze_warned]
 basevar=lost_tribe
 startbit=16
 endbit=16
 
-[varbit_537]
+[lost_tribe_contact]
 basevar=lost_tribe
 startbit=17
 endbit=18
 
-[varbit_538]
+[lost_tribe_hole_2_dug]
 basevar=lost_tribe
 startbit=19
 endbit=19
 
-[varbit_539]
+[lost_tribe_sigmund_accused]
 basevar=lost_tribe
 startbit=20
 endbit=20
 
-[varbit_540]
+[lost_tribe_sigmund_leaving]
 basevar=lost_tribe
 startbit=21
 endbit=21
 
-[varbit_541]
+[lost_tribe_bookmark]
 basevar=lost_tribe
 startbit=22
 endbit=24
 
-[varbit_542]
+[cutscene_status]
 basevar=cutscene_var
 startbit=0
 endbit=0
 
-[varbit_543]
+[cutscene_aid]
 basevar=cutscene_var
 startbit=1
 endbit=1
 
-[varbit_544]
-basevar=varp_467
+[keldagrim_company_brownengine]
+basevar=keldagrim_companies1
 startbit=0
 endbit=7
 
-[varbit_545]
-basevar=varp_467
+[keldagrim_company_greengemstone]
+basevar=keldagrim_companies1
 startbit=8
 endbit=15
 
-[varbit_546]
-basevar=varp_467
+[keldagrim_company_yellowfortune]
+basevar=keldagrim_companies1
 startbit=16
 endbit=23
 
-[varbit_547]
-basevar=varp_467
+[keldagrim_company_blueopal]
+basevar=keldagrim_companies1
 startbit=24
 endbit=31
 
-[varbit_548]
-basevar=varp_468
+[keldagrim_company_silvercog]
+basevar=keldagrim_companies2
 startbit=0
 endbit=7
 
-[varbit_549]
-basevar=varp_468
+[keldagrim_company_purplepewter]
+basevar=keldagrim_companies2
 startbit=8
 endbit=15
 
-[varbit_550]
-basevar=varp_468
+[keldagrim_company_whitechisel]
+basevar=keldagrim_companies2
 startbit=16
 endbit=23
 
-[varbit_551]
-basevar=varp_468
+[keldagrim_company_brownengine_introduced]
+basevar=keldagrim_companies2
 startbit=24
 endbit=24
 
-[varbit_552]
-basevar=varp_468
+[keldagrim_company_greengemstone_introduced]
+basevar=keldagrim_companies2
 startbit=25
 endbit=25
 
-[varbit_553]
-basevar=varp_468
+[keldagrim_company_yellowfortune_introduced]
+basevar=keldagrim_companies2
 startbit=26
 endbit=26
 
-[varbit_554]
-basevar=varp_468
+[keldagrim_company_blueopal_introduced]
+basevar=keldagrim_companies2
 startbit=27
 endbit=27
 
-[varbit_555]
-basevar=varp_468
+[keldagrim_company_silvercog_introduced]
+basevar=keldagrim_companies2
 startbit=28
 endbit=28
 
-[varbit_556]
-basevar=varp_468
+[keldagrim_company_purplepewter_introduced]
+basevar=keldagrim_companies2
 startbit=29
 endbit=29
 
-[varbit_557]
-basevar=varp_468
+[keldagrim_company_whitechisel_introduced]
+basevar=keldagrim_companies2
 startbit=30
 endbit=30
 
-[varbit_558]
-basevar=varp_468
+[keldagrim_companies_initialized]
+basevar=keldagrim_companies2
 startbit=31
 endbit=31
 
-[varbit_559]
+[keldagrim_kebab_status]
 basevar=keldagrim_temp_var
 startbit=0
 endbit=0
@@ -1958,612 +1958,612 @@ basevar=varp_475
 startbit=0
 endbit=9
 
-[varbit_571]
+[giantdwarf_quest]
 basevar=giantdwarf_main
 startbit=0
 endbit=6
 
-[varbit_572]
+[giantdwarf_veldaban_introduced]
 basevar=giantdwarf_main
 startbit=7
 endbit=7
 
-[varbit_573]
+[giantdwarf_sculptor_introduced]
 basevar=giantdwarf_main
 startbit=8
 endbit=8
 
-[varbit_574]
+[giantdwarf_cousin_introduced]
 basevar=giantdwarf_main
 startbit=9
 endbit=9
 
-[varbit_575]
+[giantdwarf_statue_invis]
 basevar=giantdwarf_main
 startbit=10
 endbit=10
 
-[varbit_576]
+[giantdwarf_model_state]
 basevar=giantdwarf_main
 startbit=11
 endbit=14
 
-[varbit_577]
+[giantdwarf_original_company]
 basevar=giantdwarf_main
 startbit=15
 endbit=18
 
-[varbit_578]
+[giantdwarf_current_company]
 basevar=giantdwarf_main
 startbit=19
 endbit=22
 
-[varbit_579]
+[giantdwarf_cutscene_guard_visible]
 basevar=giantdwarf_main
 startbit=23
 endbit=23
 
-[varbit_580]
+[giantdwarf_pie_given]
 basevar=giantdwarf_main
 startbit=24
 endbit=24
 
-[varbit_581]
+[giantdwarf_red_traders_gone]
 basevar=giantdwarf_main
 startbit=25
 endbit=25
 
-[varbit_582]
+[giantdwarf_red_axe_gone]
 basevar=giantdwarf_main
 startbit=26
 endbit=26
 
-[varbit_583]
+[giantdwarf_brothers_toldsuccess]
 basevar=giantdwarf_main
 startbit=27
 endbit=27
 
-[varbit_584]
+[giantdwarf_vermundi_givenbook]
 basevar=giantdwarf_main
 startbit=28
 endbit=28
 
-[varbit_585]
-basevar=varp_483
+[giantdwarf_boots]
+basevar=giantdwarf_subquests
 startbit=0
 endbit=9
 
-[varbit_586]
-basevar=varp_483
+[giantdwarf_torso]
+basevar=giantdwarf_subquests
 startbit=10
 endbit=19
 
-[varbit_587]
-basevar=varp_483
+[giantdwarf_axe]
+basevar=giantdwarf_subquests
 startbit=20
 endbit=25
 
-[varbit_588]
-basevar=varp_483
+[giantdwarf_thurgo]
+basevar=giantdwarf_subquests
 startbit=26
 endbit=31
 
-[varbit_589]
+[marketthief_keldabread]
 basevar=marketthief
 startbit=18
 endbit=18
 
-[varbit_590]
+[marketthief_keldagem]
 basevar=marketthief
 startbit=19
 endbit=19
 
-[varbit_591]
+[marketthief_keldacraft]
 basevar=marketthief
 startbit=20
 endbit=20
 
-[varbit_592]
+[marketthief_keldasilver]
 basevar=marketthief
 startbit=21
 endbit=21
 
-[varbit_593]
+[marketthief_keldacloth]
 basevar=marketthief
 startbit=22
 endbit=22
 
-[varbit_594]
+[marketthief_seed]
 basevar=marketthief
 startbit=16
 endbit=16
 
-[varbit_595]
+[marketthief_farmer]
 basevar=marketthief
 startbit=17
 endbit=17
 
-[varbit_596]
-basevar=varp_279
+[wom_task]
+basevar=awarded_points
 startbit=0
 endbit=5
 
-[varbit_597]
-basevar=varp_279
+[wom_number]
+basevar=awarded_points
 startbit=6
 endbit=9
 
-[varbit_598]
-basevar=varp_279
+[bolren_got_orbs]
+basevar=awarded_points
 startbit=10
 endbit=11
 
-[varbit_599]
-basevar=varp_279
+[gnometracker_h]
+basevar=awarded_points
 startbit=12
 endbit=12
 
-[varbit_600]
-basevar=varp_279
+[gnometracker_y]
+basevar=awarded_points
 startbit=13
 endbit=13
 
-[varbit_601]
-basevar=varp_279
+[gnometracker_x]
+basevar=awarded_points
 startbit=14
 endbit=14
 
-[varbit_602]
-basevar=varp_279
+[ballista]
+basevar=awarded_points
 startbit=15
 endbit=16
 
-[varbit_603]
+[small_essence_pouch]
 basevar=abyssal_pouches1
 startbit=0
 endbit=2
 
-[varbit_604]
+[medium_essence_pouch]
 basevar=abyssal_pouches1
 startbit=3
 endbit=8
 
-[varbit_605]
+[large_essence_pouch]
 basevar=abyssal_pouches1
 startbit=9
 endbit=17
 
-[varbit_606]
+[giant_essence_pouch]
 basevar=abyssal_pouches1
 startbit=18
 endbit=29
 
-[varbit_607]
+[rc_no_tally_required_air]
 basevar=abyssal_warp
 startbit=0
 endbit=0
 
-[varbit_608]
+[rc_no_tally_required_mind]
 basevar=abyssal_warp
 startbit=1
 endbit=1
 
-[varbit_609]
+[rc_no_tally_required_water]
 basevar=abyssal_warp
 startbit=2
 endbit=2
 
-[varbit_610]
+[rc_no_tally_required_earth]
 basevar=abyssal_warp
 startbit=3
 endbit=3
 
-[varbit_611]
+[rc_no_tally_required_fire]
 basevar=abyssal_warp
 startbit=4
 endbit=4
 
-[varbit_612]
+[rc_no_tally_required_body]
 basevar=abyssal_warp
 startbit=5
 endbit=5
 
-[varbit_613]
+[rc_no_tally_required_cosmic]
 basevar=abyssal_warp
 startbit=6
 endbit=6
 
-[varbit_614]
+[rc_no_tally_required_law]
 basevar=abyssal_warp
 startbit=7
 endbit=7
 
-[varbit_615]
+[rc_no_tally_required_nature]
 basevar=abyssal_warp
 startbit=8
 endbit=8
 
-[varbit_616]
+[rc_no_tally_required_chaos]
 basevar=abyssal_warp
 startbit=9
 endbit=9
 
-[varbit_617]
+[rc_no_tally_required_death]
 basevar=abyssal_warp
 startbit=10
 endbit=10
 
-[varbit_618]
+[rc_no_tally_required_soul]
 basevar=abyssal_warp
 startbit=11
 endbit=11
 
-[varbit_619]
+[rc_no_tally_required_blood]
 basevar=abyssal_warp
 startbit=12
 endbit=12
 
-[varbit_620]
+[rcu_essencespot_wizardstower]
 basevar=abyssal_warp
 startbit=13
 endbit=13
 
-[varbit_621]
+[rcu_essencespot_aubury]
 basevar=abyssal_warp
 startbit=14
 endbit=14
 
-[varbit_622]
+[rcu_essencespot_cromperty]
 basevar=abyssal_warp
 startbit=15
 endbit=15
 
-[varbit_623]
+[rcu_essencespot_brimstail]
 basevar=abyssal_warp
 startbit=16
 endbit=16
 
-[varbit_624]
+[rcu_essencespot_wizardsguild]
 basevar=abyssal_warp
 startbit=17
 endbit=17
 
-[varbit_625]
+[rcu_abyssal_generator]
 basevar=abyssal_warp
 startbit=18
 endbit=29
 
-[varbit_626]
+[rcu_abyssal_warning]
 basevar=abyssal_warp
 startbit=30
 endbit=30
 
-[varbit_627]
+[roguesden_puzzle_dial0]
 basevar=roguesden_puzzle
 startbit=0
 endbit=1
 
-[varbit_628]
+[roguesden_puzzle_dial1]
 basevar=roguesden_puzzle
 startbit=2
 endbit=3
 
-[varbit_629]
+[roguesden_puzzle_dial2]
 basevar=roguesden_puzzle
 startbit=4
 endbit=5
 
-[varbit_630]
+[roguesden_puzzle_dial3]
 basevar=roguesden_puzzle
 startbit=6
 endbit=7
 
-[varbit_631]
+[roguesden_puzzle_dial4]
 basevar=roguesden_puzzle
 startbit=8
 endbit=9
 
-[varbit_632]
+[roguesden_puzzle_dial5]
 basevar=roguesden_puzzle
 startbit=10
 endbit=11
 
-[varbit_633]
+[roguesden_puzzle_dial6]
 basevar=roguesden_puzzle
 startbit=12
 endbit=13
 
-[varbit_634]
+[roguesden_puzzle_dial7]
 basevar=roguesden_puzzle
 startbit=14
 endbit=15
 
-[varbit_635]
+[roguesden_puzzle_dial8]
 basevar=roguesden_puzzle
 startbit=16
 endbit=17
 
-[varbit_636]
+[roguesden_puzzle_gear]
 basevar=roguesden_puzzle
 startbit=18
 endbit=20
 
-[varbit_637]
+[roguesden_puzzle_geara]
 basevar=roguesden_puzzle
 startbit=21
 endbit=21
 
-[varbit_638]
+[roguesden_puzzle_gearb]
 basevar=roguesden_puzzle
 startbit=22
 endbit=22
 
-[varbit_639]
+[roguesden_puzzle_gearc]
 basevar=roguesden_puzzle
 startbit=23
 endbit=23
 
-[varbit_640]
-basevar=varp_495
+[roguesden_started]
+basevar=roguesden
 startbit=0
 endbit=0
 
-[varbit_641]
-basevar=varp_495
+[roguesden_progress]
+basevar=roguesden
 startbit=1
 endbit=31
 
-[varbit_642]
+[duelwornoptions]
 basevar=dueloptions
 startbit=14
 endbit=27
 
-[varbit_643]
+[duelwornoptions0]
 basevar=dueloptions
 startbit=14
 endbit=14
 
-[varbit_644]
+[duelwornoptions1]
 basevar=dueloptions
 startbit=15
 endbit=15
 
-[varbit_645]
+[duelwornoptions2]
 basevar=dueloptions
 startbit=16
 endbit=16
 
-[varbit_646]
+[duelwornoptions3]
 basevar=dueloptions
 startbit=17
 endbit=17
 
-[varbit_647]
+[duelwornoptions4]
 basevar=dueloptions
 startbit=18
 endbit=18
 
-[varbit_648]
+[duelwornoptions5]
 basevar=dueloptions
 startbit=19
 endbit=19
 
-[varbit_649]
+[duelwornoptions6]
 basevar=dueloptions
 startbit=20
 endbit=20
 
-[varbit_650]
+[duelwornoptions7]
 basevar=dueloptions
 startbit=21
 endbit=21
 
-[varbit_651]
+[duelwornoptions8]
 basevar=dueloptions
 startbit=22
 endbit=22
 
-[varbit_652]
+[duelwornoptions9]
 basevar=dueloptions
 startbit=23
 endbit=23
 
-[varbit_653]
+[duelwornoptions10]
 basevar=dueloptions
 startbit=24
 endbit=24
 
-[varbit_654]
+[duelwornoptions11]
 basevar=dueloptions
 startbit=25
 endbit=25
 
-[varbit_655]
+[duelwornoptions12]
 basevar=dueloptions
 startbit=26
 endbit=26
 
-[varbit_656]
+[duelwornoptions13]
 basevar=dueloptions
 startbit=27
 endbit=27
 
-[varbit_657]
+[rd_main]
 basevar=recruitmentdrive
 startbit=0
 endbit=2
 
-[varbit_658]
+[rd_room_order]
 basevar=recruitmentdrive
 startbit=3
 endbit=14
 
-[varbit_659]
+[rd_room1_complete]
 basevar=recruitmentdrive
 startbit=15
 endbit=15
 
-[varbit_660]
+[rd_room2_complete]
 basevar=recruitmentdrive
 startbit=16
 endbit=16
 
-[varbit_661]
+[rd_room3_complete]
 basevar=recruitmentdrive
 startbit=17
 endbit=17
 
-[varbit_662]
+[rd_room4_complete]
 basevar=recruitmentdrive
 startbit=18
 endbit=18
 
-[varbit_663]
+[rd_room5_complete]
 basevar=recruitmentdrive
 startbit=19
 endbit=19
 
-[varbit_664]
+[rd_room6_complete]
 basevar=recruitmentdrive
 startbit=20
 endbit=20
 
-[varbit_665]
+[rd_room7_complete]
 basevar=recruitmentdrive
 startbit=21
 endbit=21
 
-[varbit_666]
+[rd_templock_1]
 basevar=rd_rooms_tempvar
 startbit=0
 endbit=7
 
-[varbit_667]
+[rd_templock_2]
 basevar=rd_rooms_tempvar
 startbit=8
 endbit=22
 
-[varbit_668]
+[falador_spawn]
 basevar=recruitmentdrive
 startbit=22
 endbit=22
 
-[varbit_669]
+[rd_male_at_start]
 basevar=recruitmentdrive
 startbit=23
 endbit=23
 
-[varbit_670]
+[rd_room1_initiated]
 basevar=recruitmentdrive
 startbit=24
 endbit=24
 
-[varbit_671]
+[rd_got_vinegar]
 basevar=recruitmentdrive
 startbit=25
 endbit=25
 
-[varbit_672]
+[rd_got_water]
 basevar=recruitmentdrive
 startbit=26
 endbit=26
 
-[varbit_673]
+[rd_got_copsulph]
 basevar=recruitmentdrive
 startbit=27
 endbit=27
 
-[varbit_674]
+[rd_got_gypsum]
 basevar=recruitmentdrive
 startbit=28
 endbit=28
 
-[varbit_675]
+[rd_got_salt]
 basevar=recruitmentdrive
 startbit=29
 endbit=29
 
-[varbit_676]
+[rd_got_n2o]
 basevar=recruitmentdrive
 startbit=30
 endbit=30
 
-[varbit_677]
+[rd_got_tin]
 basevar=recruitmentdrive
 startbit=31
 endbit=31
 
-[varbit_678]
+[rd_got_copore]
 basevar=rd_rooms_tempvar
 startbit=23
 endbit=23
 
-[varbit_679]
+[rd_spare_water]
 basevar=rd_rooms_tempvar
 startbit=24
 endbit=27
 
-[varbit_680]
+[rd_foxleft]
 basevar=rd_rooms_tempvar2
 startbit=0
 endbit=2
 
-[varbit_681]
+[rd_foxright]
 basevar=rd_rooms_tempvar2
 startbit=3
 endbit=6
 
-[varbit_682]
+[rd_chickleft]
 basevar=rd_rooms_tempvar2
 startbit=7
 endbit=9
 
-[varbit_683]
+[rd_chickright]
 basevar=rd_rooms_tempvar2
 startbit=10
 endbit=13
 
-[varbit_684]
+[rd_grainleft]
 basevar=rd_rooms_tempvar2
 startbit=14
 endbit=16
 
-[varbit_685]
+[rd_grainright]
 basevar=rd_rooms_tempvar2
 startbit=17
 endbit=20
 
-[varbit_686]
+[rd_room6_stone_door]
 basevar=rd_rooms_tempvar
 startbit=28
 endbit=31
 
-[varbit_687]
+[rd_react_on_spade]
 basevar=rd_rooms_tempvar2
 startbit=21
 endbit=21
 
-[varbit_688]
+[rd_gypsum_in_tin]
 basevar=rd_rooms_tempvar2
 startbit=22
 endbit=22
 
-[varbit_689]
+[rd_water_in_tin]
 basevar=rd_rooms_tempvar2
 startbit=23
 endbit=23
 
-[varbit_690]
+[rd_room6_hint1]
 basevar=rd_rooms_tempvar2
 startbit=24
 endbit=24
 
-[varbit_691]
+[rd_room1_intro_chat]
 basevar=rd_rooms_tempvar2
 startbit=25
 endbit=25
 
-[varbit_692]
+[rd_spoke_to_tiffy]
 basevar=rd_rooms_tempvar2
 startbit=26
 endbit=26
@@ -2603,448 +2603,448 @@ basevar=xplamp
 startbit=18
 endbit=31
 
-[varbit_700]
+[farming_tree_varbit_1]
 basevar=farming_tree_varp
 startbit=0
 endbit=7
 
-[varbit_701]
+[farming_tree_varbit_2]
 basevar=farming_tree_varp
 startbit=8
 endbit=15
 
-[varbit_702]
+[farming_tree_varbit_3]
 basevar=farming_tree_varp
 startbit=16
 endbit=23
 
-[varbit_703]
+[farming_tree_varbit_4]
 basevar=farming_tree_varp
 startbit=24
 endbit=31
 
-[varbit_704]
+[farming_fruit_tree_varbit_1]
 basevar=farming_fruit_tree_varp
 startbit=0
 endbit=7
 
-[varbit_705]
+[farming_fruit_tree_varbit_2]
 basevar=farming_fruit_tree_varp
 startbit=8
 endbit=15
 
-[varbit_706]
+[farming_fruit_tree_varbit_3]
 basevar=farming_fruit_tree_varp
 startbit=16
 endbit=23
 
-[varbit_707]
+[farming_fruit_tree_varbit_4]
 basevar=farming_fruit_tree_varp
 startbit=24
 endbit=31
 
-[varbit_708]
+[farming_veg_varbit_1]
 basevar=farming_allotment_varp_1
 startbit=0
 endbit=7
 
-[varbit_709]
+[farming_veg_varbit_2]
 basevar=farming_allotment_varp_1
 startbit=8
 endbit=15
 
-[varbit_710]
+[farming_veg_varbit_3]
 basevar=farming_allotment_varp_1
 startbit=16
 endbit=23
 
-[varbit_711]
+[farming_veg_varbit_4]
 basevar=farming_allotment_varp_1
 startbit=24
 endbit=31
 
-[varbit_712]
+[farming_veg_varbit_5]
 basevar=farming_allotment_varp_2
 startbit=0
 endbit=7
 
-[varbit_713]
+[farming_veg_varbit_6]
 basevar=farming_allotment_varp_2
 startbit=8
 endbit=15
 
-[varbit_714]
+[farming_veg_varbit_7]
 basevar=farming_allotment_varp_2
 startbit=16
 endbit=23
 
-[varbit_715]
+[farming_veg_varbit_8]
 basevar=farming_allotment_varp_2
 startbit=24
 endbit=31
 
-[varbit_716]
+[farming_hops_varbit_1]
 basevar=farming_hops_varp
 startbit=0
 endbit=7
 
-[varbit_717]
+[farming_hops_varbit_2]
 basevar=farming_hops_varp
 startbit=8
 endbit=15
 
-[varbit_718]
+[farming_hops_varbit_3]
 basevar=farming_hops_varp
 startbit=16
 endbit=23
 
-[varbit_719]
+[farming_hops_varbit_4]
 basevar=farming_hops_varp
 startbit=24
 endbit=31
 
-[varbit_720]
+[farming_spirit_tree_varbit_1]
 basevar=farming_special_tree_varp
 startbit=0
 endbit=5
 
-[varbit_721]
-basevar=varp_514
+[spirit_tree_sarim_compost_varbit]
+basevar=farming_varp_13
 startbit=6
 endbit=7
 
-[varbit_722]
+[farming_spirit_tree_varbit_2]
 basevar=farming_special_tree_varp
 startbit=8
 endbit=13
 
-[varbit_723]
-basevar=varp_514
+[spirit_tree_etc_compost_varbit]
+basevar=farming_varp_13
 startbit=14
 endbit=15
 
-[varbit_724]
+[farming_spirit_tree_varbit_3]
 basevar=farming_special_tree_varp
 startbit=16
 endbit=21
 
-[varbit_725]
-basevar=varp_514
+[spirit_tree_brimhaven_compost_varbit]
+basevar=farming_varp_13
 startbit=22
 endbit=23
 
-[varbit_726]
+[farming_calquat_tree_varbit]
 basevar=farming_special_tree_varp
 startbit=24
 endbit=29
 
-[varbit_727]
+[calquat_compost_varbit]
 basevar=farming_special_tree_varp
 startbit=30
 endbit=31
 
-[varbit_728]
+[farming_flower_varbit_1]
 basevar=farming_flower_varp
 startbit=0
 endbit=7
 
-[varbit_729]
+[farming_flower_varbit_2]
 basevar=farming_flower_varp
 startbit=8
 endbit=15
 
-[varbit_730]
+[farming_flower_varbit_3]
 basevar=farming_flower_varp
 startbit=16
 endbit=23
 
-[varbit_731]
+[farming_flower_varbit_4]
 basevar=farming_flower_varp
 startbit=24
 endbit=31
 
-[varbit_732]
+[farming_bush_varbit_1]
 basevar=farming_bush_varp
 startbit=0
 endbit=7
 
-[varbit_733]
+[farming_bush_varbit_2]
 basevar=farming_bush_varp
 startbit=8
 endbit=15
 
-[varbit_734]
+[farming_bush_varbit_3]
 basevar=farming_bush_varp
 startbit=16
 endbit=23
 
-[varbit_735]
+[farming_bush_varbit_4]
 basevar=farming_bush_varp
 startbit=24
 endbit=31
 
-[varbit_736]
+[brewing_vat_varbit_1]
 basevar=farming_varp_9
 startbit=0
 endbit=7
 
-[varbit_737]
+[brewing_vat_varbit_2]
 basevar=farming_varp_9
 startbit=8
 endbit=15
 
-[varbit_738]
+[brewing_barrel_varbit_1]
 basevar=farming_varp_9
 startbit=16
 endbit=23
 
-[varbit_739]
+[brewing_barrel_varbit_2]
 basevar=farming_varp_9
 startbit=24
 endbit=31
 
-[varbit_740]
-basevar=varp_511
+[farming_compost_bin_varbit_1]
+basevar=farming_varp_10
 startbit=0
 endbit=7
 
-[varbit_741]
-basevar=varp_511
+[farming_compost_bin_varbit_2]
+basevar=farming_varp_10
 startbit=8
 endbit=15
 
-[varbit_742]
-basevar=varp_511
+[farming_compost_bin_varbit_3]
+basevar=farming_varp_10
 startbit=16
 endbit=23
 
-[varbit_743]
-basevar=varp_511
+[farming_compost_bin_varbit_4]
+basevar=farming_varp_10
 startbit=24
 endbit=31
 
-[varbit_744]
-basevar=varp_512
+[farming_cactus_varbit]
+basevar=farming_varp_11
 startbit=0
 endbit=5
 
-[varbit_745]
-basevar=varp_512
+[cactus_compost_varbit]
+basevar=farming_varp_11
 startbit=6
 endbit=7
 
-[varbit_746]
-basevar=varp_512
+[farming_mushroom_varbit]
+basevar=farming_varp_11
 startbit=8
 endbit=13
 
-[varbit_747]
-basevar=varp_512
+[mushroom_compost_varbit]
+basevar=farming_varp_11
 startbit=14
 endbit=15
 
-[varbit_748]
-basevar=varp_512
+[farming_belladonna_varbit]
+basevar=farming_varp_11
 startbit=16
 endbit=21
 
-[varbit_749]
-basevar=varp_512
+[belladonna_compost_varbit]
+basevar=farming_varp_11
 startbit=22
 endbit=23
 
-[varbit_750]
-basevar=varp_512
+[farming_growth_counter]
+basevar=farming_varp_11
 startbit=24
 endbit=31
 
-[varbit_751]
-basevar=varp_513
+[farming_compost_varbit_veg_1]
+basevar=farming_varp_12
 startbit=0
 endbit=1
 
-[varbit_752]
-basevar=varp_513
+[farming_compost_varbit_veg_2]
+basevar=farming_varp_12
 startbit=2
 endbit=3
 
-[varbit_753]
-basevar=varp_513
+[farming_compost_varbit_veg_3]
+basevar=farming_varp_12
 startbit=4
 endbit=5
 
-[varbit_754]
-basevar=varp_513
+[farming_compost_varbit_veg_4]
+basevar=farming_varp_12
 startbit=6
 endbit=7
 
-[varbit_755]
-basevar=varp_513
+[farming_compost_varbit_veg_5]
+basevar=farming_varp_12
 startbit=8
 endbit=9
 
-[varbit_756]
-basevar=varp_513
+[farming_compost_varbit_veg_6]
+basevar=farming_varp_12
 startbit=10
 endbit=11
 
-[varbit_757]
-basevar=varp_513
+[farming_compost_varbit_veg_7]
+basevar=farming_varp_12
 startbit=12
 endbit=13
 
-[varbit_758]
-basevar=varp_513
+[farming_compost_varbit_veg_8]
+basevar=farming_varp_12
 startbit=14
 endbit=15
 
-[varbit_759]
-basevar=varp_513
+[farming_compost_varbit_hops_1]
+basevar=farming_varp_12
 startbit=16
 endbit=17
 
-[varbit_760]
-basevar=varp_513
+[farming_compost_varbit_hops_2]
+basevar=farming_varp_12
 startbit=18
 endbit=19
 
-[varbit_761]
-basevar=varp_513
+[farming_compost_varbit_hops_3]
+basevar=farming_varp_12
 startbit=20
 endbit=21
 
-[varbit_762]
-basevar=varp_513
+[farming_compost_varbit_hops_4]
+basevar=farming_varp_12
 startbit=22
 endbit=23
 
-[varbit_763]
-basevar=varp_513
+[farming_compost_varbit_flower_1]
+basevar=farming_varp_12
 startbit=24
 endbit=25
 
-[varbit_764]
-basevar=varp_513
+[farming_compost_varbit_flower_2]
+basevar=farming_varp_12
 startbit=26
 endbit=27
 
-[varbit_765]
-basevar=varp_513
+[farming_compost_varbit_flower_3]
+basevar=farming_varp_12
 startbit=28
 endbit=29
 
-[varbit_766]
-basevar=varp_513
+[farming_compost_varbit_flower_4]
+basevar=farming_varp_12
 startbit=30
 endbit=31
 
-[varbit_767]
-basevar=varp_514
+[farming_compost_varbit_tree_1]
+basevar=farming_varp_13
 startbit=0
 endbit=1
 
-[varbit_768]
-basevar=varp_514
+[farming_compost_varbit_tree_2]
+basevar=farming_varp_13
 startbit=2
 endbit=3
 
-[varbit_769]
-basevar=varp_514
+[farming_compost_varbit_tree_3]
+basevar=farming_varp_13
 startbit=4
 endbit=5
 
-[varbit_770]
-basevar=varp_514
+[farming_compost_varbit_tree_4]
+basevar=farming_varp_13
 startbit=6
 endbit=7
 
-[varbit_771]
-basevar=varp_514
+[farming_compost_varbit_fruit_tree_1]
+basevar=farming_varp_13
 startbit=8
 endbit=9
 
-[varbit_772]
-basevar=varp_514
+[farming_compost_varbit_fruit_tree_2]
+basevar=farming_varp_13
 startbit=10
 endbit=11
 
-[varbit_773]
-basevar=varp_514
+[farming_compost_varbit_fruit_tree_3]
+basevar=farming_varp_13
 startbit=12
 endbit=13
 
-[varbit_774]
-basevar=varp_514
+[farming_compost_varbit_fruit_tree_4]
+basevar=farming_varp_13
 startbit=14
 endbit=15
 
-[varbit_775]
-basevar=varp_514
+[farming_compost_varbit_bush_1]
+basevar=farming_varp_13
 startbit=16
 endbit=17
 
-[varbit_776]
-basevar=varp_514
+[farming_compost_varbit_bush_2]
+basevar=farming_varp_13
 startbit=18
 endbit=19
 
-[varbit_777]
-basevar=varp_514
+[farming_compost_varbit_bush_3]
+basevar=farming_varp_13
 startbit=20
 endbit=21
 
-[varbit_778]
-basevar=varp_514
+[farming_compost_varbit_bush_4]
+basevar=farming_varp_13
 startbit=22
 endbit=23
 
-[varbit_779]
-basevar=varp_514
+[farming_nature_amulet_patch]
+basevar=farming_varp_13
 startbit=24
 endbit=31
 
-[varbit_780]
-basevar=varp_515
+[farming_herb_varbit_1]
+basevar=farming_varp_14
 startbit=0
 endbit=7
 
-[varbit_781]
-basevar=varp_515
+[farming_herb_varbit_2]
+basevar=farming_varp_14
 startbit=8
 endbit=15
 
-[varbit_782]
-basevar=varp_515
+[farming_herb_varbit_3]
+basevar=farming_varp_14
 startbit=16
 endbit=23
 
-[varbit_783]
-basevar=varp_515
+[farming_herb_varbit_4]
+basevar=farming_varp_14
 startbit=24
 endbit=31
 
-[varbit_784]
-basevar=varp_516
+[farming_gardener_varbit]
+basevar=farming_varp_15
 startbit=0
 endbit=23
 
-[varbit_785]
-basevar=varp_516
+[farming_compost_varbit_herb_1]
+basevar=farming_varp_15
 startbit=24
 endbit=25
 
-[varbit_786]
-basevar=varp_516
+[farming_compost_varbit_herb_2]
+basevar=farming_varp_15
 startbit=26
 endbit=27
 
-[varbit_787]
-basevar=varp_516
+[farming_compost_varbit_herb_3]
+basevar=farming_varp_15
 startbit=28
 endbit=29
 
-[varbit_788]
-basevar=varp_516
+[farming_compost_varbit_herb_4]
+basevar=farming_varp_15
 startbit=30
 endbit=31
 
@@ -3088,407 +3088,407 @@ basevar=varp_501
 startbit=30
 endbit=31
 
-[varbit_797]
+[mourning_can_see_eluned]
 basevar=mourning_quest_bits
 startbit=0
 endbit=0
 
-[varbit_798]
+[mourning_mourner_disguise]
 basevar=mourning_quest_bits
 startbit=7
 endbit=7
 
-[varbit_799]
+[mourning_gnome]
 basevar=mourning_quest_bits
 startbit=8
 endbit=11
 
-[varbit_800]
+[mourning_sheep_blue]
 basevar=mourning_quest_bits
 startbit=12
 endbit=12
 
-[varbit_801]
+[mourning_sheep_red]
 basevar=mourning_quest_bits
 startbit=13
 endbit=13
 
-[varbit_802]
+[mourning_sheep_yellow]
 basevar=mourning_quest_bits
 startbit=14
 endbit=14
 
-[varbit_803]
+[mourning_sheep_green]
 basevar=mourning_quest_bits
 startbit=15
 endbit=15
 
-[varbit_804]
+[mourning_gun_ammo]
 basevar=mourning_quest_bits
 startbit=16
 endbit=18
 
-[varbit_805]
+[mourning_elena]
 basevar=mourning_quest_bits
 startbit=19
 endbit=21
 
-[varbit_806]
+[mourning_food_poison1]
 basevar=mourning_quest_bits
 startbit=22
 endbit=22
 
-[varbit_807]
+[mourning_food_poison2]
 basevar=mourning_quest_bits
 startbit=23
 endbit=23
 
-[varbit_808]
+[mourning_food_poison3]
 basevar=mourning_quest_bits
 startbit=24
 endbit=24
 
-[varbit_809]
+[mourning_elena_plot_update]
 basevar=mourning_quest_bits
 startbit=25
 endbit=25
 
-[varbit_810]
+[mourning_eluned_chant]
 basevar=mourning_quest_bits
 startbit=26
 endbit=28
 
-[varbit_811]
+[fremmy_tele_fixy]
 basevar=dagganoth_area_project
 startbit=0
 endbit=0
 
-[varbit_812]
+[dagannoth_island_exposition_spam]
 basevar=dagganoth_area_project
 startbit=11
 endbit=11
 
-[varbit_813]
+[dagannoth_island_warning_spam]
 basevar=dagganoth_area_project
 startbit=12
 endbit=12
 
-[varbit_814]
+[dag_island_quick_travel]
 basevar=dagganoth_area_project
 startbit=13
 endbit=13
 
-[varbit_815]
+[secret_ghost_randomiser]
 basevar=dagganoth_area_project
 startbit=1
 endbit=4
 
-[varbit_816]
+[secret_ghost1_backstory]
 basevar=dagganoth_area_project
 startbit=5
 endbit=5
 
-[varbit_817]
+[secret_ghost2_backstory]
 basevar=dagganoth_area_project
 startbit=6
 endbit=6
 
-[varbit_818]
+[secret_ghost3_backstory]
 basevar=dagganoth_area_project
 startbit=7
 endbit=7
 
-[varbit_819]
+[secret_ghost4_backstory]
 basevar=dagganoth_area_project
 startbit=8
 endbit=8
 
-[varbit_820]
+[secret_ghost5_backstory]
 basevar=dagganoth_area_project
 startbit=9
 endbit=9
 
-[varbit_821]
+[secret_ghost6_backstory]
 basevar=dagganoth_area_project
 startbit=10
 endbit=10
 
-[varbit_822]
+[forget_quest]
 basevar=forget_main_var
 startbit=0
 endbit=7
 
-[varbit_823]
+[forget_farming]
 basevar=forget_main_var
 startbit=8
 endbit=11
 
-[varbit_824]
+[forget_veldaban_exposition]
 basevar=forget_main_var
 startbit=12
 endbit=12
 
-[varbit_825]
+[forget_boarding_removed]
 basevar=forget_main_var
 startbit=13
 endbit=13
 
-[varbit_826]
+[forget_seed2_given]
 basevar=forget_main_var
 startbit=14
 endbit=14
 
-[varbit_827]
+[forget_seed3_given]
 basevar=forget_main_var
 startbit=15
 endbit=15
 
-[varbit_828]
+[forget_seed4_given]
 basevar=forget_main_var
 startbit=16
 endbit=16
 
-[varbit_829]
+[forget_seed2_told]
 basevar=forget_main_var
 startbit=17
 endbit=17
 
-[varbit_830]
+[forget_seed3_told]
 basevar=forget_main_var
 startbit=18
 endbit=18
 
-[varbit_831]
+[forget_seed4_told]
 basevar=forget_main_var
 startbit=19
 endbit=19
 
-[varbit_832]
+[forget_gardener_task]
 basevar=forget_main_var
 startbit=20
 endbit=22
 
-[varbit_833]
+[forget_room2_bookcase]
 basevar=forget_main_var
 startbit=23
 endbit=23
 
-[varbit_834]
+[forget_room2_paper1]
 basevar=forget_main_var
 startbit=24
 endbit=24
 
-[varbit_835]
+[forget_room2_paper2]
 basevar=forget_main_var
 startbit=25
 endbit=25
 
-[varbit_836]
+[forget_brothers_toldsuccess]
 basevar=forget_main_var
 startbit=26
 endbit=26
 
-[varbit_837]
+[forget_region_status]
 basevar=forget_main_var
 startbit=27
 endbit=27
 
-[varbit_838]
+[forget_beer_given]
 basevar=forget_main_var
 startbit=28
 endbit=28
 
-[varbit_839]
+[forget_tunnel_cutscene1]
 basevar=forget_main_var
 startbit=29
 endbit=29
 
-[varbit_840]
+[forget_tunnel_cutscene2]
 basevar=forget_main_var
 startbit=30
 endbit=30
 
-[varbit_841]
+[forget_tunnel_cutscene3]
 basevar=forget_main_var
 startbit=31
 endbit=31
 
-[varbit_842]
+[forget_if1]
 basevar=forget_puzzle_var
 startbit=0
 endbit=1
 
-[varbit_843]
+[forget_if2]
 basevar=forget_puzzle_var
 startbit=2
 endbit=3
 
-[varbit_844]
+[forget_if3]
 basevar=forget_puzzle_var
 startbit=4
 endbit=5
 
-[varbit_845]
+[forget_if4]
 basevar=forget_puzzle_var
 startbit=6
 endbit=7
 
-[varbit_846]
+[forget_if5]
 basevar=forget_puzzle_var
 startbit=8
 endbit=9
 
-[varbit_847]
+[forget_if6]
 basevar=forget_puzzle_var
 startbit=10
 endbit=11
 
-[varbit_848]
+[forget_if7]
 basevar=forget_puzzle_var
 startbit=12
 endbit=13
 
-[varbit_849]
+[forget_if8]
 basevar=forget_puzzle_var
 startbit=14
 endbit=15
 
-[varbit_850]
+[forget_if9]
 basevar=forget_puzzle_var
 startbit=16
 endbit=17
 
-[varbit_851]
+[forget_if10]
 basevar=forget_puzzle_var
 startbit=18
 endbit=19
 
-[varbit_852]
+[forget_if11]
 basevar=forget_puzzle_var
 startbit=20
 endbit=21
 
-[varbit_853]
+[forget_if12]
 basevar=forget_puzzle_var
 startbit=22
 endbit=23
 
-[varbit_854]
+[forget_if13]
 basevar=forget_puzzle_var
 startbit=24
 endbit=25
 
-[varbit_855]
+[forget_if14]
 basevar=forget_puzzle_var
 startbit=26
 endbit=27
 
-[varbit_856]
+[forget_if15]
 basevar=forget_puzzle_var
 startbit=28
 endbit=29
 
-[varbit_857]
+[forget_if16]
 basevar=forget_puzzle_var
 startbit=30
 endbit=31
 
-[varbit_858]
+[forget_if17]
 basevar=forget_puzzle_var2
 startbit=0
 endbit=1
 
-[varbit_859]
+[forget_if18]
 basevar=forget_puzzle_var2
 startbit=2
 endbit=3
 
-[varbit_860]
+[forget_if19]
 basevar=forget_puzzle_var2
 startbit=4
 endbit=5
 
-[varbit_861]
+[forget_num_left]
 basevar=forget_puzzle_var2
 startbit=6
 endbit=13
 
-[varbit_862]
+[forget_num_right]
 basevar=forget_puzzle_var2
 startbit=14
 endbit=21
 
-[varbit_863]
+[forget_start_emptied]
 basevar=forget_puzzle_var2
 startbit=22
 endbit=22
 
-[varbit_864]
+[forget_box1_emptied]
 basevar=forget_puzzle_var2
 startbit=23
 endbit=23
 
-[varbit_865]
+[forget_box2_emptied]
 basevar=forget_puzzle_var2
 startbit=24
 endbit=24
 
-[varbit_866]
+[forget_box3_emptied]
 basevar=forget_puzzle_var2
 startbit=25
 endbit=25
 
-[varbit_867]
+[forget_box4_emptied]
 basevar=forget_puzzle_var2
 startbit=26
 endbit=26
 
-[varbit_868]
+[forget_box5_emptied]
 basevar=forget_puzzle_var2
 startbit=27
 endbit=27
 
-[varbit_869]
+[forget_room1_once]
 basevar=forget_puzzle_var2
 startbit=28
 endbit=28
 
-[varbit_870]
+[forget_room1_listening]
 basevar=forget_puzzle_var2
 startbit=29
 endbit=29
 
-[varbit_871]
+[farming_old_patch_state]
 basevar=farming_state_temp_3
 startbit=0
 endbit=7
 
-[varbit_872]
-basevar=varp_530
+[macro_evil_bob_exposition]
+basevar=macro_evil_bob_var
 startbit=0
 endbit=5
 
-[varbit_873]
-basevar=varp_530
+[macro_evil_bob_trigger]
+basevar=macro_evil_bob_var
 startbit=6
 endbit=10
 
-[varbit_874]
+[lost_n_found_lever_n]
 basevar=macro_transmit
 startbit=0
 endbit=4
 
-[varbit_875]
+[lost_n_found_lever_e]
 basevar=macro_transmit
 startbit=5
 endbit=9
 
-[varbit_876]
+[lost_n_found_lever_s]
 basevar=macro_transmit
 startbit=10
 endbit=14
 
-[varbit_877]
+[lost_n_found_lever_w]
 basevar=macro_transmit
 startbit=15
 endbit=19
@@ -3513,2252 +3513,2157 @@ basevar=xplamp
 startbit=24
 endbit=31
 
-[varbit_882]
-basevar=varp_530
+[macro_evil_bob_attention]
+basevar=macro_evil_bob_var
 startbit=11
 endbit=16
 
-[varbit_883]
-basevar=varp_530
+[macro_evil_bob_spotchosen]
+basevar=macro_evil_bob_var
 startbit=17
 endbit=17
 
-[varbit_884]
-basevar=varp_530
+[macro_evil_bob_fishlocation]
+basevar=macro_evil_bob_var
 startbit=18
 endbit=22
 
-[varbit_885]
+[vill_comm_points]
 basevar=tai_bwo_cleanup
 startbit=0
 endbit=9
 
-[varbit_886]
+[vill_comm_max]
 basevar=tai_bwo_cleanup
 startbit=10
 endbit=19
 
-[varbit_887]
+[villagers_visible]
 basevar=tai_bwo_cleanup
 startbit=20
 endbit=20
 
-[varbit_888]
+[cleanup_progress]
 basevar=tai_bwo_cleanup
 startbit=21
 endbit=23
 
-[varbit_889]
+[broodoomask1]
 basevar=tai_bwo_cleanup
 startbit=24
 endbit=25
 
-[varbit_890]
+[broodoomask2]
 basevar=tai_bwo_cleanup
 startbit=26
 endbit=27
 
-[varbit_891]
+[broodoomask3]
 basevar=tai_bwo_cleanup
 startbit=28
 endbit=29
 
-[varbit_892]
+[chat_sharimika]
 basevar=tai_bwo_villagerchat
 startbit=0
 endbit=2
 
-[varbit_893]
+[chat_mamma]
 basevar=tai_bwo_villagerchat
 startbit=3
 endbit=5
 
-[varbit_894]
+[chat_layleen]
 basevar=tai_bwo_villagerchat
 startbit=6
 endbit=8
 
-[varbit_895]
+[chat_karaday]
 basevar=tai_bwo_villagerchat
 startbit=9
 endbit=11
 
-[varbit_896]
+[chat_safta]
 basevar=tai_bwo_villagerchat
 startbit=12
 endbit=14
 
-[varbit_897]
+[chat_gabooty]
 basevar=tai_bwo_villagerchat
 startbit=15
 endbit=17
 
-[varbit_898]
+[chat_fanellaman]
 basevar=tai_bwo_villagerchat
 startbit=18
 endbit=20
 
-[varbit_899]
+[chat_jag]
 basevar=tai_bwo_villagerchat
 startbit=21
 endbit=23
 
-[varbit_900]
+[chat_murc]
 basevar=tai_bwo_villagerchat
 startbit=24
 endbit=26
 
-[varbit_901]
+[chat_rion]
 basevar=tai_bwo_villagerchat
 startbit=27
 endbit=29
 
-[varbit_902]
+[chat_control]
 basevar=tai_bwo_villagerchat
 startbit=0
 endbit=29
 
-[varbit_903]
+[hardwood_grove_paid]
 basevar=tai_bwo_villagerchat
 startbit=30
 endbit=30
 
-[varbit_904]
+[gabootyshopchat]
 basevar=tai_bwo_villagerchat
 startbit=31
 endbit=31
 
-[varbit_905]
+[tbw_overlayopen]
 basevar=tbw_cleanup_temp
 startbit=0
 endbit=0
 
-[varbit_906]
+[broodoo_attack]
 basevar=tbw_cleanup_temp
 startbit=1
 endbit=1
 
-[varbit_907]
+[favour_percentage]
 basevar=tbw_cleanup_temp
 startbit=2
 endbit=11
 
-[varbit_908]
+[eventchance]
 basevar=tbw_cleanup_temp
 startbit=12
 endbit=14
 
-[varbit_909]
+[reinforcemessage]
 basevar=tbw_cleanup_temp
 startbit=15
 endbit=15
 
-[varbit_910]
+[roguetrader_started]
 basevar=roguetrader_var
 startbit=0
 endbit=1
 
-[varbit_911]
+[roguetrader_blackjacks]
 basevar=roguetrader_var
 startbit=2
 endbit=4
 
-[varbit_912]
+[roguetrader_clothes]
 basevar=roguetrader_var
 startbit=5
 endbit=7
 
-[varbit_913]
+[roguetrader_runes]
 basevar=roguetrader_var
 startbit=8
 endbit=10
 
-[varbit_914]
+[roguetrader_cheapflights]
 basevar=roguetrader_var
 startbit=11
 endbit=11
 
-[varbit_915]
+[roguetrader_justchanged_garments]
 basevar=roguetrader_var
 startbit=12
 endbit=12
 
-[varbit_916]
+[roguetrader_justchanged_weapons]
 basevar=roguetrader_var
 startbit=13
 endbit=14
 
-[varbit_917]
+[roguetrader_justobt_runes]
 basevar=roguetrader_var
 startbit=15
 endbit=15
 
-[varbit_918]
+[roguetrader_bj_outforthecount]
 basevar=roguetrader_var
 startbit=16
 endbit=16
 
-[varbit_919]
+[roguetrader_bj_urchingloat]
 basevar=roguetrader_var
 startbit=17
 endbit=17
 
-[varbit_920]
+[roguetrader_bjtold_ali]
 basevar=roguetrader_var
 startbit=18
 endbit=18
 
-[varbit_921]
+[roguetrader_playing_sudoku]
 basevar=roguetrader_var
 startbit=19
 endbit=19
 
-[varbit_922]
+[roguetrader_stallvar]
 basevar=roguetrader_var
 startbit=20
 endbit=23
 
-[varbit_923]
+[roguetrader_failedflag]
 basevar=rogue_suduku1
 startbit=0
 endbit=0
 
-[varbit_924]
+[roguetrader_linechecker]
 basevar=rogue_suduku1
 startbit=1
 endbit=9
 
-[varbit_925]
+[roguetrader_linechecker1]
 basevar=rogue_suduku1
 startbit=1
 endbit=1
 
-[varbit_926]
+[roguetrader_linechecker2]
 basevar=rogue_suduku1
 startbit=2
 endbit=2
 
-[varbit_927]
+[roguetrader_linechecker3]
 basevar=rogue_suduku1
 startbit=3
 endbit=3
 
-[varbit_928]
+[roguetrader_linechecker4]
 basevar=rogue_suduku1
 startbit=4
 endbit=4
 
-[varbit_929]
+[roguetrader_linechecker5]
 basevar=rogue_suduku1
 startbit=5
 endbit=5
 
-[varbit_930]
+[roguetrader_linechecker6]
 basevar=rogue_suduku1
 startbit=6
 endbit=6
 
-[varbit_931]
+[roguetrader_linechecker7]
 basevar=rogue_suduku1
 startbit=7
 endbit=7
 
-[varbit_932]
+[roguetrader_linechecker8]
 basevar=rogue_suduku1
 startbit=8
 endbit=8
 
-[varbit_933]
+[roguetrader_linechecker9]
 basevar=rogue_suduku1
 startbit=9
 endbit=9
 
-[varbit_934]
+[roguetrader_sudokutranspose]
 basevar=rogue_suduku1
 startbit=10
 endbit=15
 
-[varbit_935]
-basevar=varp_542
+[blast_furnace_pumping]
+basevar=blast_furnace
 startbit=0
 endbit=0
 
-[varbit_936]
+[blast_furnace_bars_hot]
 basevar=blast_furnace_readings
 startbit=8
 endbit=9
 
-[varbit_937]
+[blast_furnace_temperature_reading]
 basevar=blast_furnace_readings
 startbit=0
 endbit=7
 
-[varbit_938]
+[blast_furnace_broken_pipe_reading]
 basevar=blast_furnace_readings
 startbit=10
 endbit=10
 
-[varbit_939]
+[blast_furnace_fuel_low_reading]
 basevar=blast_furnace_readings
 startbit=11
 endbit=11
 
-[varbit_940]
+[blast_furnace_coal_required]
 basevar=blast_furnace_readings
 startbit=12
 endbit=29
 
-[varbit_941]
+[blast_furnace_bronze_bars]
 basevar=blast_furnace_1
 startbit=0
 endbit=7
 
-[varbit_942]
+[blast_furnace_iron_bars]
 basevar=blast_furnace_1
 startbit=8
 endbit=15
 
-[varbit_943]
+[blast_furnace_steel_bars]
 basevar=blast_furnace_1
 startbit=16
 endbit=23
 
-[varbit_944]
+[blast_furnace_mithril_bars]
 basevar=blast_furnace_1
 startbit=24
 endbit=31
 
-[varbit_945]
+[blast_furnace_adamantite_bars]
 basevar=blast_furnace_2
 startbit=0
 endbit=7
 
-[varbit_946]
+[blast_furnace_runite_bars]
 basevar=blast_furnace_2
 startbit=8
 endbit=15
 
-[varbit_947]
+[blast_furnace_gold_bars]
 basevar=blast_furnace_2
 startbit=16
 endbit=23
 
-[varbit_948]
+[blast_furnace_silver_bars]
 basevar=blast_furnace_2
 startbit=24
 endbit=31
 
-[varbit_949]
+[blast_furnace_coal]
 basevar=blast_furnace_3
 startbit=0
 endbit=7
 
-[varbit_950]
+[blast_furnace_tin_ore]
 basevar=blast_furnace_3
 startbit=8
 endbit=15
 
-[varbit_951]
+[blast_furnace_iron_ore]
 basevar=blast_furnace_3
 startbit=16
 endbit=23
 
-[varbit_952]
+[blast_furnace_mithril_ore]
 basevar=blast_furnace_3
 startbit=24
 endbit=31
 
-[varbit_953]
+[blast_furnace_adamantite_ore]
 basevar=blast_furnace_4
 startbit=0
 endbit=7
 
-[varbit_954]
+[blast_furnace_runite_ore]
 basevar=blast_furnace_4
 startbit=8
 endbit=15
 
-[varbit_955]
+[blast_furnace_gold_ore]
 basevar=blast_furnace_4
 startbit=16
 endbit=23
 
-[varbit_956]
+[blast_furnace_silver_ore]
 basevar=blast_furnace_4
 startbit=24
 endbit=31
 
-[varbit_957]
+[blast_furnace_perfect_gold_ore]
 basevar=blast_furnace_5
 startbit=0
 endbit=7
 
-[varbit_958]
+[blast_furnace_perfect_gold_bars]
 basevar=blast_furnace_5
 startbit=8
 endbit=15
 
-[varbit_959]
+[blast_furnace_copper_ore]
 basevar=blast_furnace_5
 startbit=16
 endbit=23
 
-[varbit_960]
-basevar=varp_279
+[wom_bankjob]
+basevar=awarded_points
 startbit=17
 endbit=20
 
-[varbit_961]
+[garden_quest]
 basevar=garden_varp_1
 startbit=0
 endbit=5
 
-[varbit_962]
+[garden_cutscene_billybob]
 basevar=garden_varp_1
 startbit=6
 endbit=6
 
-[varbit_963]
+[garden_saradomin_statue_varbit]
 basevar=garden_varp_1
 startbit=7
 endbit=8
 
-[varbit_964]
+[garden_king_statue_varbit]
 basevar=garden_varp_1
 startbit=9
 endbit=10
 
-[varbit_965]
+[garden_trolley_varbit]
 basevar=garden_varp_1
 startbit=11
 endbit=12
 
-[varbit_966]
+[garden_ring_in_well_varbit]
 basevar=garden_varp_1
 startbit=13
 endbit=13
 
-[varbit_967]
+[garden_elstan_varbit]
 basevar=garden_varp_1
 startbit=14
 endbit=16
 
-[varbit_968]
+[garden_lyra_varbit]
 basevar=garden_varp_1
 startbit=17
 endbit=18
 
-[varbit_969]
+[garden_patch_7_varbit]
 basevar=garden_varp_1
 startbit=19
 endbit=19
 
-[varbit_970]
+[garden_patch_8_varbit]
 basevar=garden_varp_1
 startbit=20
 endbit=20
 
-[varbit_971]
+[garden_kragen_varbit]
 basevar=garden_varp_1
 startbit=21
 endbit=22
 
-[varbit_972]
+[garden_kragen_patch_5_varbit]
 basevar=garden_varp_1
 startbit=23
 endbit=23
 
-[varbit_973]
+[garden_kragen_patch_6_varbit]
 basevar=garden_varp_1
 startbit=24
 endbit=24
 
-[varbit_974]
+[garden_patch_5_varbit]
 basevar=garden_varp_1
 startbit=25
 endbit=25
 
-[varbit_975]
+[garden_patch_6_varbit]
 basevar=garden_varp_1
 startbit=26
 endbit=26
 
-[varbit_976]
+[garden_dantaera_varbit]
 basevar=garden_varp_1
 startbit=27
 endbit=28
 
-[varbit_977]
+[garden_althric_varbit]
 basevar=garden_varp_1
 startbit=29
 endbit=30
 
-[varbit_978]
+[garden_first_time_login]
 basevar=garden_varp_1
 startbit=31
 endbit=31
 
-[varbit_979]
+[garden_rosebush_red_varbit]
 basevar=garden_varp_2
 startbit=0
 endbit=2
 
-[varbit_980]
+[garden_rosebush_white_varbit]
 basevar=garden_varp_2
 startbit=3
 endbit=5
 
-[varbit_981]
+[garden_rosebush_pink_varbit]
 basevar=garden_varp_2
 startbit=6
 endbit=8
 
-[varbit_982]
+[garden_delphiniums_varbit]
 basevar=garden_varp_2
 startbit=9
 endbit=11
 
-[varbit_983]
+[garden_snowdrops_varbit]
 basevar=garden_varp_2
 startbit=12
 endbit=14
 
-[varbit_984]
+[garden_orchids_pink_varbit]
 basevar=garden_varp_2
 startbit=15
 endbit=17
 
-[varbit_985]
+[garden_white_tree_varbit]
 basevar=garden_varp_2
 startbit=18
 endbit=21
 
-[varbit_986]
+[garden_orchids_yellow_varbit]
 basevar=garden_varp_2
 startbit=22
 endbit=24
 
-[varbit_987]
+[garden_vines_varbit]
 basevar=garden_varp_2
 startbit=25
 endbit=27
 
-[varbit_988]
+[garden_bernald_varbit]
 basevar=garden_varp_2
 startbit=28
 endbit=30
 
-[varbit_989]
-basevar=varp_555
+[garden_quiz_total]
+basevar=garden_varp_temp
 startbit=0
 endbit=7
 
-[varbit_990]
-basevar=varp_555
+[garden_quiz_count]
+basevar=garden_varp_temp
 startbit=8
 endbit=10
 
-[varbit_991]
-basevar=varp_555
+[garden_quiz_score_a]
+basevar=garden_varp_temp
 startbit=11
 endbit=12
 
-[varbit_992]
-basevar=varp_555
+[garden_quiz_score_b]
+basevar=garden_varp_temp
 startbit=13
 endbit=14
 
-[varbit_993]
-basevar=varp_555
+[garden_quiz_score_c]
+basevar=garden_varp_temp
 startbit=15
 endbit=16
 
-[varbit_994]
+[tzhaar_fightcave_logout]
 basevar=tzhaar_temp
 startbit=0
 endbit=2
 
-[varbit_995]
+[tzhaar_fightcave_logout_full]
 basevar=tzhaar_temp
 startbit=3
 endbit=3
 
-[varbit_996]
+[tzhaar_morphed]
 basevar=tzhaar_temp
 startbit=4
 endbit=4
 
-[varbit_997]
-basevar=varp_562
-startbit=0
-endbit=3
-
-[varbit_998]
-basevar=varp_562
-startbit=4
-endbit=7
-
-[varbit_999]
-basevar=varp_562
-startbit=8
-endbit=11
-
-[varbit_1000]
-basevar=varp_562
-startbit=12
-endbit=15
-
-[varbit_1001]
-basevar=varp_562
-startbit=16
-endbit=19
-
-[varbit_1002]
-basevar=varp_562
-startbit=20
-endbit=23
-
-[varbit_1003]
-basevar=varp_562
-startbit=24
-endbit=27
-
-[varbit_1004]
-basevar=varp_562
-startbit=28
-endbit=31
-
-[varbit_1005]
-basevar=varp_563
-startbit=0
-endbit=3
-
-[varbit_1006]
-basevar=varp_563
-startbit=4
-endbit=7
-
-[varbit_1007]
-basevar=varp_563
-startbit=8
-endbit=21
-
-[varbit_1008]
-basevar=varp_563
-startbit=22
-endbit=22
-
-[varbit_1009]
-basevar=varp_563
-startbit=23
-endbit=25
-
-[varbit_1010]
-basevar=varp_563
-startbit=26
-endbit=28
-
-[varbit_1011]
-basevar=varp_563
-startbit=29
-endbit=30
-
-[varbit_1012]
-basevar=varp_536
-startbit=0
-endbit=13
-
-[varbit_1013]
-basevar=varp_536
-startbit=14
-endbit=27
-
-[varbit_1014]
-basevar=varp_536
-startbit=28
-endbit=29
-
-[varbit_1015]
-basevar=varp_536
-startbit=30
-endbit=30
-
-[varbit_1016]
-basevar=varp_528
+[farming_protection_start]
+basevar=farming_state_temp_2
 startbit=8
 endbit=15
 
-[varbit_1017]
-basevar=varp_528
+[farming_protection_end]
+basevar=farming_state_temp_2
 startbit=0
 endbit=7
 
-[varbit_1018]
-basevar=varp_566
+[farming_growth_probability]
+basevar=farming_growth_data
 startbit=0
 endbit=6
 
-[varbit_1019]
-basevar=varp_566
+[farming_growth_offset_success]
+basevar=farming_growth_data
 startbit=7
 endbit=14
 
-[varbit_1020]
-basevar=varp_566
+[farming_growth_offset_failure]
+basevar=farming_growth_data
 startbit=15
 endbit=22
 
-[varbit_1021]
-basevar=varp_566
+[farming_growth_state_type]
+basevar=farming_growth_data
 startbit=23
 endbit=28
 
-[varbit_1022]
-basevar=varp_566
+[farming_growth_multiplier]
+basevar=farming_growth_data
 startbit=29
 endbit=31
 
-[varbit_1023]
-basevar=varp_566
+[brewing_state_valid]
+basevar=farming_growth_data
 startbit=0
 endbit=0
 
-[varbit_1024]
-basevar=varp_566
+[brewing_multiplier]
+basevar=farming_growth_data
 startbit=1
 endbit=7
 
-[varbit_1025]
-basevar=varp_566
+[brewing_offset_failure_2]
+basevar=farming_growth_data
 startbit=8
 endbit=15
 
-[varbit_1026]
-basevar=varp_566
+[brewing_offset_failure_1]
+basevar=farming_growth_data
 startbit=16
 endbit=23
 
-[varbit_1027]
-basevar=varp_566
+[brewing_offset_success]
+basevar=farming_growth_data
 startbit=24
 endbit=31
 
-[varbit_1028]
+[twocats_quest]
 basevar=twocats_varbit
 startbit=0
 endbit=6
 
-[varbit_1029]
+[twocats_chores_tidyhouse]
 basevar=twocats_varbit
 startbit=7
 endbit=7
 
-[varbit_1030]
+[twocats_chores_warmhuman]
 basevar=twocats_varbit
 startbit=8
 endbit=9
 
-[varbit_1031]
+[twocats_chores_feedhuman]
 basevar=twocats_varbit
 startbit=10
 endbit=12
 
-[varbit_1032]
+[twocats_chores_tidyhuman]
 basevar=twocats_varbit
 startbit=13
 endbit=16
 
-[varbit_1033]
+[twocats_chores_tidygarden]
 basevar=twocats_varbit
 startbit=17
 endbit=20
 
-[varbit_1034]
+[twocats_locator_direction]
 basevar=twocats_varbit
 startbit=21
 endbit=24
 
-[varbit_1035]
+[twocats_gotreward]
 basevar=twocats_varbit
 startbit=25
 endbit=25
 
-[varbit_1036]
+[twocats_reldo]
 basevar=twocats_varbit
 startbit=26
 endbit=26
 
-[varbit_1037]
-basevar=dragon_shield
+[cat_activitylvl]
+basevar=cat_colour
 startbit=0
 endbit=2
 
-[varbit_1038]
-basevar=dragon_shield
+[cat_recentkills]
+basevar=cat_colour
 startbit=3
 endbit=7
 
-[varbit_1039]
-basevar=dragon_shield
+[cat_lastgonehunting]
+basevar=cat_colour
 startbit=8
 endbit=12
 
-[varbit_1040]
-basevar=dragon_shield
+[cat_mousetotal]
+basevar=cat_colour
 startbit=13
 endbit=21
 
-[varbit_1041]
-basevar=dragon_shield
+[cat_stroke]
+basevar=cat_colour
 startbit=22
 endbit=29
 
-[varbit_1042]
-basevar=dragon_shield
+[cat_mood]
+basevar=cat_colour
 startbit=30
 endbit=31
 
-[varbit_1043]
-basevar=varp_569
+[cat_namevar_lettr_1]
+basevar=cat_name
 startbit=0
 endbit=4
 
-[varbit_1044]
-basevar=varp_569
+[cat_namevar_lettr_2]
+basevar=cat_name
 startbit=5
 endbit=9
 
-[varbit_1045]
-basevar=varp_569
+[cat_namevar_lettr_3]
+basevar=cat_name
 startbit=10
 endbit=14
 
-[varbit_1046]
-basevar=varp_569
+[cat_namevar_lettr_4]
+basevar=cat_name
 startbit=15
 endbit=19
 
-[varbit_1047]
-basevar=varp_569
+[cat_namevar_lettr_5]
+basevar=cat_name
 startbit=20
 endbit=24
 
-[varbit_1048]
-basevar=varp_569
+[cat_namevar_lettr_6]
+basevar=cat_name
 startbit=25
 endbit=29
 
-[varbit_1049]
-basevar=varp_569
+[cat_namevar_set]
+basevar=cat_name
 startbit=30
 endbit=30
 
-[varbit_1050]
+[tzhaar_fightpit_orb]
 basevar=tzhaar_temp
 startbit=5
 endbit=7
 
-[varbit_1051]
+[wanted_main]
 basevar=quest_wanted
 startbit=0
 endbit=10
 
-[varbit_1052]
+[wanted_joke_option]
 basevar=quest_wanted
 startbit=11
 endbit=11
 
-[varbit_1053]
+[wanted_commorb_intel]
 basevar=quest_wanted
 startbit=12
 endbit=12
 
-[varbit_1054]
+[wanted_contacted_savant]
 basevar=quest_wanted
 startbit=13
 endbit=13
 
-[varbit_1055]
+[wanted_daquarius_hint]
 basevar=quest_wanted
 startbit=14
 endbit=15
 
-[varbit_1056]
+[wanted_zammy_mage_hint]
 basevar=quest_wanted
 startbit=16
 endbit=17
 
-[varbit_1057]
+[wanted_black_knight_dead]
 basevar=quest_wanted2
 startbit=24
 endbit=24
 
-[varbit_1058]
+[wanted_lord_d_exposition]
 basevar=quest_wanted2
 startbit=25
 endbit=25
 
-[varbit_1059]
+[wanted_novice_spam]
 basevar=quest_wanted2
 startbit=26
 endbit=26
 
-[varbit_1060]
+[wanted_peon_spam]
 basevar=quest_wanted2
 startbit=27
 endbit=27
 
-[varbit_1061]
+[wanted_page_spam]
 basevar=quest_wanted2
 startbit=28
 endbit=28
 
-[varbit_1062]
+[wanted_noble_spam]
 basevar=quest_wanted2
 startbit=29
 endbit=29
 
-[varbit_1063]
+[wanted_adept_spam]
 basevar=quest_wanted2
 startbit=30
 endbit=30
 
-[varbit_1064]
+[wanted_master_spam]
 basevar=quest_wanted2
 startbit=31
 endbit=31
 
-[varbit_1065]
+[wanted_mission1]
 basevar=quest_wanted
 startbit=18
 endbit=18
 
-[varbit_1066]
+[wanted_mission1complete]
 basevar=quest_wanted
 startbit=19
 endbit=19
 
-[varbit_1067]
+[wanted_mission2]
 basevar=quest_wanted
 startbit=20
 endbit=20
 
-[varbit_1068]
+[wanted_mission2complete]
 basevar=quest_wanted
 startbit=21
 endbit=21
 
-[varbit_1069]
+[wanted_mission3]
 basevar=quest_wanted
 startbit=22
 endbit=22
 
-[varbit_1070]
+[wanted_mission3complete]
 basevar=quest_wanted
 startbit=23
 endbit=23
 
-[varbit_1071]
+[wanted_mission4]
 basevar=quest_wanted
 startbit=24
 endbit=24
 
-[varbit_1072]
+[wanted_mission4complete]
 basevar=quest_wanted
 startbit=25
 endbit=25
 
-[varbit_1073]
+[wanted_mission5]
 basevar=quest_wanted
 startbit=26
 endbit=26
 
-[varbit_1074]
+[wanted_mission5complete]
 basevar=quest_wanted
 startbit=27
 endbit=27
 
-[varbit_1075]
+[wanted_mission6]
 basevar=quest_wanted
 startbit=28
 endbit=28
 
-[varbit_1076]
+[wanted_mission6complete]
 basevar=quest_wanted
 startbit=29
 endbit=29
 
-[varbit_1077]
+[wanted_mission7]
 basevar=quest_wanted
 startbit=30
 endbit=30
 
-[varbit_1078]
+[wanted_mission7complete]
 basevar=quest_wanted
 startbit=31
 endbit=31
 
-[varbit_1079]
+[wanted_mission8]
 basevar=quest_wanted2
 startbit=0
 endbit=0
 
-[varbit_1080]
+[wanted_mission8complete]
 basevar=quest_wanted2
 startbit=1
 endbit=1
 
-[varbit_1081]
+[wanted_mission9]
 basevar=quest_wanted2
 startbit=2
 endbit=2
 
-[varbit_1082]
+[wanted_mission9complete]
 basevar=quest_wanted2
 startbit=3
 endbit=3
 
-[varbit_1083]
+[wanted_mission10]
 basevar=quest_wanted2
 startbit=4
 endbit=4
 
-[varbit_1084]
+[wanted_mission10complete]
 basevar=quest_wanted2
 startbit=5
 endbit=5
 
-[varbit_1085]
+[wanted_mission11]
 basevar=quest_wanted2
 startbit=6
 endbit=6
 
-[varbit_1086]
+[wanted_mission11complete]
 basevar=quest_wanted2
 startbit=7
 endbit=7
 
-[varbit_1087]
+[wanted_mission12]
 basevar=quest_wanted2
 startbit=8
 endbit=8
 
-[varbit_1088]
+[wanted_mission12complete]
 basevar=quest_wanted2
 startbit=9
 endbit=9
 
-[varbit_1089]
+[wanted_mission13]
 basevar=quest_wanted2
 startbit=10
 endbit=10
 
-[varbit_1090]
+[wanted_mission13complete]
 basevar=quest_wanted2
 startbit=11
 endbit=11
 
-[varbit_1091]
+[wanted_mission14]
 basevar=quest_wanted2
 startbit=12
 endbit=12
 
-[varbit_1092]
+[wanted_mission14complete]
 basevar=quest_wanted2
 startbit=13
 endbit=13
 
-[varbit_1093]
+[wanted_mission15]
 basevar=quest_wanted2
 startbit=14
 endbit=14
 
-[varbit_1094]
+[wanted_mission15complete]
 basevar=quest_wanted2
 startbit=15
 endbit=15
 
-[varbit_1095]
+[wanted_mission16]
 basevar=quest_wanted2
 startbit=16
 endbit=16
 
-[varbit_1096]
+[wanted_mission16complete]
 basevar=quest_wanted2
 startbit=17
 endbit=17
 
-[varbit_1097]
+[wanted_mission17]
 basevar=quest_wanted2
 startbit=18
 endbit=18
 
-[varbit_1098]
+[wanted_mission17complete]
 basevar=quest_wanted2
 startbit=19
 endbit=19
 
-[varbit_1099]
+[wanted_mission18]
 basevar=quest_wanted2
 startbit=20
 endbit=20
 
-[varbit_1100]
+[wanted_mission18complete]
 basevar=quest_wanted2
 startbit=21
 endbit=21
 
-[varbit_1101]
+[wanted_mission19]
 basevar=quest_wanted2
 startbit=22
 endbit=22
 
-[varbit_1102]
+[wanted_mission19complete]
 basevar=quest_wanted2
 startbit=23
 endbit=23
 
-[varbit_1103]
+[mourning_quest_main]
 basevar=mourning_quest_part2
 startbit=0
 endbit=7
 
-[varbit_1104]
+[mourning_arianwyn_told]
 basevar=mourning_quest_part2
 startbit=13
 endbit=13
 
-[varbit_1105]
+[mourning_arianwyn_asked]
 basevar=mourning_quest_part2
 startbit=14
 endbit=14
 
-[varbit_1106]
+[mourning_temple_mirrors_reset_tray]
 basevar=mourning_quest_part2
 startbit=15
 endbit=20
 
-[varbit_1107]
+[mourning_temple_red_crystal_reset_tray]
 basevar=mourning_quest_part2
 startbit=21
 endbit=21
 
-[varbit_1108]
+[mourning_temple_blue_crystal_reset_tray]
 basevar=mourning_quest_part2
 startbit=22
 endbit=22
 
-[varbit_1109]
+[mourning_temple_orange_crystal_reset_tray]
 basevar=mourning_quest_part2
 startbit=23
 endbit=23
 
-[varbit_1110]
+[mourning_temple_fractured_crystal_1_reset_tray]
 basevar=mourning_quest_part2
 startbit=24
 endbit=24
 
-[varbit_1111]
+[mourning_temple_fractured_crystal_2_reset_tray]
 basevar=mourning_quest_part2
 startbit=25
 endbit=25
 
-[varbit_1112]
+[mourning_temple_parts_1]
 basevar=mourning_quest_part2
 startbit=26
 endbit=26
 
-[varbit_1113]
+[mourning_temple_parts_2]
 basevar=mourning_quest_part2
 startbit=27
 endbit=27
 
-[varbit_1114]
+[mourning_temple_parts_3]
 basevar=mourning_quest_part2
 startbit=28
 endbit=28
 
-[varbit_1115]
+[mourning_temple_parts_4]
 basevar=mourning_quest_part2
 startbit=29
 endbit=29
 
-[varbit_1116]
+[mourning_temple_parts_5]
 basevar=mourning_quest_part2
 startbit=30
 endbit=30
 
-[varbit_1117]
+[mourning_temple_parts_6]
 basevar=mourning_quest_part2
 startbit=31
 endbit=31
 
-[varbit_1118]
-basevar=varp_575
+[mourning_pillar_1_1]
+basevar=mourning_quest_pillers0
 startbit=0
 endbit=3
 
-[varbit_1119]
-basevar=varp_575
+[mourning_pillar_1_3]
+basevar=mourning_quest_pillers0
 startbit=4
 endbit=7
 
-[varbit_1120]
-basevar=varp_575
+[mourning_pillar_1_6]
+basevar=mourning_quest_pillers0
 startbit=8
 endbit=11
 
-[varbit_1121]
-basevar=varp_575
+[mourning_pillar_1_7]
+basevar=mourning_quest_pillers0
 startbit=12
 endbit=15
 
-[varbit_1122]
-basevar=varp_575
+[mourning_pillar_1_10]
+basevar=mourning_quest_pillers0
 startbit=16
 endbit=19
 
-[varbit_1123]
-basevar=varp_575
+[mourning_pillar_1_11]
+basevar=mourning_quest_pillers0
 startbit=20
 endbit=23
 
-[varbit_1124]
-basevar=varp_575
+[mourning_pillar_1_12]
+basevar=mourning_quest_pillers0
 startbit=24
 endbit=27
 
-[varbit_1125]
-basevar=varp_575
+[mourning_pillar_1_13]
+basevar=mourning_quest_pillers0
 startbit=28
 endbit=31
 
-[varbit_1126]
-basevar=varp_576
+[mourning_pillar_1_14]
+basevar=mourning_quest_pillers1
 startbit=0
 endbit=3
 
-[varbit_1127]
-basevar=varp_576
+[mourning_pillar_1_16]
+basevar=mourning_quest_pillers1
 startbit=4
 endbit=7
 
-[varbit_1128]
-basevar=varp_576
+[mourning_pillar_2_2]
+basevar=mourning_quest_pillers1
 startbit=8
 endbit=11
 
-[varbit_1129]
-basevar=varp_576
+[mourning_pillar_2_3]
+basevar=mourning_quest_pillers1
 startbit=12
 endbit=15
 
-[varbit_1130]
-basevar=varp_576
+[mourning_pillar_2_5]
+basevar=mourning_quest_pillers1
 startbit=16
 endbit=19
 
-[varbit_1131]
-basevar=varp_576
+[mourning_pillar_2_6]
+basevar=mourning_quest_pillers1
 startbit=20
 endbit=23
 
-[varbit_1132]
-basevar=varp_576
+[mourning_pillar_2_7]
+basevar=mourning_quest_pillers1
 startbit=24
 endbit=27
 
-[varbit_1133]
-basevar=varp_576
+[mourning_pillar_2_9]
+basevar=mourning_quest_pillers1
 startbit=28
 endbit=31
 
-[varbit_1134]
-basevar=varp_577
+[mourning_pillar_2_11]
+basevar=mourning_quest_pillers2
 startbit=0
 endbit=3
 
-[varbit_1135]
-basevar=varp_577
+[mourning_pillar_2_15]
+basevar=mourning_quest_pillers2
 startbit=4
 endbit=7
 
-[varbit_1136]
-basevar=varp_577
+[mourning_pillar_2_16]
+basevar=mourning_quest_pillers2
 startbit=8
 endbit=11
 
-[varbit_1137]
-basevar=varp_577
+[mourning_pillar_3_1]
+basevar=mourning_quest_pillers2
 startbit=12
 endbit=15
 
-[varbit_1138]
-basevar=varp_577
+[mourning_pillar_3_3]
+basevar=mourning_quest_pillers2
 startbit=16
 endbit=19
 
-[varbit_1139]
-basevar=varp_577
+[mourning_pillar_3_5]
+basevar=mourning_quest_pillers2
 startbit=20
 endbit=23
 
-[varbit_1140]
-basevar=varp_577
+[mourning_pillar_3_6]
+basevar=mourning_quest_pillers2
 startbit=24
 endbit=27
 
-[varbit_1141]
-basevar=varp_577
+[mourning_pillar_3_8]
+basevar=mourning_quest_pillers2
 startbit=28
 endbit=31
 
-[varbit_1142]
-basevar=varp_578
+[mourning_pillar_3_10]
+basevar=mourning_quest_pillers3
 startbit=0
 endbit=3
 
-[varbit_1143]
-basevar=varp_578
+[mourning_pillar_3_11]
+basevar=mourning_quest_pillers3
 startbit=4
 endbit=7
 
-[varbit_1144]
-basevar=varp_578
+[mourning_pillar_3_12]
+basevar=mourning_quest_pillers3
 startbit=8
 endbit=11
 
-[varbit_1145]
-basevar=varp_578
+[mourning_pillar_3_13]
+basevar=mourning_quest_pillers3
 startbit=12
 endbit=15
 
-[varbit_1146]
-basevar=varp_578
+[mourning_pillar_3_15]
+basevar=mourning_quest_pillers3
 startbit=16
 endbit=19
 
-[varbit_1147]
-basevar=varp_578
+[mourning_pillar_3_16]
+basevar=mourning_quest_pillers3
 startbit=20
 endbit=23
 
-[varbit_1148]
-basevar=varp_578
+[mourning_pillar_1_b]
+basevar=mourning_quest_pillers3
 startbit=24
 endbit=24
 
-[varbit_1149]
+[mourning_door_1_1_south]
 basevar=mourning_quest_light_doors
 startbit=0
 endbit=0
 
-[varbit_1150]
+[mourning_door_1_1_east]
 basevar=mourning_quest_light_doors
 startbit=1
 endbit=1
 
-[varbit_1151]
+[mourning_door_1_4_west]
 basevar=mourning_quest_light_doors
 startbit=2
 endbit=2
 
-[varbit_1152]
+[mourning_door_1_13_north]
 basevar=mourning_quest_light_doors
 startbit=3
 endbit=3
 
-[varbit_1153]
+[mourning_door_1_13_east]
 basevar=mourning_quest_light_doors
 startbit=4
 endbit=4
 
-[varbit_1154]
+[mourning_door_1_16_north]
 basevar=mourning_quest_light_doors
 startbit=5
 endbit=5
 
-[varbit_1155]
+[mourning_door_1_16_west]
 basevar=mourning_quest_light_doors
 startbit=6
 endbit=6
 
-[varbit_1156]
+[mourning_door_1_a]
 basevar=mourning_quest_light_doors
 startbit=7
 endbit=7
 
-[varbit_1157]
+[mourning_door_1_b]
 basevar=mourning_quest_light_doors
 startbit=8
 endbit=8
 
-[varbit_1158]
+[mourning_door_1_c]
 basevar=mourning_quest_light_doors
 startbit=9
 endbit=9
 
-[varbit_1159]
+[mourning_door_2_4_west]
 basevar=mourning_quest_light_doors
 startbit=10
 endbit=10
 
-[varbit_1160]
+[mourning_door_2_4_south]
 basevar=mourning_quest_light_doors
 startbit=11
 endbit=11
 
-[varbit_1161]
+[mourning_door_2_16_north]
 basevar=mourning_quest_light_doors
 startbit=12
 endbit=12
 
-[varbit_1162]
+[mourning_door_2_16_west]
 basevar=mourning_quest_light_doors
 startbit=13
 endbit=13
 
-[varbit_1163]
+[mourning_light_temple_1_1_east]
 basevar=mourning_quest_beams1
 startbit=0
 endbit=2
 
-[varbit_1164]
+[mourning_light_temple_1_1_south]
 basevar=mourning_quest_beams1
 startbit=3
 endbit=5
 
-[varbit_1165]
+[mourning_light_temple_1_3_west]
 basevar=mourning_quest_beams1
 startbit=6
 endbit=8
 
-[varbit_1166]
+[mourning_light_temple_1_3_east]
 basevar=mourning_quest_beams1
 startbit=9
 endbit=11
 
-[varbit_1167]
+[mourning_light_temple_1_3_6]
 basevar=mourning_quest_beams1
 startbit=12
 endbit=14
 
-[varbit_1168]
+[mourning_light_temple_1_6_west]
 basevar=mourning_quest_beams1
 startbit=15
 endbit=17
 
-[varbit_1169]
+[mourning_light_temple_1_6_7]
 basevar=mourning_quest_beams1
 startbit=18
 endbit=20
 
-[varbit_1170]
+[mourning_light_temple_1_6_11]
 basevar=mourning_quest_beams1
 startbit=21
 endbit=23
 
-[varbit_1171]
+[mourning_light_temple_1_10_11]
 basevar=mourning_quest_beams1
 startbit=24
 endbit=26
 
-[varbit_1172]
+[mourning_light_temple_1_10_14]
 basevar=mourning_quest_beams1
 startbit=27
 endbit=29
 
-[varbit_1173]
+[mourning_light_temple_1_11_12]
 basevar=mourning_quest_beams2
 startbit=0
 endbit=2
 
-[varbit_1174]
+[mourning_light_temple_1_11_south]
 basevar=mourning_quest_beams2
 startbit=3
 endbit=5
 
-[varbit_1175]
+[mourning_light_temple_1_13_north]
 basevar=mourning_quest_beams2
 startbit=6
 endbit=8
 
-[varbit_1176]
+[mourning_light_temple_1_13_east]
 basevar=mourning_quest_beams2
 startbit=9
 endbit=11
 
-[varbit_1177]
+[mourning_light_temple_1_14_east]
 basevar=mourning_quest_beams2
 startbit=12
 endbit=14
 
-[varbit_1178]
+[mourning_light_temple_1_14_west]
 basevar=mourning_quest_beams2
 startbit=15
 endbit=17
 
-[varbit_1179]
+[mourning_light_temple_1_16_north]
 basevar=mourning_quest_beams2
 startbit=18
 endbit=20
 
-[varbit_1180]
+[mourning_light_temple_1_16_west]
 basevar=mourning_quest_beams2
 startbit=21
 endbit=23
 
-[varbit_1181]
+[mourning_light_temple_1_1_up]
 basevar=mourning_quest_vert_beams1
 startbit=0
 endbit=2
 
-[varbit_1182]
+[mourning_light_temple_1_2_up]
 basevar=mourning_quest_vert_beams1
 startbit=3
 endbit=5
 
-[varbit_1183]
+[mourning_light_temple_1_3_up]
 basevar=mourning_quest_vert_beams1
 startbit=6
 endbit=8
 
-[varbit_1184]
+[mourning_light_temple_1_5_up]
 basevar=mourning_quest_vert_beams1
 startbit=9
 endbit=11
 
-[varbit_1185]
+[mourning_light_temple_1_6_up]
 basevar=mourning_quest_vert_beams1
 startbit=12
 endbit=14
 
-[varbit_1186]
+[mourning_light_temple_1_7_up]
 basevar=mourning_quest_vert_beams1
 startbit=15
 endbit=17
 
-[varbit_1187]
+[mourning_light_temple_1_10_up]
 basevar=mourning_quest_vert_beams1
 startbit=18
 endbit=20
 
-[varbit_1188]
+[mourning_light_temple_1_11_up]
 basevar=mourning_quest_vert_beams1
 startbit=21
 endbit=23
 
-[varbit_1189]
+[mourning_light_temple_1_12_up]
 basevar=mourning_quest_vert_beams1
 startbit=24
 endbit=26
 
-[varbit_1190]
+[mourning_light_temple_1_13_up]
 basevar=mourning_quest_vert_beams1
 startbit=27
 endbit=29
 
-[varbit_1191]
+[mourning_light_temple_1_14_up]
 basevar=mourning_quest_vert_beams2
 startbit=0
 endbit=2
 
-[varbit_1192]
+[mourning_light_temple_1_15_up]
 basevar=mourning_quest_vert_beams2
 startbit=3
 endbit=5
 
-[varbit_1193]
+[mourning_light_temple_1_16_up]
 basevar=mourning_quest_vert_beams2
 startbit=6
 endbit=8
 
-[varbit_1194]
+[mourning_light_temple_2_2_west]
 basevar=mourning_quest_beams2
 startbit=24
 endbit=26
 
-[varbit_1195]
+[mourning_light_temple_2_2_3]
 basevar=mourning_quest_beams2
 startbit=27
 endbit=29
 
-[varbit_1196]
+[mourning_light_temple_2_2_5]
 basevar=mourning_quest_beams3
 startbit=0
 endbit=2
 
-[varbit_1197]
+[mourning_light_temple_2_3_east]
 basevar=mourning_quest_beams3
 startbit=3
 endbit=5
 
-[varbit_1198]
+[mourning_light_temple_2_3_south]
 basevar=mourning_quest_beams3
 startbit=6
 endbit=8
 
-[varbit_1199]
+[mourning_light_temple_2_5_6]
 basevar=mourning_quest_beams3
 startbit=9
 endbit=11
 
-[varbit_1200]
+[mourning_light_temple_2_6_north]
 basevar=mourning_quest_beams3
 startbit=12
 endbit=14
 
-[varbit_1201]
+[mourning_light_temple_2_6_7]
 basevar=mourning_quest_beams3
 startbit=15
 endbit=17
 
-[varbit_1202]
+[mourning_light_temple_2_6_11]
 basevar=mourning_quest_beams3
 startbit=18
 endbit=20
 
-[varbit_1203]
+[mourning_light_temple_2_7_9]
 basevar=mourning_quest_beams3
 startbit=21
 endbit=23
 
-[varbit_1204]
+[mourning_light_temple_2_9_south]
 basevar=mourning_quest_beams3
 startbit=24
 endbit=26
 
-[varbit_1205]
+[mourning_light_temple_2_10_11]
 basevar=mourning_quest_beams3
 startbit=27
 endbit=29
 
-[varbit_1206]
+[mourning_light_temple_2_11_east]
 basevar=mourning_quest_beams4
 startbit=0
 endbit=2
 
-[varbit_1207]
+[mourning_light_temple_2_11_15]
 basevar=mourning_quest_beams4
 startbit=3
 endbit=5
 
-[varbit_1208]
+[mourning_light_temple_2_11_west]
 basevar=mourning_quest_beams4
 startbit=6
 endbit=8
 
-[varbit_1209]
+[mourning_light_temple_2_15_east]
 basevar=mourning_quest_beams4
 startbit=9
 endbit=11
 
-[varbit_1210]
+[mourning_light_temple_2_15_west]
 basevar=mourning_quest_beams4
 startbit=12
 endbit=14
 
-[varbit_1211]
+[mourning_light_temple_2_16_north]
 basevar=mourning_quest_beams4
 startbit=15
 endbit=17
 
-[varbit_1212]
+[mourning_light_temple_2_16_west]
 basevar=mourning_quest_beams4
 startbit=18
 endbit=20
 
-[varbit_1213]
+[mourning_light_temple_2_1_up]
 basevar=mourning_quest_vert_beams2
 startbit=9
 endbit=11
 
-[varbit_1214]
+[mourning_light_temple_2_2_up]
 basevar=mourning_quest_vert_beams2
 startbit=12
 endbit=14
 
-[varbit_1215]
+[mourning_light_temple_2_3_up]
 basevar=mourning_quest_vert_beams2
 startbit=15
 endbit=17
 
-[varbit_1216]
+[mourning_light_temple_2_5_up]
 basevar=mourning_quest_vert_beams2
 startbit=18
 endbit=20
 
-[varbit_1217]
+[mourning_light_temple_2_6_up]
 basevar=mourning_quest_vert_beams2
 startbit=21
 endbit=23
 
-[varbit_1218]
+[mourning_light_temple_2_7_up]
 basevar=mourning_quest_vert_beams2
 startbit=24
 endbit=26
 
-[varbit_1219]
+[mourning_light_temple_2_8_up]
 basevar=mourning_quest_vert_beams2
 startbit=27
 endbit=29
 
-[varbit_1220]
+[mourning_light_temple_2_9_up]
 basevar=mourning_quest_vert_beams3
 startbit=0
 endbit=2
 
-[varbit_1221]
+[mourning_light_temple_2_10_up]
 basevar=mourning_quest_vert_beams3
 startbit=3
 endbit=5
 
-[varbit_1222]
+[mourning_light_temple_2_11_up]
 basevar=mourning_quest_vert_beams3
 startbit=6
 endbit=8
 
-[varbit_1223]
+[mourning_light_temple_2_12_up]
 basevar=mourning_quest_vert_beams3
 startbit=9
 endbit=11
 
-[varbit_1224]
+[mourning_light_temple_2_13_up]
 basevar=mourning_quest_vert_beams3
 startbit=12
 endbit=14
 
-[varbit_1225]
+[mourning_light_temple_2_14_up]
 basevar=mourning_quest_vert_beams3
 startbit=15
 endbit=17
 
-[varbit_1226]
+[mourning_light_temple_2_15_up]
 basevar=mourning_quest_vert_beams3
 startbit=18
 endbit=20
 
-[varbit_1227]
+[mourning_light_temple_2_16_up]
 basevar=mourning_quest_vert_beams3
 startbit=21
 endbit=23
 
-[varbit_1228]
+[mourning_light_temple_3_1_2]
 basevar=mourning_quest_beams4
 startbit=21
 endbit=23
 
-[varbit_1229]
+[mourning_light_temple_3_1_8]
 basevar=mourning_quest_beams4
 startbit=24
 endbit=26
 
-[varbit_1230]
+[mourning_light_temple_3_2_3]
 basevar=mourning_quest_beams4
 startbit=27
 endbit=29
 
-[varbit_1231]
+[mourning_light_temple_3_2_5]
 basevar=mourning_quest_beams5
 startbit=0
 endbit=2
 
-[varbit_1232]
+[mourning_light_temple_3_3_east]
 basevar=mourning_quest_beams5
 startbit=3
 endbit=5
 
-[varbit_1233]
+[mourning_light_temple_3_3_south]
 basevar=mourning_quest_beams5
 startbit=6
 endbit=8
 
-[varbit_1234]
+[mourning_light_temple_3_5_6]
 basevar=mourning_quest_beams5
 startbit=9
 endbit=11
 
-[varbit_1235]
+[mourning_light_temple_3_5_west]
 basevar=mourning_quest_beams5
 startbit=12
 endbit=14
 
-[varbit_1236]
+[mourning_light_temple_3_6_north]
 basevar=mourning_quest_beams5
 startbit=15
 endbit=17
 
-[varbit_1237]
+[mourning_light_temple_3_6_east]
 basevar=mourning_quest_beams5
 startbit=18
 endbit=20
 
-[varbit_1238]
+[mourning_light_temple_3_6_11]
 basevar=mourning_quest_beams5
 startbit=21
 endbit=23
 
-[varbit_1239]
+[mourning_light_temple_3_8_east]
 basevar=mourning_quest_beams5
 startbit=24
 endbit=26
 
-[varbit_1240]
+[mourning_light_temple_3_8_13]
 basevar=mourning_quest_beams5
 startbit=27
 endbit=29
 
-[varbit_1241]
+[mourning_light_temple_3_10_11]
 basevar=mourning_quest_beams6
 startbit=0
 endbit=2
 
-[varbit_1242]
+[mourning_light_temple_3_10_south]
 basevar=mourning_quest_beams6
 startbit=3
 endbit=5
 
-[varbit_1243]
+[mourning_light_temple_3_10_west]
 basevar=mourning_quest_beams6
 startbit=6
 endbit=8
 
-[varbit_1244]
+[mourning_light_temple_3_11_12]
 basevar=mourning_quest_beams6
 startbit=9
 endbit=11
 
-[varbit_1245]
+[mourning_light_temple_3_11_15]
 basevar=mourning_quest_beams6
 startbit=12
 endbit=14
 
-[varbit_1246]
+[mourning_light_temple_3_13_15]
 basevar=mourning_quest_beams6
 startbit=15
 endbit=17
 
-[varbit_1247]
+[mourning_light_temple_3_15_16]
 basevar=mourning_quest_beams6
 startbit=18
 endbit=20
 
-[varbit_1248]
+[mourning_light_temple_3_16_north]
 basevar=mourning_quest_beams6
 startbit=21
 endbit=23
 
-[varbit_1249]
+[mourning_light_temple_1_b_east]
 basevar=mourning_quest_beams6
 startbit=24
 endbit=26
 
-[varbit_1250]
+[mourning_light_temple_1_b_west]
 basevar=mourning_quest_beams6
 startbit=27
 endbit=29
 
-[varbit_1251]
+[mourning_light_temple_1_d_west]
 basevar=mourning_quest_beam_cross2
 startbit=21
 endbit=23
 
-[varbit_1252]
+[mourning_light_temple_3_1_up]
 basevar=mourning_quest_vert_beams3
 startbit=24
 endbit=26
 
-[varbit_1253]
+[mourning_light_temple_3_2_up]
 basevar=mourning_quest_vert_beams3
 startbit=27
 endbit=29
 
-[varbit_1254]
+[mourning_light_temple_3_3_up]
 basevar=mourning_quest_vert_beams4
 startbit=0
 endbit=2
 
-[varbit_1255]
+[mourning_light_temple_3_5_up]
 basevar=mourning_quest_vert_beams4
 startbit=3
 endbit=5
 
-[varbit_1256]
+[mourning_light_temple_3_6_up]
 basevar=mourning_quest_vert_beams4
 startbit=6
 endbit=8
 
-[varbit_1257]
+[mourning_light_temple_3_7_up]
 basevar=mourning_quest_vert_beams4
 startbit=9
 endbit=11
 
-[varbit_1258]
+[mourning_light_temple_3_8_up]
 basevar=mourning_quest_vert_beams4
 startbit=12
 endbit=14
 
-[varbit_1259]
+[mourning_light_temple_3_9_up]
 basevar=mourning_quest_vert_beams4
 startbit=15
 endbit=17
 
-[varbit_1260]
+[mourning_light_temple_3_10_up]
 basevar=mourning_quest_vert_beams4
 startbit=18
 endbit=20
 
-[varbit_1261]
+[mourning_light_temple_3_11_up]
 basevar=mourning_quest_vert_beams4
 startbit=21
 endbit=23
 
-[varbit_1262]
+[mourning_light_temple_3_12_up]
 basevar=mourning_quest_vert_beams4
 startbit=24
 endbit=26
 
-[varbit_1263]
+[mourning_light_temple_3_13_up]
 basevar=mourning_quest_vert_beams4
 startbit=27
 endbit=29
 
-[varbit_1264]
+[mourning_light_temple_3_14_up]
 basevar=mourning_quest_vert_beams5
 startbit=0
 endbit=2
 
-[varbit_1265]
+[mourning_light_temple_3_15_up]
 basevar=mourning_quest_vert_beams5
 startbit=3
 endbit=5
 
-[varbit_1266]
+[mourning_light_temple_3_16_up]
 basevar=mourning_quest_vert_beams5
 startbit=6
 endbit=8
 
-[varbit_1267]
+[mourning_pillar_light_cross_1_2]
 basevar=mourning_quest_beam_cross1
 startbit=0
 endbit=5
 
-[varbit_1268]
+[mourning_pillar_light_cross_1_5]
 basevar=mourning_quest_beam_cross1
 startbit=6
 endbit=10
 
-[varbit_1269]
+[mourning_pillar_light_cross_1_15]
 basevar=mourning_quest_beam_cross1
 startbit=11
 endbit=15
 
-[varbit_1270]
+[mourning_pillar_light_cross_2_1]
 basevar=mourning_quest_beam_cross1
 startbit=16
 endbit=20
 
-[varbit_1271]
+[mourning_pillar_light_cross_2_12]
 basevar=mourning_quest_beam_cross1
 startbit=21
 endbit=25
 
-[varbit_1272]
+[mourning_pillar_light_cross_2_13]
 basevar=mourning_quest_beam_cross1
 startbit=26
 endbit=30
 
-[varbit_1273]
+[mourning_pillar_light_cross_2_14]
 basevar=mourning_quest_beam_cross2
 startbit=0
 endbit=5
 
-[varbit_1274]
+[mourning_pillar_light_cross_3_4]
 basevar=mourning_quest_beam_cross2
 startbit=6
 endbit=10
 
-[varbit_1275]
+[mourning_pillar_light_cross_3_7]
 basevar=mourning_quest_beam_cross2
 startbit=11
 endbit=15
 
-[varbit_1276]
+[mourning_pillar_light_cross_3_14]
 basevar=mourning_quest_beam_cross2
 startbit=16
 endbit=20
 
-[varbit_1277]
-basevar=varp_593
+[mourning_dwarf_ticket]
+basevar=mourning_part2_basevar1
 startbit=0
 endbit=1
 
-[varbit_1278]
-basevar=varp_593
+[mourning_dwarf_book]
+basevar=mourning_part2_basevar1
 startbit=2
 endbit=3
 
-[varbit_1279]
-basevar=varp_593
+[mourning_dwarf_key]
+basevar=mourning_part2_basevar1
 startbit=4
 endbit=5
 
-[varbit_1280]
-basevar=varp_593
+[mourning_dwarf_rope]
+basevar=mourning_part2_basevar1
 startbit=6
 endbit=6
 
-[varbit_1281]
-basevar=varp_593
+[mourning_dwarf_spade]
+basevar=mourning_part2_basevar1
 startbit=7
 endbit=7
 
-[varbit_1282]
-basevar=varp_593
+[mourning_dwarf_pickaxe]
+basevar=mourning_part2_basevar1
 startbit=8
 endbit=8
 
-[varbit_1283]
-basevar=varp_593
+[mourning_dwarf_axe]
+basevar=mourning_part2_basevar1
 startbit=9
 endbit=9
 
-[varbit_1284]
-basevar=varp_593
+[mourning_dwarf_knife]
+basevar=mourning_part2_basevar1
 startbit=10
 endbit=10
 
-[varbit_1285]
-basevar=varp_593
+[mourning_dwarf_plank]
+basevar=mourning_part2_basevar1
 startbit=11
 endbit=11
 
-[varbit_1286]
-basevar=varp_593
+[mourning_dwarf_piedish]
+basevar=mourning_part2_basevar1
 startbit=12
 endbit=12
 
-[varbit_1287]
-basevar=varp_593
+[mourning_dwarf_potatosack]
+basevar=mourning_part2_basevar1
 startbit=13
 endbit=13
 
-[varbit_1288]
-basevar=varp_593
+[mourning_dwarf_flourpot]
+basevar=mourning_part2_basevar1
 startbit=14
 endbit=14
 
-[varbit_1289]
-basevar=varp_593
+[mourning_dwarf_milkbucket]
+basevar=mourning_part2_basevar1
 startbit=15
 endbit=15
 
-[varbit_1290]
-basevar=varp_593
+[mourning_dwarf_woolball]
+basevar=mourning_part2_basevar1
 startbit=16
 endbit=16
 
-[varbit_1291]
-basevar=varp_593
+[mourning_dwarf_logs]
+basevar=mourning_part2_basevar1
 startbit=17
 endbit=17
 
-[varbit_1292]
-basevar=varp_593
+[mourning_dwarf_chisel]
+basevar=mourning_part2_basevar1
 startbit=18
 endbit=18
 
-[varbit_1293]
-basevar=varp_593
+[mourning_dwarf_shears]
+basevar=mourning_part2_basevar1
 startbit=19
 endbit=19
 
-[varbit_1294]
-basevar=varp_593
+[mourning_dwarf_needle]
+basevar=mourning_part2_basevar1
 startbit=20
 endbit=20
 
-[varbit_1295]
-basevar=varp_593
+[mourning_dwarf_thread]
+basevar=mourning_part2_basevar1
 startbit=21
 endbit=21
 
-[varbit_1296]
-basevar=varp_593
+[mourning_dwarf_meat]
+basevar=mourning_part2_basevar1
 startbit=22
 endbit=22
 
-[varbit_1297]
-basevar=varp_593
+[mourning_dwarf_nails]
+basevar=mourning_part2_basevar1
 startbit=23
 endbit=23
 
-[varbit_1298]
-basevar=varp_593
+[mourning_dwarf_horndust]
+basevar=mourning_part2_basevar1
 startbit=24
 endbit=24
 
-[varbit_1299]
-basevar=varp_593
+[mourning_dwarf_bar]
+basevar=mourning_part2_basevar1
 startbit=25
 endbit=25
 
-[varbit_1300]
-basevar=varp_593
+[mourning_dwarf_whiteberries]
+basevar=mourning_part2_basevar1
 startbit=26
 endbit=26
 
-[varbit_1301]
-basevar=varp_593
+[mourning_dwarf_hammer]
+basevar=mourning_part2_basevar1
 startbit=27
 endbit=27
 
-[varbit_1302]
-basevar=varp_593
+[mourning_dwarf_cactus]
+basevar=mourning_part2_basevar1
 startbit=28
 endbit=28
 
-[varbit_1303]
-basevar=varp_593
+[mourning_dwarf_skull]
+basevar=mourning_part2_basevar1
 startbit=29
 endbit=29
 
-[varbit_1304]
-basevar=varp_593
+[mourning_dwarf_bones]
+basevar=mourning_part2_basevar1
 startbit=30
 endbit=30
 
-[varbit_1305]
-basevar=varp_593
+[mourning_dwarf_facemask]
+basevar=mourning_part2_basevar1
 startbit=31
 endbit=31
 
-[varbit_1306]
+[mourning_dwarf_rune]
 basevar=mourning_part2_basevar2
 startbit=0
 endbit=0
 
-[varbit_1307]
+[mourning_dwarf_lobsterpot]
 basevar=mourning_part2_basevar2
 startbit=1
 endbit=1
 
-[varbit_1308]
+[mourning_dwarf_fishingrod]
 basevar=mourning_part2_basevar2
 startbit=2
 endbit=2
 
-[varbit_1309]
+[mourning_dwarf_tinderbox]
 basevar=mourning_part2_basevar2
 startbit=3
 endbit=3
 
-[varbit_1310]
+[mourning_dwarf_lockpick]
 basevar=mourning_part2_basevar2
 startbit=4
 endbit=4
 
-[varbit_1311]
+[mourning_dwarf_helm]
 basevar=mourning_part2_basevar2
 startbit=5
 endbit=5
 
-[varbit_1312]
+[mourning_dwarf_apron]
 basevar=mourning_part2_basevar2
 startbit=6
 endbit=6
 
-[varbit_1313]
+[mourning_dwarf_wine]
 basevar=mourning_part2_basevar2
 startbit=7
 endbit=7
 
-[varbit_1314]
+[mourning_dwarf_kebab]
 basevar=mourning_part2_basevar2
 startbit=8
 endbit=8
 
-[varbit_1315]
+[mourning_dwarf_boots]
 basevar=mourning_part2_basevar2
 startbit=9
 endbit=9
 
-[varbit_1316]
+[mourning_dwarf_paste]
 basevar=mourning_part2_basevar2
 startbit=10
 endbit=10
 
-[varbit_1317]
+[mourning_dwarf_redberries]
 basevar=mourning_part2_basevar2
 startbit=11
 endbit=11
 
-[varbit_1318]
+[mourning_dwarf_cheese]
 basevar=mourning_part2_basevar2
 startbit=12
 endbit=12
 
-[varbit_1319]
+[mourning_dwarf_vial]
 basevar=mourning_part2_basevar2
 startbit=13
 endbit=13
 
-[varbit_1320]
+[mourning_dwarf_flax]
 basevar=mourning_part2_basevar2
 startbit=14
 endbit=14
 
-[varbit_1321]
+[mourning_dwarf_ring]
 basevar=mourning_part2_basevar2
 startbit=15
 endbit=15
 
-[varbit_1322]
+[mourning_dwarf_egg]
 basevar=mourning_part2_basevar2
 startbit=16
 endbit=16
 
-[varbit_1323]
+[mourning_dwarf_gloves]
 basevar=mourning_part2_basevar2
 startbit=17
 endbit=17
 
-[varbit_1324]
+[mourning_dwarf_tin]
 basevar=mourning_part2_basevar2
 startbit=18
 endbit=18
 
-[varbit_1325]
+[mourning_dwarf_necklace]
 basevar=mourning_part2_basevar2
 startbit=19
 endbit=19
 
-[varbit_1326]
+[mourning_dwarf_tomato]
 basevar=mourning_part2_basevar2
 startbit=20
 endbit=20
 
-[varbit_1327]
+[mourning_dwarf_startedtask]
 basevar=mourning_part2_basevar2
 startbit=21
 endbit=22
 
-[varbit_1328]
+[mourning_temple_rope]
 basevar=mourning_part2_basevar2
 startbit=23
 endbit=23
 
-[varbit_1329]
+[mourning_temple_mirror]
 basevar=mourning_part2_basevar2
 startbit=24
 endbit=24
 
-[varbit_1330]
+[mourning_light_door_1_c_first_time]
 basevar=mourning_part2_basevar2
 startbit=25
 endbit=25
 
-[varbit_1331]
+[mourning_light_temple_safe_guards]
 basevar=mourning_part2_basevar2
 startbit=26
 endbit=26
@@ -5778,22 +5683,22 @@ basevar=xplamp
 startbit=8
 endbit=8
 
-[varbit_1335]
+[macro_drilldemon_post_1]
 basevar=macro_transmit
 startbit=0
 endbit=1
 
-[varbit_1336]
+[macro_drilldemon_post_2]
 basevar=macro_transmit
 startbit=2
 endbit=3
 
-[varbit_1337]
+[macro_drilldemon_post_3]
 basevar=macro_transmit
 startbit=4
 endbit=5
 
-[varbit_1338]
+[macro_drilldemon_post_4]
 basevar=macro_transmit
 startbit=6
 endbit=7
@@ -5818,713 +5723,712 @@ basevar=varp_537
 startbit=24
 endbit=31
 
-[varbit_1343]
+[aquarium]
 basevar=rimmington_extras_var
 startbit=3
 endbit=8
 
-[varbit_1344]
+[skippy_state]
 basevar=rimmington_extras_var
 startbit=0
 endbit=2
 
-[varbit_1345]
+[ali_knowledge]
 basevar=desert
 startbit=0
 endbit=0
 
-[varbit_1346]
+[ali_gnome_rivalry]
 basevar=desert
 startbit=1
 endbit=1
 
-[varbit_1347]
+[smith_threaten]
 basevar=desert
 startbit=2
 endbit=2
 
-[varbit_1348]
+[farmer_threaten]
 basevar=desert
 startbit=3
 endbit=3
 
-[varbit_1349]
+[tailor_threaten]
 basevar=desert
 startbit=4
 endbit=4
 
-[varbit_1350]
+[guard_threaten]
 basevar=desert
 startbit=5
 endbit=5
 
-[varbit_1351]
+[al_camel_exposit]
 basevar=desert
 startbit=6
 endbit=6
 
-[varbit_1352]
+[al_camel_advicegiven]
 basevar=desert
 startbit=7
 endbit=7
 
-[varbit_1353]
+[desert_alkharid_alis_visible]
 basevar=desert
 startbit=31
 endbit=31
 
-[varbit_1354]
+[deal_barrel]
 basevar=deal_var
 startbit=1
 endbit=4
 
-[varbit_1355]
+[deal_multi_hopper]
 basevar=deal_var
 startbit=5
 endbit=6
 
-[varbit_1356]
+[deal_squidfish]
 basevar=deal_var
 startbit=7
 endbit=10
 
-[varbit_1357]
+[deal_slug]
 basevar=deal_var
 startbit=11
 endbit=14
 
-[varbit_1358]
+[deal_thulhu]
 basevar=deal_var
 startbit=15
 endbit=19
 
-[varbit_1359]
+[deal_multi_pirate_a]
 basevar=deal_var
 startbit=20
 endbit=20
 
-[varbit_1360]
+[deal_multi_pirate_b]
 basevar=deal_var
 startbit=21
 endbit=21
 
-[varbit_1361]
+[deal_multi_pirate_c]
 basevar=deal_var
 startbit=22
 endbit=22
 
-[varbit_1362]
+[deal_multi_pirate_d]
 basevar=deal_var
 startbit=23
 endbit=23
 
-[varbit_1363]
+[deal_multi_pirate_e]
 basevar=deal_var
 startbit=24
 endbit=24
 
-[varbit_1364]
+[deal_multi_pirate_f]
 basevar=deal_var
 startbit=25
 endbit=25
 
-[varbit_1365]
+[deal_diversion]
 basevar=deal_var
 startbit=26
 endbit=28
 
-[varbit_1366]
+[deal_farming]
 basevar=deal_var
 startbit=29
 endbit=31
 
-[varbit_1367]
+[emote_glasswall]
 basevar=emote_access
 startbit=0
 endbit=0
 
-[varbit_1368]
+[emote_glassbox]
 basevar=emote_access
 startbit=1
 endbit=1
 
-[varbit_1369]
+[emote_climbrope]
 basevar=emote_access
 startbit=2
 endbit=2
 
-[varbit_1370]
+[emote_lean]
 basevar=emote_access
 startbit=3
 endbit=3
 
-[varbit_1371]
+[emote_terrified]
 basevar=emote_access
 startbit=4
 endbit=4
 
-[varbit_1372]
+[agrith_quest]
 basevar=agrith_quest_varp
 startbit=0
 endbit=6
 
-[varbit_1373]
+[agrith_incantation_1]
 basevar=agrith_quest_varp
 startbit=7
 endbit=9
 
-[varbit_1374]
+[agrith_incantation_2]
 basevar=agrith_quest_varp
 startbit=10
 endbit=12
 
-[varbit_1375]
+[agrith_incantation_3]
 basevar=agrith_quest_varp
 startbit=13
 endbit=15
 
-[varbit_1376]
+[agrith_incantation_4]
 basevar=agrith_quest_varp
 startbit=16
 endbit=18
 
-[varbit_1377]
+[agrith_incantation_5]
 basevar=agrith_quest_varp
 startbit=19
 endbit=21
 
-[varbit_1378]
+[agrith_kiln]
 basevar=agrith_quest_varp
 startbit=22
 endbit=23
 
-[varbit_1379]
+[agrith_convinced_golem]
 basevar=agrith_quest_varp
 startbit=24
 endbit=25
 
-[varbit_1380]
+[agrith_convinced_dave]
 basevar=agrith_quest_varp
 startbit=26
 endbit=27
 
-[varbit_1381]
+[agrith_badden_uzer]
 basevar=agrith_quest_varp
 startbit=28
 endbit=29
 
-[varbit_1382]
+[agrith_reen_uzer]
 basevar=agrith_quest_varp
 startbit=30
 endbit=31
 
-[varbit_1383]
+[makinghistory_prog]
 basevar=makinghistory
 startbit=0
 endbit=2
 
-[varbit_1384]
+[makinghistory_trader_prog]
 basevar=makinghistory
 startbit=3
 endbit=5
 
-[varbit_1385]
+[makinghistory_warr_prog]
 basevar=makinghistory
 startbit=6
 endbit=8
 
-[varbit_1386]
+[makinghistory_ghost_prog]
 basevar=makinghistory
 startbit=9
 endbit=12
 
-[varbit_1387]
+[makinghistory_melina_pres]
 basevar=makinghistory
 startbit=13
 endbit=13
 
-[varbit_1388]
+[makinghistory_droalak_pres]
 basevar=makinghistory
 startbit=14
 endbit=14
 
-[varbit_1389]
+[makinghistory_minikeynxt]
 basevar=makinghistory
 startbit=15
 endbit=19
 
-[varbit_1390]
+[makinghistory_objloc]
 basevar=makinghistory
 startbit=20
 endbit=20
 
-[varbit_1391]
+[makinghistory_locstatus]
 basevar=makinghistory
 startbit=21
 endbit=31
 
 [varbit_1392]
-basevar=varp_605
+basevar=makinghistory2
 startbit=0
 endbit=0
 
 [varbit_1393]
-basevar=varp_605
+basevar=makinghistory2
 startbit=1
 endbit=12
 
-[varbit_1394]
+[barrows_chest_open]
 basevar=barrows_kills
 startbit=16
 endbit=16
 
-[varbit_1395]
+[vc_note1]
 basevar=ratcatch_var_temp1
 startbit=0
 endbit=6
 
-[varbit_1396]
+[vc_note2]
 basevar=ratcatch_var_temp1
 startbit=7
 endbit=13
 
-[varbit_1397]
+[vc_note3]
 basevar=ratcatch_var_temp1
 startbit=14
 endbit=20
 
-[varbit_1398]
+[vc_note4]
 basevar=ratcatch_var_temp1
 startbit=21
 endbit=27
 
-[varbit_1399]
+[vc_note5]
 basevar=ratcatch_var_temp2
 startbit=0
 endbit=6
 
-[varbit_1400]
+[vc_note6]
 basevar=ratcatch_var_temp2
 startbit=7
 endbit=13
 
-[varbit_1401]
+[vc_note7]
 basevar=ratcatch_var_temp2
 startbit=14
 endbit=20
 
-[varbit_1402]
+[vc_note8]
 basevar=ratcatch_var_temp2
 startbit=21
 endbit=27
 
-[varbit_1403]
+[ratcatch_withdrawfrom_kingrat]
 basevar=ratcatch_var_temp2
 startbit=29
 endbit=29
 
-[varbit_1404]
+[ratcatch_var]
 basevar=main_ratcatch_var
 startbit=0
 endbit=7
 
-[varbit_1405]
+[ratcatch_ratholes]
 basevar=main_ratcatch_var
 startbit=8
 endbit=11
 
-[varbit_1406]
+[ratcatch_rathole_1]
 basevar=main_ratcatch_var
 startbit=8
 endbit=8
 
-[varbit_1407]
+[ratcatch_rathole_2]
 basevar=main_ratcatch_var
 startbit=9
 endbit=9
 
-[varbit_1408]
+[ratcatch_rathole_3]
 basevar=main_ratcatch_var
 startbit=10
 endbit=10
 
-[varbit_1409]
+[ratcatch_rathole_4]
 basevar=main_ratcatch_var
 startbit=11
 endbit=11
 
-[varbit_1410]
+[ratcatch_catknowsdrill]
 basevar=main_ratcatch_var
 startbit=12
 endbit=12
 
-[varbit_1411]
+[vc_note_current]
 basevar=main_ratcatch_var
 startbit=13
 endbit=19
 
-[varbit_1412]
+[vc_fingers_current]
 basevar=main_ratcatch_var
 startbit=13
 endbit=18
 
-[varbit_1413]
+[vc_note_current_hi]
 basevar=main_ratcatch_var
 startbit=19
 endbit=19
 
-[varbit_1414]
+[vc_note_current_finger1]
 basevar=main_ratcatch_var
 startbit=14
 endbit=14
 
-[varbit_1415]
+[vc_note_current_finger2]
 basevar=main_ratcatch_var
 startbit=15
 endbit=15
 
-[varbit_1416]
+[vc_note_current_finger3]
 basevar=main_ratcatch_var
 startbit=16
 endbit=16
 
-[varbit_1417]
+[vc_note_current_finger4]
 basevar=main_ratcatch_var
 startbit=17
 endbit=17
 
-[varbit_1418]
+[vc_note_current_finger5]
 basevar=main_ratcatch_var
 startbit=18
 endbit=18
 
-[varbit_1419]
+[vc_note_current_finger6]
 basevar=main_ratcatch_var
 startbit=19
 endbit=19
 
-[varbit_1420]
+[vc_note_number]
 basevar=main_ratcatch_var
 startbit=20
 endbit=22
 
-[varbit_1421]
+[ratcatch_music_len]
 basevar=main_ratcatch_var
 startbit=23
 endbit=27
 
-[varbit_1422]
+[ratcatch_cathas_expressed]
 basevar=main_ratcatch_var
 startbit=28
 endbit=28
 
-[varbit_1423]
+[ratcatch_ometer]
 basevar=ratcatch_var_multi
 startbit=0
 endbit=6
 
-[varbit_1424]
+[vc_raton_off1]
 basevar=ratcatch_var_multi
 startbit=7
 endbit=7
 
-[varbit_1425]
+[vc_raton_off2]
 basevar=ratcatch_var_multi
 startbit=8
 endbit=8
 
-[varbit_1426]
+[vc_raton_off3]
 basevar=ratcatch_var_multi
 startbit=9
 endbit=9
 
-[varbit_1427]
+[vc_raton_off4]
 basevar=ratcatch_var_multi
 startbit=10
 endbit=10
 
-[varbit_1428]
+[vc_raton_off5]
 basevar=ratcatch_var_multi
 startbit=11
 endbit=11
 
-[varbit_1429]
+[vc_raton_off6]
 basevar=ratcatch_var_multi
 startbit=12
 endbit=12
 
-[varbit_1430]
-basevar=varp_612
+[ratpits_arena]
+basevar=ratpits_var
 startbit=0
 endbit=3
 
-[varbit_1431]
-basevar=varp_612
+[ratpits_kills]
+basevar=ratpits_var
 startbit=4
 endbit=10
 
-[varbit_1432]
-basevar=varp_612
+[ratpits_wager]
+basevar=ratpits_var
 startbit=11
 endbit=27
 
-[varbit_1433]
-basevar=varp_612
+[ratpits_infightflag]
+basevar=ratpits_var
 startbit=28
 endbit=28
 
-[varbit_1434]
-basevar=varp_612
+[ratpits_tactics]
+basevar=ratpits_var
 startbit=29
 endbit=31
 
-[varbit_1435]
+[farming_tools_rake]
 basevar=farming_tools
 startbit=0
 endbit=0
 
-[varbit_1436]
+[farming_tools_dibber]
 basevar=farming_tools
 startbit=1
 endbit=1
 
-[varbit_1437]
+[farming_tools_spade]
 basevar=farming_tools
 startbit=2
 endbit=2
 
-[varbit_1438]
+[farming_tools_secateurs]
 basevar=farming_tools
 startbit=3
 endbit=3
 
-[varbit_1439]
+[farming_tools_wateringcan]
 basevar=farming_tools
 startbit=4
 endbit=7
 
-[varbit_1440]
+[farming_tools_trowel]
 basevar=farming_tools
 startbit=8
 endbit=8
 
-[varbit_1441]
+[farming_tools_buckets]
 basevar=farming_tools
 startbit=9
 endbit=13
 
-[varbit_1442]
+[farming_tools_compost]
 basevar=farming_tools
 startbit=14
 endbit=21
 
-[varbit_1443]
+[farming_tools_supercompost]
 basevar=farming_tools
 startbit=22
 endbit=29
 
-[varbit_1444]
+[elidquest]
 basevar=elid_main
 startbit=0
 endbit=6
 
-[varbit_1445]
+[elid_shiratti]
 basevar=elid_main
 startbit=7
 endbit=7
 
-[varbit_1446]
+[elid_blackgolem]
 basevar=elid_main
 startbit=11
 endbit=11
 
-[varbit_1447]
+[elid_whitegolem]
 basevar=elid_main
 startbit=12
 endbit=12
 
-[varbit_1448]
+[elid_greygolem]
 basevar=elid_main
 startbit=13
 endbit=13
 
-[varbit_1449]
+[elid_miningchannel]
 basevar=elid_main
 startbit=14
 endbit=14
 
-[varbit_1450]
+[elid_thievingchannel]
 basevar=elid_main
 startbit=15
 endbit=15
 
-[varbit_1451]
+[elid_rangingchannel]
 basevar=elid_main
 startbit=16
 endbit=16
 
-[varbit_1452]
+[champions_defeated_earthwarrior]
 basevar=champions_defeated
 startbit=0
 endbit=0
 
-[varbit_1453]
+[champions_defeated_ghoul]
 basevar=champions_defeated
 startbit=1
 endbit=1
 
-[varbit_1454]
+[champions_defeated_giant]
 basevar=champions_defeated
 startbit=2
 endbit=2
 
-[varbit_1455]
+[champions_defeated_goblin]
 basevar=champions_defeated
 startbit=3
 endbit=3
 
-[varbit_1456]
+[champions_defeated_hobgoblin]
 basevar=champions_defeated
 startbit=4
 endbit=4
 
-[varbit_1457]
+[champions_defeated_imp]
 basevar=champions_defeated
 startbit=5
 endbit=5
 
-[varbit_1458]
+[champions_defeated_jogre]
 basevar=champions_defeated
 startbit=6
 endbit=6
 
-[varbit_1459]
+[champions_defeated_lesserdemon]
 basevar=champions_defeated
 startbit=7
 endbit=7
 
-[varbit_1460]
+[champions_defeated_skeleton]
 basevar=champions_defeated
 startbit=8
 endbit=8
 
-[varbit_1461]
+[champions_defeated_zombie]
 basevar=champions_defeated
 startbit=9
 endbit=9
 
-[varbit_1462]
+[champions_defeated_human]
 basevar=champions_defeated
 startbit=10
 endbit=10
 
-[varbit_1463]
-basevar=varp_618
+[spectator_toplevel_enabled]
+basevar=champions_varbit
 startbit=0
 endbit=0
 
 [varbit_1464]
-basevar=varp_618
+basevar=champions_varbit
 startbit=1
 endbit=10
 
-[varbit_1465]
+[devious_main]
 basevar=devious_base
 startbit=0
 endbit=7
 
-[varbit_1466]
+[devious_altar]
 basevar=devious_base
 startbit=22
 endbit=23
 
-[varbit_1467]
+[devious_monk]
 basevar=devious_base
 startbit=27
 endbit=28
 
-[varbit_1468]
+[win05_toyboxes]
 basevar=win05_var
 startbit=0
 endbit=3
 
-[varbit_1469]
+[win05_decboxes]
 basevar=win05_var
 startbit=4
 endbit=7
 
-[varbit_1470]
+[win05_progress]
 basevar=win05_var
 startbit=8
 endbit=10
 
-[varbit_1471]
+[win05_decorating]
 basevar=win05_var
 startbit=11
 endbit=13
 
-[varbit_1472]
+[win05_recv_pressie]
 basevar=win05_var
 startbit=14
 endbit=15
 
-[varbit_1473]
+[win05_pressiebox_count]
 basevar=win05_var
 startbit=16
 endbit=21
 
-[varbit_1474]
+[win05_pressiebox_count_red]
 basevar=win05_var
 startbit=16
 endbit=17
 
-[varbit_1475]
+[win05_pressiebox_count_green]
 basevar=win05_var
 startbit=18
 endbit=19
 
-[varbit_1476]
+[win05_pressiebox_count_blue]
 basevar=win05_var
 startbit=20
 endbit=21
 
-[varbit_1477]
+[win05_deco_count]
 basevar=win05_var
 startbit=22
 endbit=26
 
-[varbit_1478]
+[win05_deco_count_red]
 basevar=win05_var
 startbit=22
 endbit=22
 
-[varbit_1479]
+[win05_deco_count_yellow]
 basevar=win05_var
 startbit=23
 endbit=23
 
-[varbit_1480]
+[win05_deco_count_green]
 basevar=win05_var
 startbit=24
 endbit=24
 
-[varbit_1481]
+[win05_deco_count_blue]
 basevar=win05_var
 startbit=25
 endbit=25
 
-[varbit_1482]
+[win05_deco_count_pink]
 basevar=win05_var
 startbit=26
 endbit=26
 
-[varbit_1483]
+[win05_deco_shape]
 basevar=win05_var
 startbit=27
 endbit=29
 
-[varbit_1484]
-basevar=varp_279
+[farming_bugtracker]
+basevar=awarded_points
 startbit=21
 endbit=21
-

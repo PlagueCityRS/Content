@@ -61,6 +61,8 @@ queue(macro_event_login, 0, 0);
 // logging out when posioned would continue to poison you after logging back in in 2006
 // https://forum.tip.it/topic/76167-poison-effect-on-f2p/
 ~set_poison_login;
+// Update bank pin state on login
+~bankpin_login;
 // update weight-reduction equipment (in the case where you switch from f2p <-> p2p)
 ~update_weight_equipment;
 ~ferment_wines_login;
@@ -87,6 +89,7 @@ if (%tutorial < ^tutorial_complete & ~in_tutorial_island(coord) = true) {
 queue(follower_login, 0, 0);
 if (map_live = true) {
     last_login_info;
+    ~bankpin_welcome;
 }
 
 [proc,initalltabs]

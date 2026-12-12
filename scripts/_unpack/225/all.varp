@@ -79,7 +79,7 @@ protect=no
 
 [action_delay]
 
-[autocast_spell]
+[varp_59]
 scope=perm
 
 [goblinquest]
@@ -88,7 +88,7 @@ scope=perm
 [waterfall_quest]
 scope=perm
 
-[waterfall_golrie_and_puzzle]
+[pillar_waterfall_quest]
 scope=perm
 
 [journey_number]
@@ -198,9 +198,7 @@ scope=perm
 [marketthief]
 scope=perm
 
-[varp_189]
-
-[varp_190]
+[varp_82]
 
 [varp_191]
 
@@ -335,7 +333,8 @@ scope=perm
 
 [varp_278]
 
-[varp_279]
+[awarded_points]
+scope=perm
 
 [varp_280]
 

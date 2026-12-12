@@ -1,0 +1,74 @@
+// uses osrs as source for messages as well as rate for books from bookshelves
+
+[oploc1,_old_bookshelf]
+if (~wom_task_check = false) {
+    return;
+} else {
+    @wom_bookshelf;
+}
+
+[oploc1,bookshelf_old_short_withsphinx]
+if (~wom_task_check = false) {
+    return;
+} else {
+    @wom_bookshelf_sphinx;
+}
+
+[oploc1,_old_bookshelf_toy_horsie]
+if (~wom_task_check = false) {
+    return;
+} else {
+    @wom_bookshelf_toy_horsie;
+}
+
+[oploc1,_old_bookshelf_tinderbox]
+if (~wom_task_check = false) {
+    return;
+} else {
+    @wom_bookshelf_tinderbox;
+}
+
+[label,wom_bookshelf]
+~mesbox("This bookshelf contains lots of antiquarian books.");
+~wom_search_bookshelves;
+
+[label,wom_bookshelf_sphinx]
+~mesbox("This bookshelf contains lots of antiquarian books,|and a curious feline statue.");
+~wom_search_bookshelves;
+
+[label,wom_bookshelf_toy_horsie]
+~mesbox("This bookshelf contains lots of antiquarian books,|and a little toy horsie.");
+~wom_search_bookshelves;
+
+[label,wom_bookshelf_tinderbox]
+if (inv_freespace(inv) > 0) {
+    if (inv_total(inv, tinderbox) = 0) {
+        inv_add(inv, tinderbox, 1);
+    }
+}
+~mesbox("This bookshelf contains lots of antiquarian books,|and also a few tinderboxes.");
+~wom_search_bookshelves;
+
+[proc,wom_task_check]()(boolean)
+p_arrivedelay;
+
+if (%wom_task < 1) {
+    ~chatnpc_specific("Wise Old Man", wise_old_man, "<p,angry>It'd be politer to come and talk to me before you start messing around with my possessions!");
+    return (false);
+}
+return (true);
+
+[proc,wom_search_bookshelves]
+// matches osrs
+if (inv_freespace(inv) > 0) {
+    if (random(2) = 0) {
+        if (~obj_gettotal(wom_book_1) = 0) {
+            inv_add(inv, wom_book_1, 1);
+        }
+    }
+    if (random(2) = 0) {
+        if (~obj_gettotal(wom_book_2) = 0) {
+            inv_add(inv, wom_book_2, 1);
+        }
+    }
+}

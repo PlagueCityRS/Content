@@ -1,6 +1,16 @@
 [if_button,book:close]
 if_close();
 
+[if_button,book:com_38]
+switch_obj (%open_book) {
+    case wom_book_1 : @strange_book_flip(^book_direction_backward);
+}
+
+[if_button,book:com_39]
+switch_obj (%open_book) {
+    case wom_book_1 : @strange_book_flip(^book_direction_forward);
+}
+
 // [if_button,book:com_84]
 // switch_obj (%open_book) {
 //     case baxtorian_book_waterfall_quest : @book_flip_page(^book_direction_backward, 0, 4, book_on_baxtorian_page);

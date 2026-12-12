@@ -8,56 +8,56 @@ model=com_i516
 zoom=246
 xan=295
 
-[com_1]
+[bob_locator_nose_lights]
 type=model
 x=259
 y=85
 width=32
 height=32
 model=com_i517
-anim=seq_2675
-activeanim=seq_2675
+anim=bob_locator_nose_rotate
+activeanim=bob_locator_nose_rotate
 zoom=246
 xan=295
 
-[com_2]
+[bob_locator_r_eye]
 type=model
 x=255
 y=84
 width=32
 height=32
 model=com_i518
-anim=seq_2684
-activeanim=seq_2684
+anim=bob_locator_eyes
+activeanim=bob_locator_eyes
 zoom=246
 xan=293
 
-[com_3]
+[bob_locator_l_eye]
 type=model
 x=205
 y=75
 width=32
 height=32
 model=com_i518
-anim=seq_2684
-activeanim=seq_2684
+anim=bob_locator_eyes
+activeanim=bob_locator_eyes
 zoom=246
 xan=295
 yan=110
 
-[com_4]
+[bob_locator_mouth]
 type=model
 x=259
 y=85
 width=32
 height=32
 model=com_i519
-anim=seq_2684
-activeanim=seq_2684
+anim=bob_locator_eyes
+activeanim=bob_locator_eyes
 zoom=246
 xan=295
 
-[com_5]
+[bob_locator_l_whisker]
 type=graphic
 x=178
 y=150
@@ -66,7 +66,7 @@ width=66
 height=40
 option=Turn anti-clockwise
 
-[com_6]
+[bob_locator_r_whisker]
 type=graphic
 x=278
 y=150
@@ -75,7 +75,7 @@ width=66
 height=40
 option=Turn clockwise
 
-[com_7]
+[bob_button_r_whisker]
 type=model
 x=259
 y=85
@@ -88,7 +88,7 @@ activemodel=com_i521
 zoom=246
 xan=295
 
-[com_8]
+[bob_button_l_whisker]
 type=model
 x=259
 y=85
@@ -101,7 +101,7 @@ activemodel=com_i523
 zoom=246
 xan=295
 
-[com_9]
+[bob_locator_close_button]
 type=text
 x=428
 y=12

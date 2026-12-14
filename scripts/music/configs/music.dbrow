@@ -1159,6 +1159,13 @@ data=playbutton,music:pathways
 data=unlock,9,31
 data=track,pathways
 
+[music_Pheasant_Peasant]
+table=music
+data=name,Pheasant Peasant
+data=playbutton,music:com_91
+data=unlock,11,1
+data=track,pheasant peasant
+
 [music_Pirates_of_Peril]
 table=music
 data=name,Pirates of Peril

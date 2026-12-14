@@ -207,6 +207,7 @@ if (map_clock > add(%musicstart, %musiclength)) {
 [if_button,music:overture] @music_playbybutton(music:overture);
 [if_button,music:parade] @music_playbybutton(music:parade);
 [if_button,music:pathways] @music_playbybutton(music:pathways);
+[if_button,music:com_91] @music_playbybutton(music:com_91);
 [if_button,music:pirates_of_peril] @music_playbybutton(music:pirates_of_peril);
 [if_button,music:principality] @music_playbybutton(music:principality);
 [if_button,music:quest] @music_playbybutton(music:quest);

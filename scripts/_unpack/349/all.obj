@@ -21999,6 +21999,9 @@ womanwear2=woman_arms_longsleeves
 2dzoom=1420
 2dyan=132
 2dxan=348
+wearpos=torso
+wearpos2=arms
+tradeable=no
 
 [laderhosen_legs]
 name=Lederhosen shorts
@@ -22012,12 +22015,15 @@ womanwear=obj_6181_womanwear,0
 2dzoom=1760
 2dyan=44
 2dxan=364
+wearpos=legs
+tradeable=no
 
 [laderhosen_hat]
 name=Lederhosen hat
 desc=A hat with a goat's hair attached.
 model=obj_6182
 iop2=Wear
+wearpos=hat
 manwear=obj_6182_manwear,0
 womanwear=obj_6182_womanwear,0
 manhead=obj_6182_manhead
@@ -22027,6 +22033,7 @@ womanhead=obj_6182_womanhead
 2dzoom=920
 2dyan=212
 2dxan=196
+tradeable=no
 
 [macro_frog_token]
 name=Frog token

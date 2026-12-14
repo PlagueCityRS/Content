@@ -9,6 +9,7 @@ val=5,macro_triffidseed
 val=6,macro_mage
 val=7,macro_mage
 val=8,macro_mage
+val=9,macro_forester_m
 
 [macro_event_zombie_levels]
 inputtype=int
@@ -86,3 +87,10 @@ val=3,0_45_71_11_11
 // drunken dwarf
 // genie
 // mysterious old man
+
+[macro_pheasants]
+inputtype=int
+outputtype=npc
+val=2,macro_pheasant_twotail
+val=3,macro_pheasant_threetail
+val=4,macro_pheasant_fourtail

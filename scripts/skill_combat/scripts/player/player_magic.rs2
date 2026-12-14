@@ -63,6 +63,28 @@ if (npc_type = ungadulu_good) {
 [apnpct,magic:enfeeble] ~pvm_default_spell(^enfeeble);
 [apnpct,magic:stun] ~pvm_default_spell(^stun);
 
+// Magic Dart and Tele Block check membership only after a target click.
+[opnpct,magic:com_448]
+if (~check_members_world = false) return;
+[apnpct,magic:com_448]
+if (~check_members_world = false) return;
+[opnpct,magic:teleport_block]
+if (~check_members_world = false) return;
+[apnpct,magic:teleport_block]
+if (~check_members_world = false) return;
+[opnpct,magic:teleother_lumbridge]
+if (~check_members_world = false) return;
+[apnpct,magic:teleother_lumbridge]
+if (~check_members_world = false) return;
+[opnpct,magic:teleother_falador]
+if (~check_members_world = false) return;
+[apnpct,magic:teleother_falador]
+if (~check_members_world = false) return;
+[opnpct,magic:teleother_camelot]
+if (~check_members_world = false) return;
+[apnpct,magic:teleother_camelot]
+if (~check_members_world = false) return;
+
 [proc,pvm_default_spell](int $spell)
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~pvm_combat_spell_checks($spell_data) = false) {

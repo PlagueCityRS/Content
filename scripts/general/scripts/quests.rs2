@@ -23,6 +23,10 @@ if ($random < 32) {       // The least common music that plays when completing a
     ~music_jingle("quest complete 1");
 }
 ~update_questpoints;
+def_string $quest_point_reward = append(tostring($questpoints), " Quest Point");
+if ($questpoints ! 1) {
+    $quest_point_reward = append($quest_point_reward, "s");
+}
 // Send Quest Scroll
 switch_component ($component) {
     case questlist:itgronigen ://Obveratory: Updates QP before quest scroll is queued & uses custom quest scroll
@@ -35,17 +39,25 @@ switch_component ($component) {
         // if_settext(questscroll_tbwt:com_8, tostring($questpoints));
         // if_openmain(questscroll_tbwt);
     case questlist:seaslug, questlist:itwatchtower ://Seaslug & Watchtower: Updates QP before quest scroll is queued
-        if_settext(questscroll:com_3, $questmessage);
-        if_settext(questscroll:com_9, tostring($questpoints));
-        if_settext(questscroll:com_10, "Quest points.");
-        if_setobject(questscroll:com_4, $obj, $objscale);
-        if_openmain(questscroll);
+        if_settext(questscroll_ver2:com_3, $questmessage);
+        if_settext(questscroll_ver2:com_9, $quest_point_reward);
+        if_settext(questscroll_ver2:com_10, "");
+        if_settext(questscroll_ver2:com_11, "");
+        if_settext(questscroll_ver2:com_12, "");
+        if_settext(questscroll_ver2:com_13, "");
+        if_settext(questscroll_ver2:com_14, "");
+        if_setobject(questscroll_ver2:com_4, $obj, $objscale);
+        if_openmain(questscroll_ver2);
     case default ://All other quests
-        if_settext(questscroll:com_3, $questmessage);
-        if_settext(questscroll:com_9, tostring($questpoints));
-        if_settext(questscroll:com_10, "Quest points.");
-        if_setobject(questscroll:com_4, $obj, $objscale);
-        if_openmain(questscroll);
+        if_settext(questscroll_ver2:com_3, $questmessage);
+        if_settext(questscroll_ver2:com_9, $quest_point_reward);
+        if_settext(questscroll_ver2:com_10, "");
+        if_settext(questscroll_ver2:com_11, "");
+        if_settext(questscroll_ver2:com_12, "");
+        if_settext(questscroll_ver2:com_13, "");
+        if_settext(questscroll_ver2:com_14, "");
+        if_setobject(questscroll_ver2:com_4, $obj, $objscale);
+        if_openmain(questscroll_ver2);
 }
 // Update Quest Tab color
 if_setcolour($component, ^green_rgb);

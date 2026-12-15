@@ -10,4 +10,6 @@ if(%hetty = ^hetty_objects_given) {
 %hetty = ^hetty_complete;
 stat_advance(magic, 3250);
 session_log(^log_adventure, "Quest complete: Witch's Potion");
-~send_quest_complete(questlist:hetty, eye_of_newt, 250, ^hetty_questpoints, "You have completed the\\nWitches Potion Quest!");
+~send_quest_complete(questlist:hetty, eye_of_newt, 400, ^hetty_questpoints, "You have completed the Witch's Potion Quest!");
+if_setposition(questscroll_ver2:com_4, 20, 25);
+if_settext(questscroll_ver2:com_10, "325 Magic XP");

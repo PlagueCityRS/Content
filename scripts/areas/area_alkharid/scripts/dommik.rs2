@@ -15,9 +15,9 @@ if($option = 1) {
     ~chatnpc("<p,happy>Okay. Fare well on your travels.");
 } else if($option = 2) {
     ~chatplayer("<p,neutral>Let's see what you've got, then."); 
-        if(map_members = ^true) {
+    if(map_members = ^true) {
         ~openshop(craftingshop2, 650, 1000, 20, "Dommiks Crafting Store.");
-        } else {
+    } else {
         ~openshop(craftingshop2_free, 650, 1000, 20, "Dommiks Crafting Store.");
-}
+    }
 }

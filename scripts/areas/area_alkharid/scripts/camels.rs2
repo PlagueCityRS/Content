@@ -1,0 +1,33 @@
+[opnpc1,al_the_camel]
+    @talking_camels;
+
+[opnpc1,elly_the_camel]
+    @talking_camels;
+
+[opnpc1,ollie_the_camel]
+    @talking_camels;
+
+[opnpc1,cam_the_camel]
+    @talking_camels;
+
+[label,talking_camels] // osrs. these behaviors will need to be updated with p2p launch to account for additional dialogue after quests.
+switch_int(random(3)) {
+    case 0 :
+    ~chatplayer("<p,neutral>If I go near that camel, it'll probably bite my hand off.");
+
+    case 1 :
+    ~chatplayer("<p,neutral>Mmm... looks like that camel would make a nice kebab.");
+
+    case 2 :
+    ~chatplayer("<p,quiz>I wonder if that camel has fleas...");
+}
+switch_int(random(3)) {
+    case 0 :
+    mes("The camel tries to stamp on your foot, but you pull it back quickly.");
+
+    case 1 :
+    mes("The camel spits at you, and you jump back hurriedly.");
+
+    case 2 :
+    mes("The camel turns its head and glares at you.");
+}

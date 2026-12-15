@@ -22,6 +22,7 @@ recol4s=6273
 recol4d=14801
 wanderrange=2
 maxrange=2
+members=yes
 
 [shantay]
 vislevel=hide

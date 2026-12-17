@@ -470,3 +470,110 @@ param=attack_anim,human_sword_slash
 param=defend_anim,human_sword_def
 param=attack_sound,hacksword_slash
 param=defend_sound,brassclash2
+
+[al_the_camel]
+name=Al the Camel
+desc=A camel who has the soul of a poet.
+op1=Talk-to
+size=2
+resizev=126
+walkanim=camel_walk
+readyanim=camel_ready
+vislevel=hide
+model1=npc_2809
+model2=npc_2809i2
+model3=npc_2809i3
+head1=npc_2809_head
+wanderrange=5
+moverestrict=outdoors
+
+[elly_the_camel]
+name=Elly the Camel
+desc=A camel whose love is unrequited.
+op1=Talk-to
+size=2
+resizeh=116
+resizev=115
+walkanim=camel_walk
+readyanim=camel_ready
+vislevel=hide
+model1=npc_2810
+model2=npc_2810i2
+model3=npc_2810i3
+head1=npc_2810_head
+head2=npc_2810_headi2
+recol1s=16841
+recol1d=22057
+wanderrange=5
+
+[ollie_the_camel]
+name=Ollie the Camel
+desc=A camel who wants to fly some day.
+op1=Talk-to
+size=2
+resizeh=121
+resizev=124
+walkanim=camel_walk
+readyanim=camel_ready
+vislevel=hide
+model1=npc_2810
+model2=npc_2809i2
+model3=npc_2811
+head1=npc_2810_head
+recol1s=16841
+recol1d=19979
+wanderrange=5
+
+[cam_the_camel]
+name=Cam the Camel
+desc=A camel who likes to rest.
+op1=Talk-to
+size=2
+resizev=129
+walkanim=camel_walk
+readyanim=camel_ready
+vislevel=hide
+model1=npc_2809
+model2=npc_2809i2
+model3=npc_2812
+head1=npc_2809_head
+recol1s=16841
+recol1d=23147
+recol2s=21069
+recol2d=23147
+recol3s=18955
+recol3d=23147
+recol4s=17898
+recol4d=23147
+recol5s=20012
+recol5d=23147
+wanderrange=5
+
+[alice_the_camel_multinpc]
+name=alice_the_camel_multinpc
+size=2
+vislevel=hide
+walkanim=camel_walk
+readyanim=camel_ready
+multivar=desert_alkharid_alis_visible
+multinpc=0,camel
+multinpc=1,alice_the_camel
+
+[alice_the_camel]
+name=Alice the Camel
+desc=A camel who's come from the south.
+op1=Talk-to
+size=2
+resizeh=115
+resizev=118
+walkanim=camel_walk
+readyanim=camel_ready
+vislevel=hide
+model1=npc_2810
+model2=npc_2810i2
+model3=npc_2810i3
+head1=npc_2810_head
+head2=npc_2810_headi2
+recol1s=16841
+recol1d=22126
+wanderrange=5

@@ -19,6 +19,16 @@ if (map_members = ^false) {
     mes(^mes_members_store_owner); // guess
     return;
 }
+
+[opnpc4,shantay]
+if (map_members = ^false) {
+   ~chatnpc("<p,neutral>Sorry effendi, I can't offer this service right now."); //osrs
+    mes(^mes_members_feature);
+    return;
+} else {
+    // Will be updated for P2P launch.
+}
+
 ~openshop_activenpc;
 
 [label,shantay_what_is_this_place]

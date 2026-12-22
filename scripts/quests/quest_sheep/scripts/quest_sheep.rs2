@@ -6,4 +6,4 @@ stat_advance(crafting, 1500);
 session_log(^log_adventure, "Quest complete: Sheep Shearer");
 ~send_quest_complete(questlist:sheep, coins, 260, ^sheep_questpoints, "You have completed the Sheep Shearer Quest!");
 if_settext(questscroll_ver2:com_10, "150 Crafting XP");
-if_settext(questscroll_ver2:com_11, "60 Coins");
+if_settext(questscroll_ver2:com_11, "60 coins");

@@ -124,6 +124,6 @@ if(%phoenixgang = ^phoenixgang_joined) {
     session_log(^log_adventure, "Quest complete: Shield of Arrav (Black Arm Gang)");
 }
 ~send_quest_complete(questlist:blackarmgang, coins, 260, ^blackarmgang_questpoints, "You have completed the Shield of Arrav Quest!");
-if_settext(questscroll_ver2:com_10, "600 Coins");
+if_settext(questscroll_ver2:com_10, "600 coins");
 inv_del(inv, arravcertificate, 1);
 inv_add(inv, coins, 600);

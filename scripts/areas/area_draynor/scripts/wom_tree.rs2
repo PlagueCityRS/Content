@@ -39,7 +39,7 @@ if (($obj1 = adamant_axe | inv_total(inv, adamant_axe) > 0) & $level > 30) {
 if (($obj1 = mithril_axe | inv_total(inv, mithril_axe) > 0) & $level > 20) {
     return (mithril_axe);
 }
-if (($obj1 = black_axe | inv_total(inv, black_axe) > 0) & $level > 10) {
+if (($obj1 = black_axe | inv_total(inv, black_axe) > 0) & $level > 5) {
     return (black_axe);
 }
 if (($obj1 = steel_axe | inv_total(inv, steel_axe) > 0) & $level > 5) {

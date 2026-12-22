@@ -1587,7 +1587,7 @@
 1586=misc_key
 1587=cert_misc_key
 1588=grip_keys
-1589=obj_1589
+1589=cert_grip_keys
 1590=dusty_key
 1591=jail_key
 1592=ring_mould
@@ -2418,12 +2418,12 @@
 2417=zamorak_staff
 2418=princeskey
 2419=blondwig
-2420=obj_2420
+2420=cert_blondwig
 2421=plainwig
-2422=obj_2422
+2422=cert_plainwig
 2423=keyprint
 2424=skinpaste
-2425=obj_2425
+2425=cert_skinpaste
 2426=burnt_uw_oomlie
 2427=cert_burnt_uw_oomlie
 2428=4dose1attack
@@ -2478,7 +2478,7 @@
 2477=cert_flowers_waterfall_quest_black
 2478=cert_fish_food
 2479=cert_poison
-2480=obj_2480
+2480=cert_ground_charcoal
 2481=lantadyme
 2482=cert_lantadyme
 2483=lantadymevial
@@ -2511,7 +2511,7 @@
 2510=cert_dragon_leather_black
 2511=newbielogs
 2512=newbieshrimp
-2513=obj_2513
+2513=cert_newbieshrimp
 2514=newbieraw_shrimp
 2515=cert_newbieraw_shrimp
 2516=newbie_pot_flour
@@ -5544,7 +5544,7 @@
 5543=tiara_chaos
 5544=cert_tiara_chaos
 5545=tiara_law
-5546=broken_tiara
+5546=cert_tiara_law
 5547=tiara_death
 5548=cert_tiara_death
 5549=tiara_blood

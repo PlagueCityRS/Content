@@ -2,6 +2,10 @@
 
 [label,magic_spell_superheat](int $spell, obj $ore1)
 if_settabactive(^tab_magic); // osrs sets tab back no matter what
+if (~inzone_coord_pair_table(random_event_freaky_forester_zones, coord) = true) {
+    mes("You didn't come here to do that!");
+    return;
+}
 // look for spell in db
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~check_spell_requirements($spell_data) = false) {

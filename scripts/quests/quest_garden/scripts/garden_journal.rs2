@@ -1,0 +1,23 @@
+[if_button,questlist:com_43]
+def_string $text;
+
+if(%main_feud_var = 0) {
+    $text = "@dbl@To start this quest I need to speak to @dre@Queen Ellamaria@dbl@, in|@dbl@ the @dre@eastern garden of Varrock Palace@dbl@.|@dbl@I need to complete the following quests:|";
+    
+    if (%fenk_quest = 0) {
+        $text = append($text, "@dre@Creature of Fenkenstrain|");
+    } else {
+        $text = append($text, "@str@Creature of Fenkenstrain|");
+    }
+
+    $text = append($text, "@dbl@Also, to complete this quest I need the following:|");
+
+    if (stat_base(farming) > 24) {
+        $text = append($text, "@str@Level 25 farming|");
+    } else {
+        $text = append($text, "@dre@Level 25 farming|");
+    }
+
+}
+
+~quest_journal("Forgettable Tale...", $text);

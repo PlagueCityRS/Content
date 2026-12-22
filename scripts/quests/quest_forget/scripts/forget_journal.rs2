@@ -1,0 +1,23 @@
+[if_button,questlist:com_42]
+def_string $text;
+
+if(%main_feud_var = 0) {
+    $text = "@dbl@I can start this quest by talking to @dre@Veldaban@dbl@, the|@dbl@Commander of the Black Guard in @dre@Keldagrim@dbl@. To finish this|@dbl@quest I need to have:|";
+    
+    if (stat_base(farming) > 16) {
+        $text = append($text, "@str@Level 17 farming|");
+    } else {
+        $text = append($text, "@dre@Level 17 farming|");
+    }
+
+    if (stat_base(cooking) > 21) {
+        $text = append($text, "@str@Level 22 cooking|");
+    } else {
+        $text = append($text, "@dre@Level 22 cooking|");
+    }
+
+    $text = append($text, "I also need to have completed @dre@The Giant Dwarf.|@bla@Additionally, I need to have won the @dre@Fishing Contest.");
+
+}
+
+~quest_journal("Forgettable Tale...", $text);

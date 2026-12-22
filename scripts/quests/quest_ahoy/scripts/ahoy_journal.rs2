@@ -1,0 +1,25 @@
+[if_button,questlist:com_31]
+def_string $text;
+
+if(%main_feud_var = 0) {
+    $text = "@dbl@To start this quest I need to speak to @dre@Velorina@dbl@,|@dbl@ a ghost of @dre@Port Phasmatys@dbl@.||";
+    
+
+    $text = append($text, "@dbl@I must have at least @dre@level 25 agility@dbl@, @dre@ level 20 cooking@dbl@,|@dbl@and be able to defeat a @dre@ level 32 monster@dbl@.||");
+
+    $text = append($text, "@dbl@I must also have completed the following quests:|");
+
+    if (%priestperil < ^priestperil_complete) {
+        $text = append($text, "@dre@Priest in Peril|");
+    } else {
+        $text = append($text, "@str@Priest in Peril|");
+    }
+
+    if (%prieststart < ^priest_complete) {
+        $text = append($text, "@dre@Restless Ghost|");
+    } else {
+        $text = append($text, "@str@Restless Ghost|");
+    }
+}
+
+~quest_journal("Ghosts Ahoy", $text);

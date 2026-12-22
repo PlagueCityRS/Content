@@ -1,54 +1,19 @@
-[if_button,questlist:com_52]
+[if_button,questlist:com_33]
 def_string $text;
 
-if(%devious_main = 0) {
-    $text = "@dbl@I can start this quest by speaking to the @dre@Monk@dbl@ who is @dre@East|@dre@of Varrock, @dbl@near the river @dre@Salve.||";
+if(%main_feud_var = 0) {
+    $text = "@dbl@I can start this quest by speaking to @dre@Ali Morrisane@dbl@, a|@dbl@merchant in the @dre@Al Kharid bazaar|";
     
-    $text = append($text, "@dbl@I will need:|");
+    $text = append($text, "@dbl@Minimum requirements:|");
 
-    if (stat_base(fletching) > 49) {
-        $text = append($text, "@str@Level 50 Fletching|");
+    if (stat_base(thieving) > 29) {
+        $text = append($text, "@str@Level 30 Thieving|");
     } else {
-        $text = append($text, "@dre@Level 50 Fletching|");
+        $text = append($text, "@dre@Level 30 Thieving|");
     }
 
-    if (stat_base(runecraft) > 49) {
-        $text = append($text, "@str@Level 50 RuneCrafting|");
-    } else {
-        $text = append($text, "@dre@Level 50 RuneCrafting|");
-    }
+    $text = append($text, "@dre@I must be able to kill a level 75 Warrior");
 
-    if (stat_base(smithing) > 64) {
-        $text = append($text, "@str@Level 65 Smithing|");
-    } else {
-        $text = append($text, "@dre@Level 65 Smithing|");
-    }
-
-    $text = append($text, "@dbl@I also need to have completed the following quests:|");
-
-    if (%doricquest = ^doric_complete) {
-        $text = append($text, "@str@Doric's Quest|");
-    } else  {
-        $text = append($text, "@dre@Doric's Quest|");
-    }
-
-    if (%troll_quest = ^troll_complete) {
-        $text = append($text, "@str@Troll Stronghold|");
-    } else {
-        $text = append($text, "@dre@Troll Stronghold|");
-    }
-
-    if (%quest_wanted = 1) { // Add this whenever we figure out what wanted's completed step is
-        $text = append($text, "@str@Wanted!|");
-    } else {
-        $text = append($text, "@dre@Wanted!|");
-    }
-
-    if (%recruitmentdrive = 1) { // Add this whenever we figure out what recruiment drive's completed step is
-        $text = append($text, "@str@Recruitment Drive|");
-    } else {
-        $text = append($text, "@dre@Recruitment Drive|");
-    }
 }
 
-~quest_journal("Devious Minds", $text);
+~quest_journal("The Feud", $text);

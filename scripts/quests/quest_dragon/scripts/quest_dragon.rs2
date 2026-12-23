@@ -33,4 +33,8 @@ if (inzone(0_44_150_31_28, 0_44_150_47_46, coord) = true) { // only tele if in t
 stat_advance(strength, 186500);
 stat_advance(defence, 186500);
 session_log(^log_adventure, "Quest complete: Dragon Slayer");
-~send_quest_complete(questlist:dragon, rune_platebody, 220, ^dragon_questpoints, "You have completed the\\nDragon Slayer Quest!");
+~send_quest_complete(questlist:dragon, rune_platebody, 220, ^dragon_questpoints, "You have completed the Dragon Slayer Quest!");
+if_settext(questscroll_ver2:com_10, "Ability to wear Rune");
+if_settext(questscroll_ver2:com_11, "Platebody");
+if_settext(questscroll_ver2:com_12, "18,650 Strength XP");
+if_settext(questscroll_ver2:com_13, "18,650 Defence XP");

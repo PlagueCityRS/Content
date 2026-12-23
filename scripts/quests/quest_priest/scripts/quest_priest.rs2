@@ -94,6 +94,7 @@ if_close;
 [queue,priest_quest_complete]
 %prieststart = ^priest_complete;
 session_log(^log_adventure, "Quest complete: The Restless Ghost");
-~send_quest_complete(questlist:priest, ghostskull, 220, ^priest_questpoints, "You have completed the\\nRestless Ghosts' Quest!");
+~send_quest_complete(questlist:priest, ghostskull, 220, ^priest_questpoints, "You have completed the Restless Ghost Quest!");
+if_settext(questscroll_ver2:com_10, "1125 Prayer XP");
 stat_advance(prayer, 11250);
 

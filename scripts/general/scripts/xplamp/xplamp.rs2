@@ -51,7 +51,8 @@ error("case not found for xplamp varp: <tostring(%xplamp)>");
 
 [label,xplamp_select](stat $stat)
 if (map_members = ^false & ~stat_members($stat) = ^true) {
-    mes("You need to be on a members' world to gain experience in <~stat_name($stat)>.");
+    // Message was more generic back in 2005. https://youtu.be/3YHrR0WUSzw?t=307
+    mes("You need to be on a members' server to gain experience in that skill.");
     %if1 = ^xplamp_none;
     return;
 }

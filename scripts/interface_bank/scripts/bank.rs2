@@ -9,13 +9,31 @@ if(%bankinsert = 1) {
 } else {
     inv_movetoslot(bank, bank, last_slot, last_targetslot);
 }
-[if_button,bank_main:com_94] %bankcert = 0;
-[if_button,bank_main:com_93] %bankcert = 1;
-[if_button,bank_main:com_99] %bankinsert = 0;
-[if_button,bank_main:com_100] %bankinsert = 1;
+[if_button,bank_main:com_93] %bankcert = 0;
+[if_button,bank_main:com_92] %bankcert = 1;
+[if_button,bank_main:com_98] %bankinsert = 0;
+[if_button,bank_main:com_99] %bankinsert = 1;
 [if_close,bank_main] @closebank;
 
 [label,openbank]
+~bankpin_update;
+if (%bankpin_status = ^bankpin_status_pending_set & %bankpin_unlocked = 0) {
+    if (~bankpin_pending_confirm = false) {
+        if_close;
+        ~mesbox("The PIN has been cancelled and will NOT be set.|You still do not have a Bank PIN.");
+    }
+}
+
+if (%bankpin_status = ^bankpin_status_set | %bankpin_status = ^bankpin_status_pending_delete) {
+    if (%bankpin_unlocked = 0) {
+        ~bankpin_keypad_open(^bankpin_mode_bank);
+        return;
+    }
+}
+
+@bank_open;
+
+[label,bank_open]
 %bankcert = 0;
 ~reorganize_inv(bank);
 inv_transmit(inv, bank_side:inv);
@@ -173,3 +191,6 @@ while ($src ! $dst) {
         $src = add($src, 1);
     }
 }
+
+[oploc1,loc_9722]
+loc_anim(gas);

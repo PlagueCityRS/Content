@@ -1,0 +1,363 @@
+[proc,bankpin_keypad_open](int $mode)
+def_int $timeout = ~bankpin_lock_timeout;
+if ($timeout > 0) {
+    if_close;
+    sound_synth(pillory_wrong, 1, 0);
+    if ($timeout = 1) {
+        ~mesbox("Please wait another minute before trying this again.");
+    } else {
+        ~mesbox("Please wait another <tostring($timeout)> minutes before trying this again.");
+    }
+    return;
+}
+
+%bankpin_mode = $mode;
+if_openmain(bankpin_keypad);
+~bankpin_keypad_reset;
+
+[proc,bankpin_keypad_reset]
+%bankpin_guess = 0;
+%bankpin_counter = 0;
+
+switch_int (%bankpin_mode) {
+    case ^bankpin_mode_set_first :
+        if_settext(bankpin_keypad:bankpin_message, "Please choose a new FOUR DIGIT PIN using the buttons below.");
+    case ^bankpin_mode_set_confirm :
+        if_settext(bankpin_keypad:bankpin_message, "Now please enter that number again!");
+    case default :
+        if_settext(bankpin_keypad:bankpin_message, "Please enter your PIN using the buttons below.");
+}
+
+if ((%bankpin_mode = ^bankpin_mode_bank | %bankpin_mode = ^bankpin_mode_settings) & (%bankpin_status = ^bankpin_status_set | %bankpin_status = ^bankpin_status_pending_delete)) {
+    if_settext(bankpin_keypad:bankpin_forgotten, "I don't know it.");
+} else {
+    if_settext(bankpin_keypad:bankpin_forgotten, "");
+}
+
+if (%bankpin_status = ^bankpin_status_pending_delete) {
+    def_int $days = ~bankpin_days_left;
+    if ($days = 1) {
+        if_settext(bankpin_keypad:com_149, "YOUR PIN WILL BE DELETED IN ANOTHER DAY");
+    } else {
+        if_settext(bankpin_keypad:com_149, "YOUR PIN WILL BE DELETED IN <tostring($days)> DAYS");
+    }
+} else {
+    if_settext(bankpin_keypad:com_149, "Bank of RuneScape");
+}
+
+~bankpin_shuffle;
+~bankpin_keypad_progress;
+
+[proc,bankpin_keypad_progress]
+switch_int (%bankpin_counter) {
+    case 0 :
+        if_settext(bankpin_keypad:com_150, "First click the FIRST digit.");
+        ~bankpin_keypad_digits("?", "?", "?", "?");
+    case 1 :
+        if_settext(bankpin_keypad:com_150, "Now click the SECOND digit.");
+        ~bankpin_keypad_digits("*", "?", "?", "?");
+    case 2 :
+        if_settext(bankpin_keypad:com_150, "Time for the THIRD digit.");
+        ~bankpin_keypad_digits("*", "*", "?", "?");
+    case 3 :
+        if_settext(bankpin_keypad:com_150, "Finally, the FOURTH digit.");
+        ~bankpin_keypad_digits("*", "*", "*", "?");
+    case default :
+        if_settext(bankpin_keypad:com_150, "Please wait...");
+        ~bankpin_keypad_digits("*", "*", "*", "*");
+}
+
+[proc,bankpin_keypad_digits](string $d1, string $d2, string $d3, string $d4)
+if_settext(bankpin_keypad:bankpin_digit_1, $d1);
+if_settext(bankpin_keypad:bankpin_digit_2, $d2);
+if_settext(bankpin_keypad:bankpin_digit_3, $d3);
+if_settext(bankpin_keypad:bankpin_digit_4, $d4);
+
+// Yoinked shuffle algorithm from cs2
+[proc,bankpin_shuffle]
+def_int $i = 0;
+while ($i < 10) {
+    ~bankpin_setslot($i, $i);
+    $i = add($i, 1);
+}
+
+def_int $j = 0;
+def_int $tmp = 0;
+$i = 9;
+while ($i > 0) {
+    $j = random(add($i, 1));
+    $tmp = ~bankpin_getslot($i);
+    ~bankpin_setslot($i, ~bankpin_getslot($j));
+    ~bankpin_setslot($j, $tmp);
+    $i = sub($i, 1);
+}
+
+def_component $com = null;
+$i = 0;
+while ($i < 10) {
+    $com = ~bankpin_slot_com($i);
+    if_settext($com, tostring(~bankpin_getslot($i)));
+    if_setposition($com, random(48), sub(0, random(43)));
+    $i = add($i, 1);
+}
+
+[proc,bankpin_getslot](int $slot)(int)
+switch_int ($slot) {
+    case 0 : return(%bankpin_a);
+    case 1 : return(%bankpin_b);
+    case 2 : return(%bankpin_c);
+    case 3 : return(%bankpin_d);
+    case 4 : return(%bankpin_e);
+    case 5 : return(%bankpin_f);
+    case 6 : return(%bankpin_g);
+    case 7 : return(%bankpin_h);
+    case 8 : return(%bankpin_i);
+    case 9 : return(%bankpin_j);
+    case default : return(0);
+}
+
+[proc,bankpin_setslot](int $slot, int $value)
+switch_int ($slot) {
+    case 0 : %bankpin_a = $value;
+    case 1 : %bankpin_b = $value;
+    case 2 : %bankpin_c = $value;
+    case 3 : %bankpin_d = $value;
+    case 4 : %bankpin_e = $value;
+    case 5 : %bankpin_f = $value;
+    case 6 : %bankpin_g = $value;
+    case 7 : %bankpin_h = $value;
+    case 8 : %bankpin_i = $value;
+    case 9 : %bankpin_j = $value;
+}
+
+[proc,bankpin_slot_com](int $slot)(component)
+switch_int ($slot) {
+    case 0 : return(bankpin_keypad:bankpin_a);
+    case 1 : return(bankpin_keypad:bankpin_b);
+    case 2 : return(bankpin_keypad:bankpin_c);
+    case 3 : return(bankpin_keypad:bankpin_d);
+    case 4 : return(bankpin_keypad:bankpin_e);
+    case 5 : return(bankpin_keypad:bankpin_f);
+    case 6 : return(bankpin_keypad:bankpin_g);
+    case 7 : return(bankpin_keypad:bankpin_h);
+    case 8 : return(bankpin_keypad:bankpin_i);
+    case 9 : return(bankpin_keypad:bankpin_j);
+    case default : return(null);
+}
+
+[if_button,bankpin_keypad:bankpin_aa]
+@bankpin_press(0);
+
+[if_button,bankpin_keypad:bankpin_bb]
+@bankpin_press(1);
+
+[if_button,bankpin_keypad:bankpin_cc]
+@bankpin_press(2);
+
+[if_button,bankpin_keypad:bankpin_dd]
+@bankpin_press(3);
+
+[if_button,bankpin_keypad:bankpin_ee]
+@bankpin_press(4);
+
+[if_button,bankpin_keypad:bankpin_ff]
+@bankpin_press(5);
+
+[if_button,bankpin_keypad:bankpin_gg]
+@bankpin_press(6);
+
+[if_button,bankpin_keypad:bankpin_hh]
+@bankpin_press(7);
+
+[if_button,bankpin_keypad:bankpin_ii]
+@bankpin_press(8);
+
+[if_button,bankpin_keypad:bankpin_jj]
+@bankpin_press(9);
+
+
+[label,bankpin_press](int $slot)
+if (%bankpin_counter >= 4) {
+    return;
+}
+
+sound_synth(PIN_beep, 1, 0);
+%bankpin_guess = add(multiply(%bankpin_guess, 10), ~bankpin_getslot($slot));
+%bankpin_counter = add(%bankpin_counter, 1);
+if (%bankpin_counter < 4) {
+    ~bankpin_shuffle;
+    ~bankpin_keypad_progress;
+    return;
+}
+
+~bankpin_keypad_progress;
+p_delay(0);
+@bankpin_submit;
+
+[label,bankpin_submit]
+def_int $guess = %bankpin_guess;
+def_int $mode = %bankpin_mode;
+%bankpin_guess = 0;
+%bankpin_counter = 0;
+
+switch_int ($mode) {
+    case ^bankpin_mode_set_first :
+        if (%bankpin_status ! ^bankpin_status_none & %bankpin_status ! ^bankpin_status_set) {
+            if_close;
+            return;
+        }
+
+        if (~bankpin_is_weak($guess) = true) {
+            %bankpin_next = 0;
+            ~bankpin_settings_show;
+            ~bankpin_msg_clear;
+            ~bankpin_msg(1, "That number wouldn't be");
+            ~bankpin_msg(2, "very hard to guess.");
+            ~bankpin_msg(4, "Please try something");
+            ~bankpin_msg(5, "different!");
+            return;
+        }
+
+        %bankpin_next = $guess;
+        %bankpin_mode = ^bankpin_mode_set_confirm;
+        sound_synth(PIN_pending, 1, 0);
+        ~bankpin_keypad_reset;
+        return;
+    case ^bankpin_mode_set_confirm :
+        ~bankpin_confirm_new($guess);
+        return;
+}
+
+if (%bankpin_status ! ^bankpin_status_set & %bankpin_status ! ^bankpin_status_pending_delete) {
+    if_close;
+    return;
+}
+
+if ($guess ! %bankpin_true) {
+    def_int $fails = add(%bankpin_anticracker, 1);
+    if_close;
+    sound_synth(pillory_wrong, 1, 0);
+    switch_int ($fails) {
+        case 1 :
+            %bankpin_anticracker = 1;
+            ~mesbox("@dre@That number was incorrect.|@bla@Please try again.");
+            ~bankpin_keypad_open($mode);
+        case 2 :
+            %bankpin_anticracker = 2;
+            ~bankpin_wait_countdown(9);
+            ~bankpin_keypad_open($mode);
+        case 3 :
+            %bankpin_anticracker = 3;
+            ~bankpin_wait_countdown(14);
+            ~bankpin_keypad_open($mode);
+        case default :
+            %bankpin_anticracker = 0;
+            ~bankpin_lock_start;
+            ~mesbox("You have entered the PIN incorrectly several times.|@dre@Please wait 10 minutes before trying again.");
+    }
+    return;
+}
+
+%bankpin_unlocked = 1;
+%bankpin_anticracker = 0;
+mes("You have correctly entered your PIN.");
+
+if (%bankpin_status = ^bankpin_status_pending_delete) {
+    %bankpin_status = ^bankpin_status_set;
+    %bankpin_date = 0;
+    mes("The requested removal of your PIN has been cancelled.");
+    mes("Your PIN will NOT be deleted.");
+    if_close;
+    sound_synth(pillory_success, 1, 0);
+    ~mesbox("The requested removal of your PIN has been cancelled. Your PIN|will NOT be deleted.");
+    ~mesbox("If it wasn't you that tried to delete it, someone else may have been|on your account - please consider changing your password|immediately!");
+} else {
+    sound_synth(pillory_success, 1, 0);
+}
+
+if ($mode = ^bankpin_mode_settings) {
+    ~bankpin_settings_show;
+    ~bankpin_settings_default_message;
+    return;
+}
+@bank_open;
+
+[proc,bankpin_confirm_new](int $guess)
+if (%bankpin_status ! ^bankpin_status_none & %bankpin_status ! ^bankpin_status_set) {
+    ~bankpin_settings_show;
+    ~bankpin_settings_default_message;
+    return;
+}
+
+if ($guess ! %bankpin_next) {
+    %bankpin_next = 0;
+    ~bankpin_settings_show;
+    ~bankpin_msg_clear;
+    ~bankpin_msg(1, "The two PINs you");
+    ~bankpin_msg(2, "entered did not match.");
+    ~bankpin_msg(4, "No changes made.");
+    return;
+}
+
+if (%bankpin_status = ^bankpin_status_none) {
+    %bankpin_status = ^bankpin_status_pending_set;
+    %bankpin_date = add(date_minutes, multiply(7, 1440)); // Always 7 days
+    %bankpin_unlocked = 1;
+    ~bankpin_settings_show;
+    ~bankpin_settings_default_message;
+    return;
+}
+
+%bankpin_true = $guess;
+%bankpin_next = 0;
+~bankpin_settings_show;
+~bankpin_msg_clear;
+~bankpin_msg(1, "Your PIN has been");
+~bankpin_msg(2, "changed to the number");
+~bankpin_msg(3, "you entered.");
+~bankpin_msg(5, "This takes effect");
+~bankpin_msg(6, "immediately.");
+~bankpin_msg(8, "If you cannot remember");
+~bankpin_msg(9, "your new PIN, you");
+~bankpin_msg(10, "should delete it now.");
+
+[if_button,bankpin_keypad:bankpin_forgotten]
+if (%bankpin_mode ! ^bankpin_mode_bank & %bankpin_mode ! ^bankpin_mode_settings) {
+    return;
+}
+sound_synth(PIN_cancel, 1, 0);
+
+if (%bankpin_status = ^bankpin_status_pending_delete) {
+    if_close;
+    ~mesbox("You have already requested that your PIN be deleted.|This will take effect in @dre@<~bankpin_time_another>@bla@.");
+    return;
+}
+
+if (%bankpin_status ! ^bankpin_status_set) {
+    if_close;
+    return;
+}
+
+%bankpin_status = ^bankpin_status_pending_delete;
+%bankpin_date = add(date_minutes, multiply(~bankpin_delay_days, 1440));
+%bankpin_guess = 0;
+%bankpin_counter = 0;
+if_close;
+~mesbox("Since you don't know your PIN, it will be deleted in @dre@<~bankpin_time_another>@bla@.|If you wish to cancel this change, you may do so by|entering your PIN correctly next time you attempt to|use your bank.");
+
+[if_button,bankpin_keypad:bankpin_cancel]
+sound_synth(PIN_cancel, 1, 0);
+%bankpin_guess = 0;
+%bankpin_counter = 0;
+if ((%bankpin_mode = ^bankpin_mode_set_first | %bankpin_mode = ^bankpin_mode_set_confirm) & (%bankpin_status = ^bankpin_status_none | %bankpin_status = ^bankpin_status_set)) {
+    %bankpin_next = 0;
+}
+if_close;
+
+[proc,bankpin_is_weak](int $pin)(boolean)
+switch_int ($pin) {
+    case 0000, 1111, 2222, 3333, 4444, 5555, 6666, 7777, 8888, 9999 : return(true);
+    case 0123, 1234, 2345, 3456, 4567, 5678, 6789 : return(true);
+    case 3210, 4321, 5432, 6543, 7654, 8765, 9876 : return(true);
+    case default : return(false);
+}

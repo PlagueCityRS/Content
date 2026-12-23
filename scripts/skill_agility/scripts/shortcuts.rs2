@@ -301,3 +301,38 @@ if (map_members = ^false) {
     return;
 }
 
+[oploc1,lumbridge_sc_stepstone]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}
+
+[oploc1,varrock_sc_tunnel_west]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}
+
+[oploc1,varrock_sc_tunnel_east]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}
+
+[oploc1,loc_9295]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}
+
+[oploc1,alkharid_mine_sc_bottom]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}
+
+[oploc1,alkharid_mine_sc_top]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+    return;
+}

@@ -1,0 +1,5 @@
+// https://youtu.be/XTImoX6V_Ao?t=128
+[opnpc1,wom_bed_inactive]
+anim(human_unarmedkick, 0);
+npc_anim(wom_bed_block, 20);
+sound_synth(unarmed_kick, 1, 20);

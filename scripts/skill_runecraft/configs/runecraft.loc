@@ -320,6 +320,8 @@ anim=old_rune_temple
 multivar=rc_no_tally_required_death
 multiloc=0,deathtemple_ruined_old
 multiloc=1,deathtemple_ruined_new
+category=rc_ruins
+param=rune_type,11
 
 [soultemple_ruined]
 name=soultemple_ruined

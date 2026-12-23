@@ -140,7 +140,7 @@ if ($choice = 1) {
             ~chatnpc("<p,neutral>Oh well, maybe another day.");
         }
     } else {
-        $choice = ~p_choice2_header("Ok, here's 50 gp.", 1, "Thanks, maybe another day.", 2, "What would you like to say?");
+        $choice = ~p_choice2_header("Ok, here's 50 gp.", 1, "Thanks, maybe another day.", 2, "Pay 50 gp to see the recording again?");
         if ($choice = 1) {
             ~chatplayer("<p,happy>Ok, here's 50 gp.");
             inv_del(inv, coins, 50);

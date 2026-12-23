@@ -45,3 +45,7 @@ default=0
 [approach_direction]
 type=int
 default=0
+
+[ent_anim]
+type=seq
+default=null

@@ -1008,8 +1008,8 @@
 1007=bankpin_guess
 1008=bankpin_unlocked
 1009=bankpin_counter
-1010=varbit_1010
-1011=varbit_1011
+1010=bankpin_mode
+1011=bankpin_anticracker
 1012=bankpin_true
 1013=bankpin_next
 1014=bankpin_status

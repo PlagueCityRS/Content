@@ -164,6 +164,8 @@ data=rock_respawnrate,2400
 [blurite_rock]
 table=mining_table
 data=rock,bluriterock
+data=rock,bluriterock2
+data=rock,bluriterock3
 data=rock,macro_bluriterock
 data=ore_name,blurite
 data=rock_output,blurite_ore

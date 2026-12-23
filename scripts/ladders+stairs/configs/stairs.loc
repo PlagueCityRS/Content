@@ -153,3 +153,23 @@ op1=Climb-down
 forceapproach=north
 sharelight=yes
 mapscene=7
+
+[sarim_spiralstairs]
+name=Staircase
+desc=I can climb up these stairs.
+model=loc_9582
+width=2
+length=2
+op1=Climb-up
+forceapproach=south
+mapscene=7
+ambient=20
+
+[sarim_spiralstairstop]
+name=Staircase
+desc=I can climb down these stairs.
+model=loc_9584
+op1=Climb-down
+forceapproach=east
+mapscene=7
+ambient=20

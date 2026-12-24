@@ -1,0 +1,41 @@
+[if_button,questlist:com_40]
+def_string $text;
+
+if(%lost_tribe = 0) {
+    $text = "@dbl@I can start this quest by speaking to @dre@Sigmund@dbl@ in @dre@Lumbridge|@dre@Castle@dbl@.|@dbl@I must have completed:|";
+}
+
+if (%runemysteries = ^runemysteries_complete) {
+    $text = append($text, "@str@Rune Mysteries|");
+} else {
+    $text = append($text, "@dre@Rune Mysteries|");
+}
+
+if (%goblinquest = ^gobdip_complete) {
+    $text = append($text, "@str@Goblin Diplomacy|");
+} else {
+    $text = append($text, "@dre@Goblin Diplomacy|");
+}
+
+$text = append($text, "@dbl@and have:|");
+
+if (stat_base(mining) > 16) {
+    $text = append($text, "@str@Level 17 mining|");
+} else {
+    $text = append($text, "@dre@Level 17 mining|");
+}
+
+if (stat_base(agility) > 12) {
+    $text = append($text, "@str@Level 13 agility|");
+} else {
+    $text = append($text, "@dre@Level 13 agility|");
+}
+
+if (stat_base(thieving) > 12) {
+    $text = append($text, "@str@Level 13 thieving|");
+} else {
+    $text = append($text, "@dre@Level 13 thieving|");
+}
+
+~quest_journal("The Lost Tribe", $text);
+

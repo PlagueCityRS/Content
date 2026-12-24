@@ -1,0 +1,8 @@
+[if_button,questlist:com_36]
+def_string $text;
+
+if(%main_ics_var = 0) {
+    $text = "@dbl@I can start this quest by @dre@speaking to the Wanderer@dbl@ camped|@dbl@outside @dre@Sophanem@dbl@. Having completed the quest|@dre@Gertrude's Cat@dbl@ and having a @dre@pet cat@dbl@ are the only|@dbl@requirements for this quest.";
+}
+
+~quest_journal("Icthlarin's Little Helper", $text);

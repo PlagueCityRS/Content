@@ -1,0 +1,40 @@
+[if_button,questlist:com_39]
+def_string $text;
+
+if(%giantdwarf_main = 0) {
+    $text = "@dbl@I can start this quest by talking to a @dre@boatman@dbl@ southwest in|@dbl@the @dre@Keldagrim mines@dbl@. To get to the mines, I need to enter a|@dbl@@dre@cave@dbl@ east of @dre@Rellekka@dbl@ and north of the @dre@mountain camp@dbl@,|@dbl@then straight into @dre@another cave@dbl@. To finish this quest I need|@dbl@to have:|";
+
+    $text = append($text, "@dre@Level 20+ smithing highly recommended, but not|@dre@necessary|");
+
+    $text = append($text, "@dre@Level 20+ mining highly recommended, but not necessary|");
+
+    if (stat_base(magic) > 32) {
+        $text = append($text, "@str@Level 33 magic|");
+    } else {
+        $text = append($text, "@dre@Level 33 magic|");
+    }
+
+    if (stat_base(firemaking) > 15) {
+        $text = append($text, "@str@Level 16 firemaking|");
+    } else {
+        $text = append($text, "@dre@Level 16 firemaking|");
+    }
+
+    if (stat_base(thieving) > 13) {
+        $text = append($text, "@str@Level 14 thieving|");
+    } else {
+        $text = append($text, "@dre@Level 14 thieving|");
+    }
+
+    if (stat_base(crafting) > 11) {
+        $text = append($text, "@str@Level 12 crafting|");
+    } else {
+        $text = append($text, "@dre@Level 12 crafting|");
+    }
+
+    $text = append($text, "An affinity for diplomacy|There are NO other quests required");
+}
+
+~quest_journal("The Giant Dwarf", $text);
+
+

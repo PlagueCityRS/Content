@@ -1,0 +1,11 @@
+[if_button,questlist:com_34]
+def_string $text;
+
+if(%golem_quest = 0) {
+    $text = "@dbl@I can start this quest by talking to the golem who is in the|@dbl@ruined city of @dre@Uzer@dbl@, which is in the desert to the east of|@dbl@the @dre@Shantay Pass@dbl@.|";
+
+    // Unsure if the stat requirements get crossed out
+    $text = append($text, "@dbl@I will need to have @dre@level 20 crafting @dbl@and @dre@level 25 thieving@dbl@.");
+}
+
+~quest_journal("The Golem", $text);

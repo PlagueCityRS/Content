@@ -1,44 +1,18 @@
-[oploc1,fat_cow] @milk_cow_direct;
+[oploc1,_dairy_cow] @milk_cow_direct;
 
-[oplocu,fat_cow]
+[oplocu,_dairy_cow]
 switch_obj(last_useitem) {
     case bucket_empty : @milk_cow;
     case default : mes("The cow doesn't want that."); // osrs
 }
 
-[opnpcu,cow]
+[opnpcu,_cow]
 switch_obj(last_useitem) {
     case bucket_empty : mes("Only dairy cows are suitable for milking.");
     case default : mes("The cow doesn't want that."); // osrs
 }
 
-[opnpcu,cow2]
-switch_obj(last_useitem) {
-    case bucket_empty : mes("Only dairy cows are suitable for milking.");
-    case default : mes("The cow doesn't want that."); // osrs
-}
-
-[opnpcu,cow_beef]
-switch_obj(last_useitem) {
-    case bucket_empty : mes("Only dairy cows are suitable for milking.");
-    case default : mes("The cow doesn't want that."); // osrs
-}
-
-[opnpcu,calf]
-switch_obj(last_useitem) {
-    case bucket_empty : mes("Calves are too young to be milked.");
-    case bucket_milk : mes("Calves aren't really used to drinking milk from buckets!");
-    case default : mes("The calf doesn't want that.");
-}
-
-[opnpcu,cow2_calf]
-switch_obj(last_useitem) {
-    case bucket_empty : mes("Calves are too young to be milked.");
-    case bucket_milk : mes("Calves aren't really used to drinking milk from buckets!");
-    case default : mes("The calf doesn't want that.");
-}
-
-[opnpcu,cow3_calf]
+[opnpcu,_juvenile_cow]
 switch_obj(last_useitem) {
     case bucket_empty : mes("Calves are too young to be milked.");
     case bucket_milk : mes("Calves aren't really used to drinking milk from buckets!");
@@ -52,9 +26,39 @@ if (inv_total(inv, bucket_empty) < 1) {
 }
 @milk_cow;
 
+// https://youtu.be/nY2T4pKg4tA?t=66
+// 2007 video, can't get the delays to perfectly sync up with this vid
+// they go out of sync on the 3rd and 4th bucket fills
+// and osrs differs from the 2007 vid so can't be used as source
 [label,milk_cow]
-inv_del(inv, bucket_empty, 1);
-inv_add(inv, bucket_milk, 1);
-mes("You milk the cow."); // osrs and rsc
+def_namedobj $bucket = bucket_empty;
+def_namedobj $milk = bucket_milk;
+
+p_arrivedelay;
+p_delay(0);
+facesquare(loc_coord);
+p_delay(1);
+if (inv_total(inv, $bucket) = 1) {
+    inv_del(inv, $bucket, 1);
+    inv_add(inv, $milk, 1);
+    mes("You milk the cow."); // osrs and rsc
+    anim(milkit, 0);
+    sound_synth(milk_cow, 0, 0);
+    p_delay(8);
+} else {
+    @milk_queue($bucket, $milk);
+}
+
+[label,milk_queue](namedobj $bucket, namedobj $milk)
+inv_del(inv, $bucket, 1);
+inv_add(inv, $milk, 1);
+mes("You milk the cow.");
 anim(milkit, 0);
 sound_synth(milk_cow, 0, 0);
+weakqueue*(milking_cow, 8)($bucket, $milk);
+
+[queue,milking_cow](namedobj $bucket, namedobj $milk)
+if (inv_total(inv, $bucket) < 1) {
+    return;
+}
+@milk_queue($bucket, $milk);

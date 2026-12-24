@@ -1694,3 +1694,647 @@ wanderrange=0
 moverestrict=nomove
 defaultmode=none
 param=is_whirlpool,^true
+
+[macro_ent_jungle_tree1]
+name=Jungle Tree
+desc=This is a fairly tall tree with sparse foliage.
+walkanim=seq_1742
+readyanim=seq_1742
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1791
+recol1s=15855
+recol1d=5378
+recol2s=12684
+recol2d=5314
+recol3s=10570
+recol3d=7298
+param=ent_tree_loc,mm_bush_kharazi_jungle_tree1
+param=ent_anim,seq_1741
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_jungle_tree2]
+name=Jungle Tree
+desc=This is a fairly tall tree with sparse foliage.
+size=2
+walkanim=seq_1742
+readyanim=seq_1742
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1792
+param=ent_tree_loc,mm_bush_kharazi_jungle_tree2
+param=ent_anim,seq_1741
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree1]
+name=Tree
+desc=One of the most common trees in RuneScape.
+size=2
+walkanim=seq_1675
+readyanim=seq_1675
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1719
+recol1s=5218
+recol1d=12548
+param=ent_tree_loc,tree
+param=ent_anim,seq_1674
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree2]
+name=Tree
+desc=One of the most common trees in RuneScape.
+size=2
+walkanim=seq_1675
+readyanim=seq_1675
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1719
+recol1s=5218
+recol1d=17633
+param=ent_tree_loc,lighttree
+param=ent_anim,seq_1674
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree3]
+name=Tree
+desc=A commonly found tree.
+size=2
+walkanim=seq_1677
+readyanim=seq_1677
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1721
+recol1s=5218
+recol1d=12548
+param=ent_tree_loc,tree2
+param=ent_anim,seq_1676
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree1]
+name=Dead tree
+desc=This tree has long been dead.
+size=2
+walkanim=seq_1679
+readyanim=seq_1679
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1722
+param=ent_tree_loc,deadtree1
+param=ent_anim,seq_1678
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree2]
+name=Dead tree
+desc=This tree has long been dead.
+size=2
+walkanim=seq_1679
+readyanim=seq_1679
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1722
+recol1s=4194
+recol1d=13602
+param=ent_tree_loc,lightdeadtree1
+param=ent_anim,seq_1678
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree3]
+name=Dead tree
+desc=It's only useful for firewood now.
+walkanim=seq_1681
+readyanim=seq_1681
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1724
+recol1s=6240
+recol1d=5218
+recol2s=7296
+recol2d=5218
+param=ent_tree_loc,deadtree2
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree4]
+name=Dead tree
+desc=It's only useful for firewood now.
+walkanim=seq_1681
+readyanim=seq_1681
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1724
+recol1s=7296
+recol1d=3203
+recol2s=6240
+recol2d=3203
+param=ent_tree_loc,deadtree2_swamp
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+// unused ?
+[macro_ent_dead_tree5]
+name=Dead tree
+desc=It's only useful for firewood now.
+walkanim=seq_1681
+readyanim=seq_1681
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1724
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree6]
+name=Dead tree
+desc=It's only useful for firewood now.
+walkanim=seq_1681
+readyanim=seq_1681
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1724
+recol1s=7296
+recol1d=4194
+recol2s=6240
+recol2d=4194
+param=ent_tree_loc,deadtree2_dark
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree7]
+name=Dead tree
+desc=It's only useful for firewood now.
+size=2
+walkanim=seq_1683
+readyanim=seq_1683
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1728
+param=ent_tree_loc,deadtree3
+param=ent_anim,seq_1682
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree8]
+name=Dead tree
+desc=It's only useful for firewood now.
+walkanim=seq_1681
+readyanim=seq_1681
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1724
+recol1s=7296
+recol1d=30619
+param=ent_tree_loc,deadtree2_snowy
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+// unused ?
+[macro_ent_dead_tree9]
+name=Dead tree
+desc=This tree has long been dead.
+size=2
+walkanim=seq_1685
+readyanim=seq_1685
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1730
+param=ent_anim,seq_1684
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree10]
+name=Dead tree
+desc=This tree has long been dead.
+size=2
+walkanim=seq_1685
+readyanim=seq_1685
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1730
+recol1s=4193
+recol1d=5218
+param=ent_tree_loc,deadtree6
+param=ent_anim,seq_1684
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree11]
+name=Dead tree
+desc=This tree has long been dead.
+size=2
+walkanim=seq_1687
+readyanim=seq_1687
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1732
+param=ent_tree_loc,deadtree1_large
+param=ent_anim,seq_1686
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dramen]
+name=Dramen tree
+desc=An ancient magical tree.
+size=2
+walkanim=seq_1689
+readyanim=seq_1689
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1733
+param=ent_tree_loc,dramentree
+param=ent_anim,seq_1688
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_magic]
+name=Magic tree
+desc=The tree shimmers with a magical force.
+size=2
+walkanim=seq_1691
+readyanim=seq_1691
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1734
+param=ent_tree_loc,magictree
+param=ent_anim,seq_1690
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_maple]
+name=Maple tree
+desc=I bet this makes good syrup!
+size=2
+walkanim=seq_1693
+readyanim=seq_1693
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1735
+param=ent_tree_loc,mapletree
+param=ent_anim,seq_1692
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_willow1]
+name=Willow
+desc=These trees are found near water.
+size=2
+walkanim=seq_1695
+readyanim=seq_1695
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1736
+param=ent_tree_loc,willowtree
+param=ent_anim,seq_1694
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_willow2]
+name=Willow
+desc=A droopy tree.
+size=2
+walkanim=seq_1697
+readyanim=seq_1697
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1737
+param=ent_tree_loc,willow_tree2
+param=ent_anim,seq_1696
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_willow3]
+name=Willow
+desc=These trees are found near water.
+size=2
+walkanim=seq_1699
+readyanim=seq_1699
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1738
+param=ent_tree_loc,willow_tree4
+param=ent_anim,seq_1698
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_oak]
+name=Oak
+desc=A beautiful old oak.
+size=3
+walkanim=seq_1721
+readyanim=seq_1721
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1739
+param=ent_tree_loc,oaktree
+param=ent_anim,seq_1720
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_yew]
+name=Yew
+desc=A splendid tree.
+size=3
+walkanim=seq_1701
+readyanim=seq_1701
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1740
+param=ent_tree_loc,yewtree
+param=ent_anim,seq_1700
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_evergreen1]
+name=Evergreen
+desc=A hardy evergreen tree.
+size=2
+walkanim=seq_1703
+readyanim=seq_1703
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1741
+param=ent_tree_loc,evergreen
+param=ent_anim,seq_1702
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_evergreen2]
+name=Evergreen
+desc=A hardy evergreen tree.
+size=3
+walkanim=seq_1705
+readyanim=seq_1705
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1742
+param=ent_tree_loc,evergreen_large
+param=ent_anim,seq_1704
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_evergreen3]
+name=Evergreen
+desc=This would make good firewood.
+size=3
+walkanim=seq_1707
+readyanim=seq_1707
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1743
+param=ent_tree_loc,evergreen_vsnowy_large
+param=ent_anim,seq_1706
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree4]
+name=Tree
+desc=It's thick with snow.
+size=3
+walkanim=seq_1709
+readyanim=seq_1709
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1744
+param=ent_tree_loc,snowtree1
+param=ent_anim,seq_1708
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_dead_tree12]
+name=Dead tree
+desc=It's only useful for firewood now.
+size=2
+walkanim=seq_1711
+readyanim=seq_1711
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1745
+param=ent_tree_loc,deadtree_burnt
+param=ent_anim,seq_1710
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_achey]
+name=Achey Tree
+desc=An interesting tree with long straight branches.
+size=2
+walkanim=seq_1713
+readyanim=seq_1713
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1746
+param=ent_tree_loc,achey_tree
+param=ent_anim,seq_1712
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree5]
+name=tree1
+desc=a tree
+size=3
+walkanim=seq_1715
+readyanim=seq_1715
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1747
+param=ent_tree_loc,regicide_tree_large
+param=ent_anim,seq_1714
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_tree6]
+name=tree1
+desc=a tree
+size=3
+resizeh=64
+resizev=84
+walkanim=seq_1715
+readyanim=seq_1715
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1747
+param=ent_tree_loc,regicide_tree_small
+param=ent_anim,seq_1714
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_hollow1]
+name=tree1
+desc=a tree
+walkanim=seq_1717
+readyanim=seq_1717
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1749
+recol1s=8352
+recol1d=7428
+recol2s=7330
+recol2d=5283
+param=ent_tree_loc,hollow_tree
+param=ent_anim,seq_1716
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_ent_hollow2]
+name=tree1
+desc=a tree
+size=2
+walkanim=seq_1719
+readyanim=seq_1719
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_1750
+recol1s=8352
+recol1d=7428
+recol2s=7330
+recol2d=5283
+param=ent_tree_loc,hollow_tree_big
+param=ent_anim,seq_1718
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_mahogany_ent]
+name=Mahogany
+desc=A beautiful old mahogany tree.
+size=3
+walkanim=seq_2408
+readyanim=seq_2408
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_2534
+param=ent_tree_loc,mahoganytree
+param=ent_anim,seq_2407
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
+
+[macro_teak_ent]
+name=Teak
+desc=A beautiful old teak tree.
+walkanim=seq_2406
+readyanim=seq_2406
+vislevel=hide
+op1=Chop down
+op3=hidden
+model1=npc_2535
+param=ent_tree_loc,teaktree
+param=ent_anim,seq_2405
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none

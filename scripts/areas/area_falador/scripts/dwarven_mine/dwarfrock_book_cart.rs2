@@ -1,0 +1,2 @@
+[oploc1,dwarfrock_book_cart] //this is stand-in for f2p release only. Will need to be scripted with the "Between a Rock..." quest later on.
+mes("You search the cart but find nothing.");

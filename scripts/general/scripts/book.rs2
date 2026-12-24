@@ -1,59 +1,61 @@
 [if_button,book:close]
 if_close();
 
-// [if_button,book:com_84]
-// switch_obj (%open_book) {
-//     case baxtorian_book_waterfall_quest : @book_flip_page(^book_direction_backward, 0, 4, book_on_baxtorian_page);
-//     case witches_diary : @book_flip_page(^book_direction_backward, 0, 3, witches_diary);
-//     case ardougne_book : @book_flip_page(^book_direction_backward, 0, 3, guide_ardougne);
-//     case the_shield_of_arrav : @book_flip_page(^book_direction_backward, 0, 2, shieldofarrav_book);
-//     case book_of_astrology : @book_flip_page(^book_direction_backward, 0, 3, astrology_book);
-//     case grandtree_translationbook : @book_flip_page(^book_direction_backward, 0, 4, translation_book);
-//     case grandtree_journal : @book_flip_page(^book_direction_backward, 0, 3, glough_book);
-//     case mcannonbook : @book_flip_page(^book_direction_backward, 0, 3, cannon_instructions);
-//     case upass_journal : @book_flip_page(^book_direction_backward, 0, 1, journal_of_randas);
-//     case old_journal : @book_flip_page(^book_direction_backward, 0, 2, ibanhistory);
-//     case ibansshadow : @book_flip_page(^book_direction_backward, 0, 1, ibanshadow);
-//     case ibansdove : @book_flip_page(^book_direction_backward, 0, 2, ibanconscience);
-//     case digsitebook : @book_flip_page(^book_direction_backward, 0, 1, book_on_chemicals);
-//     case book_of_binding : @book_flip_page(^book_direction_backward, 0, 4, book_of_binding_page);
-//     case elemental_workshop_shield_book : @book_flip_page(^book_direction_backward, 0, 1, elemental_shield_book);
-//     case serum_book : @book_flip_page(^book_direction_backward, 0, 12, serum_book);
-//     case regicide_alchemy : @book_flip_page(^book_direction_backward, 0, 3, regicide_alchemy);
-//     case misc_ghrimbook : @book_flip_page(^book_direction_backward, 0, 5, ghrims_book);
-//     case horror_diary1 : @book_flip_page(^book_direction_backward, 0, 13, horror_diary1);
-//     case horror_diary2 : @book_flip_page(^book_direction_backward, 0, 13, horror_diary2);
-//     case horror_diary3 : @book_flip_page(^book_direction_backward, 0, 10, horror_diary3);
-//     case castlewars_manual : @book_flip_page(^book_direction_backward, 0, 9, castlewars_manual);
-// }
-// p_delay(0);
+[if_button,book:com_38]
+switch_obj (%open_book) {
+    case wom_book_1 : @strange_book_flip(^book_direction_backward);
+    case baxtorian_book_waterfall_quest : @book_flip_page(^book_direction_backward, 0, 4, book_on_baxtorian_page);
+    case witches_diary : @book_flip_page(^book_direction_backward, 0, 3, witches_diary);
+    case ardougne_book : @book_flip_page(^book_direction_backward, 0, 3, guide_ardougne);
+    case the_shield_of_arrav : @book_flip_page(^book_direction_backward, 0, 2, shieldofarrav_book);
+    case book_of_astrology : @book_flip_page(^book_direction_backward, 0, 3, astrology_book);
+    case grandtree_translationbook : @book_flip_page(^book_direction_backward, 0, 4, translation_book);
+    case grandtree_journal : @book_flip_page(^book_direction_backward, 0, 3, glough_book);
+    case mcannonbook : @book_flip_page(^book_direction_backward, 0, 3, cannon_instructions);
+    case upass_journal : @book_flip_page(^book_direction_backward, 0, 1, journal_of_randas);
+    case old_journal : @book_flip_page(^book_direction_backward, 0, 2, ibanhistory);
+    case ibansshadow : @book_flip_page(^book_direction_backward, 0, 1, ibanshadow);
+    case ibansdove : @book_flip_page(^book_direction_backward, 0, 2, ibanconscience);
+    case digsitebook : @book_flip_page(^book_direction_backward, 0, 1, book_on_chemicals);
+    // case book_of_binding : @book_flip_page(^book_direction_backward, 0, 4, book_of_binding_page); todo
+    case elemental_workshop_shield_book : @book_flip_page(^book_direction_backward, 0, 1, elemental_shield_book);
+    case serum_book : @book_flip_page(^book_direction_backward, 0, 12, serum_book);
+    // case regicide_alchemy : @book_flip_page(^book_direction_backward, 0, 3, regicide_alchemy); todo
+    case misc_ghrimbook : @book_flip_page(^book_direction_backward, 0, 5, ghrims_book);
+    case horror_diary1 : @book_flip_page(^book_direction_backward, 0, 13, horror_diary1);
+    case horror_diary2 : @book_flip_page(^book_direction_backward, 0, 13, horror_diary2);
+    case horror_diary3 : @book_flip_page(^book_direction_backward, 0, 10, horror_diary3);
+    case castlewars_manual : @book_flip_page(^book_direction_backward, 0, 9, castlewars_manual);
+}
+p_delay(0);
 
-// [if_button,book:com_86]
-// switch_obj (%open_book) {
-//     case baxtorian_book_waterfall_quest : @book_flip_page(^book_direction_forward, 0, 4, book_on_baxtorian_page);
-//     case witches_diary : @book_flip_page(^book_direction_forward, 0, 3, witches_diary);
-//     case ardougne_book : @book_flip_page(^book_direction_forward, 0, 3, guide_ardougne);
-//     case the_shield_of_arrav : @book_flip_page(^book_direction_forward, 0, 2, shieldofarrav_book);
-//     case book_of_astrology : @book_flip_page(^book_direction_forward, 0, 3, astrology_book);
-//     case grandtree_translationbook : @book_flip_page(^book_direction_forward, 0, 4, translation_book);
-//     case grandtree_journal : @book_flip_page(^book_direction_forward, 0, 3, glough_book);
-//     case mcannonbook : @book_flip_page(^book_direction_forward, 0, 3, cannon_instructions);
-//     case upass_journal : @book_flip_page(^book_direction_forward, 0, 1, journal_of_randas);
-//     case old_journal : @book_flip_page(^book_direction_forward, 0, 2, ibanhistory);
-//     case ibansshadow : @book_flip_page(^book_direction_forward, 0, 1, ibanshadow);
-//     case ibansdove : @book_flip_page(^book_direction_forward, 0, 2, ibanconscience);
-//     case digsitebook : @book_flip_page(^book_direction_forward, 0, 1, book_on_chemicals);
-//     case book_of_binding : @book_flip_page(^book_direction_forward, 0, 4, book_of_binding_page);
-//     case elemental_workshop_shield_book : @book_flip_page(^book_direction_forward, 0, 1, elemental_shield_book);
-//     case serum_book : @book_flip_page(^book_direction_forward, 0, 12, serum_book);
-//     case regicide_alchemy : @book_flip_page(^book_direction_forward, 0, 3, regicide_alchemy);
-//     case misc_ghrimbook : @book_flip_page(^book_direction_forward, 0, 5, ghrims_book);
-//     case horror_diary1 : @book_flip_page(^book_direction_forward, 0, 13, horror_diary1);
-//     case horror_diary2 : @book_flip_page(^book_direction_forward, 0, 13, horror_diary2);
-//     case horror_diary3 : @book_flip_page(^book_direction_forward, 0, 10, horror_diary3);
-//     case castlewars_manual : @book_flip_page(^book_direction_forward, 0, 9, castlewars_manual);
-// }
-// p_delay(0);
+[if_button,book:com_39]
+switch_obj (%open_book) {
+    case wom_book_1 : @strange_book_flip(^book_direction_forward);
+    case baxtorian_book_waterfall_quest : @book_flip_page(^book_direction_forward, 0, 4, book_on_baxtorian_page);
+    case witches_diary : @book_flip_page(^book_direction_forward, 0, 3, witches_diary);
+    case ardougne_book : @book_flip_page(^book_direction_forward, 0, 3, guide_ardougne);
+    case the_shield_of_arrav : @book_flip_page(^book_direction_forward, 0, 2, shieldofarrav_book);
+    case book_of_astrology : @book_flip_page(^book_direction_forward, 0, 3, astrology_book);
+    case grandtree_translationbook : @book_flip_page(^book_direction_forward, 0, 4, translation_book);
+    case grandtree_journal : @book_flip_page(^book_direction_forward, 0, 3, glough_book);
+    case mcannonbook : @book_flip_page(^book_direction_forward, 0, 3, cannon_instructions);
+    case upass_journal : @book_flip_page(^book_direction_forward, 0, 1, journal_of_randas);
+    case old_journal : @book_flip_page(^book_direction_forward, 0, 2, ibanhistory);
+    case ibansshadow : @book_flip_page(^book_direction_forward, 0, 1, ibanshadow);
+    case ibansdove : @book_flip_page(^book_direction_forward, 0, 2, ibanconscience);
+    case digsitebook : @book_flip_page(^book_direction_forward, 0, 1, book_on_chemicals);
+    // case book_of_binding : @book_flip_page(^book_direction_forward, 0, 4, book_of_binding_page); todo
+    case elemental_workshop_shield_book : @book_flip_page(^book_direction_forward, 0, 1, elemental_shield_book);
+    case serum_book : @book_flip_page(^book_direction_forward, 0, 12, serum_book);
+    // case regicide_alchemy : @book_flip_page(^book_direction_forward, 0, 3, regicide_alchemy); todo
+    case misc_ghrimbook : @book_flip_page(^book_direction_forward, 0, 5, ghrims_book);
+    case horror_diary1 : @book_flip_page(^book_direction_forward, 0, 13, horror_diary1);
+    case horror_diary2 : @book_flip_page(^book_direction_forward, 0, 13, horror_diary2);
+    case horror_diary3 : @book_flip_page(^book_direction_forward, 0, 10, horror_diary3);
+    case castlewars_manual : @book_flip_page(^book_direction_forward, 0, 9, castlewars_manual);
+}
+p_delay(0);
 
 [proc,book](string $title, string $string)
 split_init($string, 175, 22, q8_full);
@@ -83,6 +85,10 @@ while ($page < $pagetotal) {
 }
 
 [proc,book_page](string $title, int $page)
+// page numbers come after 2006
+if_settext(book:com_40, "");
+if_settext(book:com_41, "");
+
 if_settext(book:page_left_text_1, split_get($page, 0));
 if_sethide(book:page_left_index_1, true);
 if_settext(book:page_left_text_2, split_get($page, 1));
@@ -132,6 +138,10 @@ if_openmain(book);
 
 // its written this way to perserve order that osrs sends them
 [proc,book_page_obj](string $title, component $obj_com, namedobj $obj, int $zoom, int $page)
+// page numbers come after 2006
+if_settext(book:com_40, "");
+if_settext(book:com_41, "");
+
 if_settext(book:page_left_text_1, split_get($page, 0));
 if ($obj_com = book:page_left_model_1) {
     if_sethide(book:page_left_index_1, false);
@@ -290,6 +300,10 @@ if_settext(book:book_title, $title);
 if_openmain(book);
 
 [proc,book_page_doubleobj](string $title, component $obj_com1, namedobj $obj1, int $zoom1, component $obj_com2, namedobj $obj2, int $zoom2, int $page)
+// page numbers come after 2006
+if_settext(book:com_40, "");
+if_settext(book:com_41, "");
+
 if_settext(book:page_left_text_1, split_get($page, 0));
 if ($obj_com1 = book:page_left_model_1) {
     if_sethide(book:page_left_index_1, false);

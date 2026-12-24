@@ -1,0 +1,2 @@
+[oplocu,embers_with_pans]
+ mes("The fire already seems to be in use.");

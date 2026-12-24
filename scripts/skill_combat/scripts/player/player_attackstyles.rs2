@@ -156,8 +156,9 @@ if_settab($interface, 0);
 // sends the unarmed interface tab
 [proc,weapon_category_tab_attack_unarmed](obj $obj)
 // yes this is actually "unarmed" between beta and 2005-ish.
+// Updated by December 2005 https://web.archive.org/web/20211107162542/https://www.wildernessguardians.com/photos/december_2005/games113.jpg
 if ($obj = null | (map_members = ^false & oc_members($obj) = true)) {
-    if_settext(combat_unarmed:name, "unarmed");
+    if_settext(combat_unarmed:name, "Unarmed");
 } else {
     if (oc_param($obj, specwep) = ^true) {
         if_sethide(combat_unarmed:specbar_layer, false);
@@ -225,8 +226,9 @@ if ($specbar_layer ! null) {
 // sends the unarmed interface tab
 [proc,.weapon_category_tab_attack_unarmed](obj $obj)
 // yes this is actually "unarmed" between beta and 2005-ish.
+// Updated by December 2005 https://web.archive.org/web/20211107162542/https://www.wildernessguardians.com/photos/december_2005/games113.jpg
 if ($obj = null) {
-    .if_settext(combat_unarmed:name, "unarmed");
+    .if_settext(combat_unarmed:name, "Unarmed");
 } else {
     if (oc_param($obj, specwep) = ^true) {
         .if_sethide(combat_unarmed:specbar_layer, false);

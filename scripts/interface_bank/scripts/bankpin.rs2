@@ -1,0 +1,95 @@
+// https://www.youtube.com/watch?v=wHz3CUNNW0I
+// https://youtu.be/yK577bwICCk?si=XBlo0eZ90uCnO6z6&t=41
+
+[proc,bankpin_login]
+%bankpin_unlocked = 0;
+%bankpin_guess = 0;
+~bankpin_update;
+
+[proc,bankpin_update]
+if (%bankpin_status ! ^bankpin_status_pending_set & %bankpin_status ! ^bankpin_status_pending_delete) {
+    return;
+}
+
+if (date_minutes < %bankpin_date) {
+    return;
+}
+
+if (%bankpin_status = ^bankpin_status_pending_set) {
+    %bankpin_true = %bankpin_next;
+    %bankpin_status = ^bankpin_status_set;
+    %bankpin_unlocked = 0;
+} else {
+    %bankpin_true = 0;
+    %bankpin_status = ^bankpin_status_none;
+    // todo mes ? 
+}
+
+%bankpin_next = 0;
+%bankpin_date = 0;
+
+[proc,bankpin_delay_days]()(int)
+if (%bankpin_delay = 1) {
+    return(7);
+}
+
+return(3);
+
+[proc,bankpin_lock_timeout]()(int)
+if (%bankpin_lockout = 0) {
+    return(0);
+}
+
+def_int $remaining = sub(%bankpin_lockout, date_minutes);
+if ($remaining <= 0) {
+    %bankpin_lockout = 0;
+    return(0);
+}
+
+return(min($remaining, ^bankpin_lock_minutes));
+
+[proc,bankpin_lock_start]
+%bankpin_lockout = add(date_minutes, ^bankpin_lock_minutes);
+
+[proc,bankpin_wait_countdown](int $from)
+def_int $n = $from;
+while ($n >= 0) {
+    if_openchat(message_np3); // reopens every tick in osrs if you manage to close it
+    if_settext(message_np3:com_0, "If you've forgotten your PIN, please click the");
+    if_settext(message_np3:com_1, "@dre@'I don't know it'@bla@ button on the keypad screen.");
+    if_settext(message_np3:com_2, "@blu@Meanwhile, please wait before continuing... <tostring($n)>");
+    p_delay(1);
+    $n = sub($n, 1);
+}
+
+if_close;
+
+[proc,bankpin_days_left]()(int)
+def_int $mins = sub(%bankpin_date, date_minutes);
+if ($mins <= 0) {
+    return(0);
+}
+return(divide(add($mins, 1439), 1440));
+
+[proc,bankpin_time_another]()(string)
+def_int $days = ~bankpin_days_left;
+if ($days = 1) {
+    return("another day");
+}
+return("another <tostring($days)> days");
+
+[proc,bankpin_welcome]
+switch_int (%bankpin_status) {
+    case ^bankpin_status_set :
+        // https://web.archive.org/web/20070309155111/http://runepixels.com:80/uimages3/lionscammerrsip.PNG
+        if_settext(welcome_screen:com_25, "You have a Bank PIN!");
+    case ^bankpin_status_pending_set :
+        // https://web.archive.org/web/20060831022752/http://brad.rsbandb.com:80/wp-content/thumb-NewLoginScreenBlogCropped_07.jpg
+        if_settext(welcome_screen:com_25, "Your Bank PIN will\\nbecome active in\\n<~bankpin_time_another>.");
+    case ^bankpin_status_pending_delete :
+        // guess
+        if_settext(welcome_screen:com_25, "Your Bank PIN will\\nbe deleted in\\n<~bankpin_time_another>.");
+    case default :
+        // https://imgur.com/a/mBHlbhs
+        if_settext(welcome_screen:com_25, "You do not have a\\nBank PIN. Please\\nvisit a bank if\\nyou would like one.");
+}

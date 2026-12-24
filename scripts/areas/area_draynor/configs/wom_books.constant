@@ -1,0 +1,8 @@
+^perception_page_start = 0
+^perception_page_end = 2
+^certainty_page_start = 3
+^certainty_page_end = 5
+^graphical_page_start = 6
+^graphical_page_end = 7
+^readers_page_start = 8
+^readers_page_end = 8

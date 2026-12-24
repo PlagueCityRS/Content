@@ -7,6 +7,12 @@
 [opnpc3,man3] // Man
 @attempt_pick_pocket(npc_type);
 
+[opnpc3,rimmington_hengel] // Man
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,death_man_indoors1] // Man
+@attempt_pick_pocket(npc_type);
+
 [opnpc3,woman] // Woman
 @attempt_pick_pocket(npc_type);
 
@@ -16,13 +22,37 @@
 [opnpc3,woman3] // Woman
 @attempt_pick_pocket(npc_type);
 
+[opnpc3,rimmington_anja] // Woman
+@attempt_pick_pocket(npc_type);
+
 [opnpc3,farmer1] // Farmer
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,farmer2] // Farmer
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,farmer3] // Farmer
 @attempt_pick_pocket(npc_type);
 
 [opnpc3,guard1] // Guard
 @attempt_pick_pocket(npc_type);
 
 [opnpc3,guard2] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_1] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_2] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_3] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_4] // Guard
+@attempt_pick_pocket(npc_type);
+
+[opnpc3,jail_guard_5] // Guard
 @attempt_pick_pocket(npc_type);
 
 [opnpc3,warrior_woman] // Warrior woman
@@ -84,6 +114,15 @@
 
 [opnpc3,rogue] // Rogue
 @attempt_pick_pocket(npc_type);
+
+[opnpc3,curator]
+if (map_members = ^false) {
+    mes(^mes_members_thieving);
+    return;
+}
+
+[opnpc3,lost_tribe_sigmund]
+mes("Sigmund doesn't seem to have anything of value.");
 
 [opnpc3,viking_man] @attempt_pick_viking_pocket(npc_type);
 [opnpc3,viking_man2] @attempt_pick_viking_pocket(npc_type);

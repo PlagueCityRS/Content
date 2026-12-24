@@ -9,8 +9,7 @@ switch_int (random(calc(~macro_event_general_count + 3))) {
     case default : ~macro_event_general_spawn(~macro_event_set_random);
 }
 
-//Achey trees - no ent
-[label,macro_randomwoodcuttingachey]
+[label,macro_randomwoodcutting_no_ent]
 if (~macro_event_allowed = false) {
     return;
 }

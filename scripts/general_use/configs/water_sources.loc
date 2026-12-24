@@ -58,6 +58,7 @@ resizey=100
 resizez=90
 blockrange=no
 ambient=20
+category=well
 
 [mortton_sink]
 name=Sink
@@ -75,6 +76,14 @@ recol5s=30753
 recol5d=15627
 recol6s=31
 recol6d=8526
+length=2
+blockrange=no
+category=watersource
+
+[farm_sink]
+name=Sink
+desc=After working with livestock, why not wash your hands?
+model=loc_8699
 length=2
 blockrange=no
 category=watersource

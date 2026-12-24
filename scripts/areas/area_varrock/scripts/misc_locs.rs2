@@ -1,0 +1,7 @@
+// locs in this file will need to be filtered into appropriate quests/files when working on p2p.
+
+[oploc1,golem_displaycase]
+mes(^mes_members_do_that);
+
+[oploc1,egyptcoffin2]
+mes(^mes_members_do_that);

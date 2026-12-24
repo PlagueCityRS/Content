@@ -1,0 +1,4 @@
+[oplocu,farming_compost_bin_1]
+if (map_members = ^false) {
+    mes(^mes_members_feature);
+}

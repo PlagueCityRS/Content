@@ -1,0 +1,18 @@
+// https://i.imgur.com/WOnAf4Y.png
+[oploc1,bank_deposit_box]
+if_openmain(bank_depositbox);
+inv_transmit(inv, bank_depositbox:com_62);
+if_settab(null, ^tab_wornitems);
+if_settab(null, ^tab_inventory);
+
+[if_close,bank_depositbox]
+if_settab(inventory, ^tab_inventory);
+if_settab(wornitems, ^tab_wornitems);
+inv_stoptransmit(bank_depositbox:com_62);
+
+[inv_button1,bank_depositbox:com_62] @bank_deposit(last_slot, 1);
+[inv_button2,bank_depositbox:com_62] @bank_deposit(last_slot, 5);
+[inv_button3,bank_depositbox:com_62] @bank_deposit(last_slot, 10);
+[inv_button4,bank_depositbox:com_62] @bank_deposit(last_slot, ^max_32bit_int);
+[inv_button5,bank_depositbox:com_62] @bank_deposit(last_slot, null);
+[inv_buttond,bank_depositbox:com_62] inv_movetoslot(inv, inv, last_slot, last_targetslot);

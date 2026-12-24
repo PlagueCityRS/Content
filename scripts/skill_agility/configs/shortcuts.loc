@@ -6,6 +6,7 @@ length=2
 hillskew=yes
 op1=Climb-over
 blockrange=no
+category=stile
 
 [castlecrumbly]
 name=Crumbling wall
@@ -100,3 +101,101 @@ model=floor_steppingstone
 op1=Cross
 active=yes
 category=karamja_stepping_stone
+
+[lumbridge_sc_fencejump]
+name=Fence
+desc=Wooden fencing.
+model=loc_9300
+sharelight=yes
+hillskew=yes
+blockrange=no
+op1=Jump-over
+active=yes
+
+[loc_9299]
+name=Fence
+desc=Ornate railing.
+model=loc_9299
+sharelight=yes
+hillskew=yes
+active=yes
+op1=Squeeze-through
+
+[falador_sc_castlewall_north]
+name=Underwall tunnel
+desc=A tunnel leading under the wall.
+model=loc_9301
+sharelight=yes
+wallwidth=32
+occlude=yes
+op1=Climb-into
+active=yes
+
+[varrock_sc_tunnel_west]
+name=Underwall tunnel
+desc=An underwall tunnel.
+model=loc_9302
+sharelight=yes
+wallwidth=32
+occlude=yes
+op1=Climb-into
+active=yes
+
+[varrock_sc_tunnel_east]
+name=Underwall tunnel
+desc=An underwall tunnel.
+model=loc_9302
+sharelight=yes
+wallwidth=32
+occlude=yes
+op1=Climb-into
+active=yes
+
+[loc_9325]
+name=Crevice
+desc=Just another crack in the wall.
+model=cavern_loc_1418
+sharelight=yes
+hillskew=yes
+active=yes
+op1=Squeeze-through
+
+[lumbridge_sc_stepstone]
+name=Stepping stone
+desc=I can jump from this stepping stone.
+model=floor_steppingstone
+op1=Jump-from
+active=yes
+forcedecor=yes
+offsetx=10
+offsety=0
+offsetz=10
+op1=Jump-onto
+
+[loc_9295]
+name=Obstacle pipe
+desc=A pipe I can squeeze through.
+model=outdoorfurniture_obstical_doublepipe_foranim
+retex1s=wall
+retex1d=mossybricks
+recol2s=6342
+recol2d=5248
+op1=Squeeze-through
+width=2
+
+[alkharid_mine_sc_bottom]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9298
+hillskew=yes
+forcedecor=yes
+active=yes
+op1=Climb
+
+[alkharid_mine_sc_top]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9296
+hillskew=yes
+active=yes
+op1=Climb

@@ -3451,6 +3451,7 @@ recol2s=7366
 recol2d=10434
 recol3s=8423
 recol3d=10434
+category=juvenile_cow
 
 [cow3]
 size=2
@@ -3506,6 +3507,7 @@ recol2s=7366
 recol2d=10434
 recol3s=8423
 recol3d=10434
+category=juvenile_cow
 
 [goblin_unarmed_melee_1]
 name=Goblin
@@ -15257,6 +15259,7 @@ recol2s=7366
 recol2d=10434
 recol3s=8423
 recol3d=10434
+category=juvenile_cow
 
 [farm_rooster]
 name=Rooster

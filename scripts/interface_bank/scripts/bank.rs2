@@ -192,5 +192,5 @@ while ($src ! $dst) {
     }
 }
 
-[oploc1,loc_9722]
-loc_anim(gas);
+// [oploc1,loc_9722]
+// loc_anim(gas);

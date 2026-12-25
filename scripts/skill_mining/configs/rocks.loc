@@ -107,7 +107,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_copperrock1
+// param=macro_gas,macro_copperrock1
 
 [loc_9709]
 name=Rocks
@@ -125,7 +125,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_copperrock1
+// param=macro_gas,macro_copperrock1
 
 [loc_9710]
 name=Rocks
@@ -143,7 +143,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_copperrock1
+// param=macro_gas,macro_copperrock1
 
 [ironrock1]
 name=Rocks
@@ -191,7 +191,7 @@ blockrange=no
 ambient=10
 category=mining_rock_fast
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_ironrock1
+// param=macro_gas,macro_ironrock1
 
 [loc_9718]
 name=Rocks
@@ -209,7 +209,7 @@ blockrange=no
 ambient=10
 category=mining_rock_fast
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_ironrock1
+// param=macro_gas,macro_ironrock1
 
 [loc_9719]
 name=Rocks
@@ -227,7 +227,7 @@ blockrange=no
 ambient=10
 category=mining_rock_fast
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_ironrock1
+// param=macro_gas,macro_ironrock1
 
 [tinrock1]
 name=Rocks
@@ -278,7 +278,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_tinrock1
+// param=macro_gas,macro_tinrock1
 
 [loc_9716]
 name=Rocks
@@ -296,7 +296,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_tinrock1
+// param=macro_gas,macro_tinrock1
 
 [coalrock1]
 name=Rocks
@@ -374,7 +374,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_goldrock1
+// param=macro_gas,macro_goldrock1
 
 [loc_9722]
 name=Rocks
@@ -392,7 +392,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_goldrock1
+// param=macro_gas,macro_goldrock1
 
 [loc_9726]
 name=Rocks
@@ -410,7 +410,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_goldrock1
+// param=macro_gas,macro_goldrock1
 
 [loc_9727]
 name=Rocks
@@ -428,7 +428,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_goldrock1
+// param=macro_gas,macro_goldrock1
 
 [loc_9728]
 name=Rocks
@@ -446,7 +446,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_goldrock1
+// param=macro_gas,macro_goldrock1
 
 [silverrock1]
 name=Rocks
@@ -494,7 +494,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_silverrock1
+// param=macro_gas,macro_silverrock1
 
 [loc_9730]
 name=Rocks
@@ -512,7 +512,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_silverrock1
+// param=macro_gas,macro_silverrock1
 
 [loc_9731]
 name=Rocks
@@ -530,7 +530,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_silverrock1
+// param=macro_gas,macro_silverrock1
 
 [mithrilrock1]
 name=Rocks
@@ -668,7 +668,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_clayrock1
+// param=macro_gas,macro_clayrock1
 
 [loc_9713]
 name=Rocks
@@ -686,7 +686,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_clayrock1
+// param=macro_gas,macro_clayrock1
 
 [loc_9732]
 name=Rocks
@@ -704,7 +704,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_clayrock1
+// param=macro_gas,macro_clayrock1
 
 [loc_9733]
 name=Rocks
@@ -722,7 +722,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_clayrock1
+// param=macro_gas,macro_clayrock1
 
 [loc_9734]
 name=Rocks
@@ -740,7 +740,7 @@ blockrange=no
 ambient=10
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_clayrock1
+// param=macro_gas,macro_clayrock1
 
 [bluriterock]
 name=Rocks

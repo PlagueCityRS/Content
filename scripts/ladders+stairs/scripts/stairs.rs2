@@ -73,7 +73,7 @@ switch_coord (loc_coord) {
     case 1_47_52_11_15 : p_telejump(0_47_52_9_16); // Falador dwarf place
     case 1_47_52_14_4 : p_telejump(0_47_52_12_5); // Falador dwarf place
     case 1_49_53_20_43 : p_telejump(0_49_53_23_43); // Julia house
-    case 1_49_53_41_9 : p_telejump(0_49_53_44_9); // Varrock thief house
+    case 1_49_53_41_9 : p_telejump(0_49_53_44_9); // Varrock wall
     case 1_49_52_52_27 : p_telejump(0_49_52_52_30); // champs guild
     case 1_46_50_22_15 : p_telejump(0_46_50_20_15); // Rimmington House
     case 2_41_73_16_11 : p_telejump(1_41_73_16_9); // Grail castle - level 2

@@ -303,11 +303,7 @@ if_sethide(tutorial_progress:tutorial_rtfm_layer, true);
 [label,tutorial_complete]
 tut_close();
 if_close;
-if_sethide(tutorial_progress:tutorial_progress_overlay, true);
-// todo this no worky :(
-// if_sethide(tutorial_progress:com_21, true);
-// if_sethide(tutorial_progress:com_22, true);
-// if_sethide(tutorial_progress:com_23, true);
+if_openoverlay(null);
 
 %tutorial = ^tutorial_complete;
 

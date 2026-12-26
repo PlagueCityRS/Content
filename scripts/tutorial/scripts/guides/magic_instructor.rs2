@@ -12,7 +12,7 @@ switch_int(%tutorial) {
 
 [label,newbie_magic_instructor_start]
 ~chatplayer("<p,neutral>Hello.");
-~chatnpc("<p,neutral>Good day newcomer.|My name is Terrova.|I'm here to tell you about magic.|Let's start by opening your spell list. ");
+~chatnpc("<p,neutral>Good day, newcomer. My name is Terrova. I'm here|to tell you about Magic. Let's start by opening your|spell list. ");
 if (%tutorial = ^tutorial_exit_chapel) {
     %tutorial = ^tutorial_open_magic_tab;
     ~set_tutorial_progress;
@@ -26,7 +26,7 @@ if (%tutorial = ^tutorial_exit_chapel) {
 // https://youtu.be/Usd2R9PH_bk?t=246
 // https://youtu.be/GNRPeRShDzQ?t=660 can just keep claiming runes until you reach 25.
 [label,newbie_magic_instructor_opened_tab]
-~chatnpc("<p,neutral>Good. This is a list of your spells. Currently you can only cast one offensive spell called Wind Strike. Let's try it out on one of those chickens.");
+~chatnpc("<p,neutral>Good. This is a list of your spells. Currently you can|only cast one offensive spell called Wind Strike. Let's|try it out on one of those chickens.");
 ~newbie_magic_instructor_give_runes;
 // This weirdly comes after giving runes...
 if (%tutorial = ^tutorial_opened_magic_tab) {
@@ -41,14 +41,14 @@ if (inv_total(inv, airrune) >= 25 & inv_total(inv, mindrune) >= 25) {
 }
 
 if (inv_total(inv, airrune) < 25 & inv_total(inv, mindrune) < 25) {
-    ~doubleobjbox(airrune, mindrune, "Terrova gives you some |@blu@Air runes| @bla@and some |@blu@Mind runes!", 200);
+    ~doubleobjbox(airrune, mindrune, "Terrova gives you some @blu@Air runes @bla@and some |@blu@Mind runes!", 200);
     inv_add(inv, airrune, ~newbie_magic_instructor_runes_to_give(airrune));
     inv_add(inv, mindrune, ~newbie_magic_instructor_runes_to_give(mindrune));
 }else if (inv_total(inv, airrune) < 25) {
-    ~objbox(airrune, "Terrova gives you some |@blu@Air runes!", 250, 0, 0);
+    ~objbox(airrune, "Terrova gives you some @blu@Air runes!", 250, 0, 0);
     inv_add(inv, airrune, ~newbie_magic_instructor_runes_to_give(airrune));
 }else if (inv_total(inv, mindrune) < 25) {
-    ~objbox(mindrune, "Terrova gives you some |@blu@Mind runes!", 250, 0, 0);
+    ~objbox(mindrune, "Terrova gives you some @blu@Mind runes!", 250, 0, 0);
     inv_add(inv, mindrune, ~newbie_magic_instructor_runes_to_give(mindrune));
 }
 
@@ -62,7 +62,7 @@ if (calc(25 - $total_runes) >= 5) {
 }
 
 [label,newbie_magic_instructor_successfully_cast_wind_strike]
-~chatnpc("<p,neutral>Well you're all finished here now. I'll give a reasonable number of runes when you leave.");
+~chatnpc("<p,neutral>Well you're all finished here now. I'll give a|reasonable number of runes when you leave.");
 if (%tutorial = ^tutorial_successful_wind_strike) {
     %tutorial = ^newbie_magic_instructor_finished;
 }
@@ -82,6 +82,11 @@ if (%tutorial = ^tutorial_successful_wind_strike) {
 //def_int $duration = ~player_projectile(npc_coord, coord, uid, curse_travel, 31, 31, 61, 16, 0, 128, 5);
 //spotanim_pl(curse_hit, 124, 70);
 //p_delay(4);
+~chatnpc("<p,neutral>When you get to the mainland you will find yourself in|the town of Lumbridge. If you want some ideas on|where to go next, talk to my friend the Lumbridge|Guide. You can't miss him; he's holding a big staff with");
+~chatnpc("<p,neutral>a question mark on the end. He also has a white beard|and carries a rucksack full of scrolls. There are also|many tutors willing to teach you about the many skills|you could learn.");
+~objbox(guide_icon_dummy, "When you get to Lumbridge, look for this icon on your|mini-map. The Lumbridge Guide or one of the other|tutors should be standing near there. The Lumbridge|Guide should be standing slightly to the north-east of", 250, 0, divide(^objbox_height, 2));
+~objbox(guide_icon_dummy, "the castle's courtyard and the others you will find|scattered around Lumbridge.", 250, 0, divide(^objbox_height, 2));
+~chatnpc("<p,neutral>If all else fails, visit the RuneScape website for a whole|chestload of information on quests, skills and minigames|as well as a very good starter's guide.");
 @tutorial_complete;
 
 [label,newbie_magic_instructor_decline_mainland]
@@ -89,7 +94,7 @@ if (%tutorial = ^tutorial_successful_wind_strike) {
 [proc,newbie_magic_instructor_give_runes]
 // check inventory space...
 // There's no inventory full message on OSRS it still shows the interface just no runes are given...
-~doubleobjbox(airrune, mindrune, "Terrova gives you five |@blu@Air runes| @bla@and five |@blu@Mind runes!", 200);
+~doubleobjbox(airrune, mindrune, "Terrova gives you five @blu@Air runes @bla@and five |@blu@Mind runes!", 200);
 inv_add(inv, airrune, 5);
 inv_add(inv, mindrune, 5);
 

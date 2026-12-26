@@ -45,6 +45,7 @@ if_settab(null, ^tab_musicplayer);
 
 ~tutorial_set_active_tabs;
 ~tutorial_set_npc_hints;
+~tutorial_set_progress_overlay;
 
 if (%tutorial = ^newbie_basics_instructor_start) {
     p_telejump(0_48_48_22_34);
@@ -167,6 +168,7 @@ if (%tutorial = 2) {
 } else if (%tutorial = ^brother_noob_open_friends_tab) {
     %tutorial = ^brother_noob_after_friends_tab;
 } else if (%tutorial = ^tutorial_open_magic_tab) {
+    %tutorial_progress_overlay = 20;
     %tutorial = ^tutorial_opened_magic_tab;
     if (npc_find(0_49_48_5_17, newbie_magic_instructor, 10, 0) = true) {
         hint_npc;
@@ -292,11 +294,19 @@ if (stat_base($skill) >= 3) {
 }
 stat_advance($skill, $xp);
 
+[proc,tutorial_set_progress_overlay]
+if_openoverlay(tutorial_progress);
+// todo need to find source for RTFM layer
+// to see how much idle time passes before it pops up, etc.
+if_sethide(tutorial_progress:tutorial_rtfm_layer, true);
+
 [label,tutorial_complete]
 tut_close();
 if_close;
+if_openoverlay(null);
 
 %tutorial = ^tutorial_complete;
+
 p_telejump(0_50_50_22_22);
 
 inv_clear(inv);

@@ -31,11 +31,6 @@ if (%tutorial > ^newbie_survival_instructor_complete) {
     return;
 }
 
-if (inv_total(inv, newbielogs) > 2) {
-    ~mesbox("Perhaps you've got enough logs for now.");
-    return;
-}
-
 if (inv_total(inv, bronze_axe) = 0) {
     ~mesbox("You need an axe to chop this tree.|Talk to the survival expert to get one.");
     return;

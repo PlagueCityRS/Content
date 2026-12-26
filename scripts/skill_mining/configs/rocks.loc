@@ -106,7 +106,7 @@ mapscene=24
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9723
 // param=macro_gas,macro_copperrock1
 
 [loc_9709]
@@ -124,7 +124,7 @@ mapscene=25
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9724
 // param=macro_gas,macro_copperrock1
 
 [loc_9710]
@@ -142,7 +142,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9725
 // param=macro_gas,macro_copperrock1
 
 [ironrock1]
@@ -190,7 +190,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_fast
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9723
 // param=macro_gas,macro_ironrock1
 
 [loc_9718]
@@ -208,7 +208,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_fast
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9724
 // param=macro_gas,macro_ironrock1
 
 [loc_9719]
@@ -226,7 +226,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_fast
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9725
 // param=macro_gas,macro_ironrock1
 
 [tinrock1]
@@ -277,7 +277,25 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9723
+// param=macro_gas,macro_tinrock1
+
+[loc_9715]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_4028
+recol1s=9513
+recol1d=12480
+recol2s=6342
+recol2d=14798
+op1=Mine
+op2=Prospect
+op3=hidden
+mapscene=12
+blockrange=no
+ambient=10
+category=mining_rock_normal
+param=next_loc_stage_mining,loc_9724
 // param=macro_gas,macro_tinrock1
 
 [loc_9716]
@@ -295,7 +313,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9725
 // param=macro_gas,macro_tinrock1
 
 [coalrock1]
@@ -373,7 +391,25 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9723
+// param=macro_gas,macro_goldrock1
+
+[loc_9721]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_4028
+recol1s=9513
+recol1d=12480
+recol2s=6342
+recol2d=31393
+op1=Mine
+op2=Prospect
+op3=hidden
+mapscene=12
+blockrange=no
+ambient=10
+category=mining_rock_normal
+param=next_loc_stage_mining,loc_9724
 // param=macro_gas,macro_goldrock1
 
 [loc_9722]
@@ -391,7 +427,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9725
 // param=macro_gas,macro_goldrock1
 
 [loc_9726]
@@ -409,7 +445,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9735
 // param=macro_gas,macro_goldrock1
 
 [loc_9727]
@@ -427,7 +463,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9736
 // param=macro_gas,macro_goldrock1
 
 [loc_9728]
@@ -445,7 +481,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9737
 // param=macro_gas,macro_goldrock1
 
 [silverrock1]
@@ -493,7 +529,7 @@ mapscene=24
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9735
 // param=macro_gas,macro_silverrock1
 
 [loc_9730]
@@ -511,7 +547,7 @@ mapscene=25
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9736
 // param=macro_gas,macro_silverrock1
 
 [loc_9731]
@@ -529,7 +565,7 @@ mapscene=12
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9737
 // param=macro_gas,macro_silverrock1
 
 [mithrilrock1]
@@ -667,7 +703,25 @@ mapscene=24
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9723
+// param=macro_gas,macro_clayrock1
+
+[loc_9712]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_4028
+recol1s=9513
+recol1d=12480
+recol2s=6342
+recol2d=22025
+op1=Mine
+op2=Prospect
+op3=hidden
+mapscene=25
+blockrange=no
+ambient=10
+category=mining_rock_normal
+param=next_loc_stage_mining,loc_9724
 // param=macro_gas,macro_clayrock1
 
 [loc_9713]
@@ -685,7 +739,7 @@ mapscene=25
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9725
 // param=macro_gas,macro_clayrock1
 
 [loc_9732]
@@ -703,7 +757,7 @@ mapscene=24
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9735
 // param=macro_gas,macro_clayrock1
 
 [loc_9733]
@@ -721,7 +775,7 @@ mapscene=25
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9736
 // param=macro_gas,macro_clayrock1
 
 [loc_9734]
@@ -739,7 +793,7 @@ mapscene=25
 blockrange=no
 ambient=10
 category=mining_rock_normal
-param=next_loc_stage_mining,rocks1
+param=next_loc_stage_mining,loc_9737
 // param=macro_gas,macro_clayrock1
 
 [bluriterock]
@@ -1275,3 +1329,81 @@ resizey=64
 resizez=64
 category=mining_rock_normal
 param=mining_rock_empty,1
+
+[loc_9723]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9723
+recol1s=15854
+recol1d=12480
+mapscene=24
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden
+
+[loc_9724]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9724
+recol1s=15854
+recol1d=12480
+mapscene=25
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden
+
+[loc_9725]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9725
+recol1s=15854
+recol1d=12480
+mapscene=12
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden
+
+[loc_9735]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9723
+recol1s=15854
+recol1d=12579
+mapscene=24
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden
+
+[loc_9736]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9724
+recol1s=15854
+recol1d=12579
+mapscene=25
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden
+
+[loc_9737]
+name=Rocks
+desc=A rocky outcrop.
+model=loc_9725
+recol1s=15854
+recol1d=12579
+mapscene=12
+blockrange=no
+ambient=10
+op1=Mine
+op2=Prospect
+op3=hidden

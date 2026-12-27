@@ -258,7 +258,6 @@ recol1d=13741
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks2
 param=macro_gas,macro_tinrock2
-category=mining_rock_normal
 param=next_loc_stage_mining,rocks1
 param=macro_gas,macro_tinrock1
 
@@ -1342,6 +1341,8 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1
 
 [loc_9724]
 name=Rocks
@@ -1355,6 +1356,8 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1
 
 [loc_9725]
 name=Rocks
@@ -1368,6 +1371,8 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1
 
 [loc_9735]
 name=Rocks
@@ -1381,6 +1386,8 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1
 
 [loc_9736]
 name=Rocks
@@ -1394,6 +1401,8 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1
 
 [loc_9737]
 name=Rocks
@@ -1407,3 +1416,5 @@ ambient=10
 op1=Mine
 op2=Prospect
 op3=hidden
+category=mining_rock_normal
+param=mining_rock_empty,1

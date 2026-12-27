@@ -48,6 +48,11 @@ if (~in_tutorial_island(coord) = true) {
         ~mesbox("You need a hammer to work the metal with.|Talk to the mining instructor to get one");
         return;
     }
+
+    if (%tutorial < ^newbie_mining_instructor_finished) {
+        ~tutorialstep("Smithing a dagger.", "Now you have the smithing menu open. You will see a list of all|the things you can make. Only the dagger can be made at your|skill level, this is shown by the white text under it. You'll need|to select the dagger to continue.");
+        // return;
+    }
 }
 
 if(loc_type = doric_anvil) {

@@ -12,8 +12,8 @@ switch_int(%tutorial) {
 }
 
 [label,newbie_survival_instructor_start]
-~chatnpc("<p,neutral>Hello there newcomer. My name is Brynna. My job|is to teach you a few survival tips and tricks.|First off we're going to start with the most|basic survival skill of all; making a fire.");
-~doubleobjbox(tinderbox, bronze_axe, "The Survival Guide gives you a|@blu@Tinderbox@bla@|and a|@blu@Bronze Hatchet!", 200);
+~chatnpc("<p,neutral>Hello there newcomer. My name is Brynna. My job is|to teach you a few survival tips and tricks. First off|we're going to start with the most basic survival skill of|all; making a fire.");
+~doubleobjbox(tinderbox, bronze_axe, "The Survival Guide gives you a @blu@Tinderbox@bla@ and a|@blu@Bronze Axe@bla@!", 200);
 %tutorial = ^newbie_survival_instructor_open_inventory;
 ~tutorial_step_view_inventory;
 
@@ -32,18 +32,18 @@ switch_int(%tutorial) {
 if (~tutorial_has_obj_on_person(bronze_axe) = false & inv_total(inv, tinderbox) < 1) {
     inv_add(inv, bronze_axe, 1);
     inv_add(inv, tinderbox, 1);
-    ~doubleobjbox(tinderbox, bronze_axe, "The Survival Guide gives you a|@blu@Tinderbox@bla@|and a|@blu@Bronze Hatchet!", 200);
+    ~doubleobjbox(tinderbox, bronze_axe, "The Survival Guide gives you a @blu@Tinderbox@bla@ and a|@blu@Bronze Axe@bla@!", 200);
 } else if (~tutorial_has_obj_on_person(bronze_axe) = false) {
     inv_add(inv, bronze_axe, 1);
-    ~objbox(bronze_axe, "The Survival Guide gives you a|@blu@Bronze Hatchet!", 250, 0, 0);
+    ~objbox(bronze_axe, "The Survival Guide gives you a @blu@Bronze Axe@bla@!", 250, 0, 0);
 }else if (inv_total(inv, tinderbox) < 1) {
     inv_add(inv, tinderbox, 1);
-    ~objbox(tinderbox, "The Survival Guide gives you a|@blu@Tinderbox!", 250, 0, 0);
+    ~objbox(tinderbox, "The Survival Guide gives you a @blu@Tinderbox@bla@!", 250, 0, 0);
 }
 
 if (%tutorial > ^newbie_survival_instructor_open_skill_menu & inv_total(inv, net) < 1) {
     inv_add(inv, net, 1);
-    ~objbox(net, "The Survival Guide gives you a|@blu@Net!", 250, 0, divide(^objbox_height, 2));
+    ~objbox(net, "The Survival Guide gives you a @blu@Net@bla@!", 250, 0, divide(^objbox_height, 2));
 }
 
 // Used later for OSRS so we'll leave it.
@@ -61,14 +61,15 @@ if (inv_total(inv, net) < 1 & inv_freespace(inv) > 0) {
 }
 
 [label,newbie_survival_instructor_fishing]
-~chatnpc("<p,neutral>There's nothing like a good fire to warm the bones.|Next thing is getting food in our bellies.|We'll need something to cook. There are shrimp|in the pond there. So let's catch and cook some.");
+%tutorial_progress_overlay = 3;
+~chatnpc("<p,neutral>There's nothing like a good fire to warm the bones.|Next thing is getting food in our bellies. We'll need|something to cook. There are shrimp in the pond there.|So let's catch and cook some.");
 if (npc_findexact(0_48_48_29_20, 0_48_48_newbiefishing) = true) {
     hint_npc;
 }
 inv_add(inv, net, 1);
 %tutorial = ^newbie_survival_instructor_fish_shrimps;
 ~tutorial_step_catch_shrimp;
-~objbox(net, "The Survival Guide gives you a|@blu@Net!", 250, 0, divide(^objbox_height, 2));
+~objbox(net, "The Survival Guide gives you a @blu@Net@bla@!", 250, 0, divide(^objbox_height, 2));
 ~newbie_survival_instructor_replace_items;
 
 // https://youtu.be/TSx2-jjPeIs?t=31
@@ -116,7 +117,7 @@ switch_int($choice) {
 //~chatnpc("<p,neutral>Every skill is listed in the skills menu. Here you can see what your current levels are and how much experience you have.");
 ~chatnpc("<p,neutral>As you move your mouse over any of the icons here, look at the bottom of the menu and you will see the exact amount of experience you have and how much is needed to get to the next level.");
 // Re-enable this line when we get skill menus.
-//~chatnpc("<p,neutral>You can also click on a skill to open the relevant skillguide. In the skillguide, you can see all of the unlocks available in that skill. ");
+~chatnpc("<p,neutral>You can also click on a skill to open the relevant skillguide. In the skillguide, you can see all of the unlocks available in that skill. ");
 
 [proc,survival_recap_woodcutting]
 ~chatplayer("<p,neutral>Tell me about Woodcutting again.");

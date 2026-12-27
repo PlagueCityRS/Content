@@ -1,2 +1,6 @@
 [tutorial]
 scope=perm
+
+[tutorial_progress_overlay]
+transmit=yes
+scope=perm

@@ -17,7 +17,7 @@ if (%tutorial < ^newbie_mining_instructor_before_smelt_bronze_bar) {
     return;
 }
 // https://youtu.be/Quwc_TfPW8Q?si=4EbytLyuAdOxaxhv&t=269
-~mesbox("This is a furnace for smelting metal. To use it simply click on the ore you wish to smelt then click on the furnace you would like to use.");
+~mesbox("This is a furnace for smelting metal. To use it simply click on the|ore you wish to smelt then click on the furnace you would like to|use.");
 
 [label,tut_smelting]
 

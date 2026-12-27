@@ -37,7 +37,7 @@ inv_add(inv, tin_ore, 1);
 [proc,tut_mining](string $ore_name)(boolean)
 if (%tutorial < ^newbie_mining_instructor_mining_start) {
     anim(null, 0);
-    ~mesbox("You are not ready to mine yet.|Please follow the tutorial and you'll be mining in no time.");
+    ~mesbox("You are not ready to mine yet. Please follow the tutorial and You'll|be mining in no time.");
     return(false);
 }
 

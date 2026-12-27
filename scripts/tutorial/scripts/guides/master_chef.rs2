@@ -8,8 +8,8 @@ switch_int(%tutorial) {
 
 [label,newbie_cook_instructor_start]
 // https://web.archive.org/web/20051215201825im_/http://runevillage.com/images/rsTutorial13.gif older line breaks
-~chatnpc("<p,neutral>Ah... welcome newcomer. I am Lev, the chef.| It is here I will teach you how to |cook food truly fit for a king.");
-~chatplayer("<p,neutral>I already know how to cook.|Brynna taught me just now.");
+~chatnpc("<p,neutral>Ah... welcome newcomer. I am Lev, the chef. It is here|I will teach you how to cook food truly fit for a king.");
+~chatplayer("<p,neutral>I already know how to cook.  Brynna taught me just|now.");
 ~chatnpc("<p,laugh>HA HA HA HA HA HA! You call THAT cooking?|Some shrimp on an open log fire? Oh no no no... I am|going to teach you the fine art of cooking bread.");
 ~chatnpc("<p,neutral>And no fine meal is complete without good music so|we'll cover that while you're here too.");
 %tutorial = ^newbie_cook_instructor_make_dough;
@@ -36,13 +36,13 @@ switch_int(%tutorial) {
 if (inv_total(inv, newbie_pot_flour) < 1 & inv_total(inv, bucket_water) < 1) {
     inv_add(inv, newbie_pot_flour, 1);
     inv_add(inv, bucket_water, 1);
-    ~doubleobjbox(bucket_water, newbie_pot_flour, "The Cooking Guide gives you a |@blu@Bucket of Water@bla@ |and a|@blu@Pot of Flour!", 200);
+    ~doubleobjbox(bucket_water, newbie_pot_flour, "The Cooking Guide gives you a @blu@Bucket of Water@bla@ and a @blu@Pot of Flour@bla@!", 200);
 } else if (inv_total(inv, newbie_pot_flour) < 1 & inv_total(inv, bucket_water) > 0) {
     inv_add(inv, newbie_pot_flour, 1);
-    ~objbox(newbie_pot_flour, "The Cooking Guide gives you a |@blu@Pot of Flour.", 250, 0, divide(^objbox_height, 2));
+    ~objbox(newbie_pot_flour, "The Cooking Guide gives you a @blu@Pot of Flour@bla@.", 250, 0, divide(^objbox_height, 2));
 } else if (inv_total(inv, bucket_water) < 1 & inv_total(inv, newbie_pot_flour) > 0) {
     inv_add(inv, bucket_water, 1);
-    ~objbox(bucket_water, "The Cooking Guide gives you a|@blu@Bucket of Water.", 250, 0, divide(^objbox_height, 2));
+    ~objbox(bucket_water, "The Cooking Guide gives you a @blu@Bucket of Water@bla@.", 250, 0, divide(^objbox_height, 2));
 }
 
 [label,newbie_cook_instructor_recap]

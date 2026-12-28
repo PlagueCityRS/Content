@@ -413,7 +413,6 @@ stat_advance(crafting, struct_param($struct, productexp));
 // The above video unfortunately waits to long for the display. The message is gone
 // 2009 however.
 // Confirmed, no period at the end. https://i.imgur.com/sCKRVO9.png
-mes("You make <~add_article(struct_param($struct, name))>");
 if(sub($count, 1) < 1) {
     return;
 }

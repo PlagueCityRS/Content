@@ -258,8 +258,6 @@ recol1d=13741
 category=mining_rock_normal
 param=next_loc_stage_mining,rocks2
 param=macro_gas,macro_tinrock2
-param=next_loc_stage_mining,rocks1
-param=macro_gas,macro_tinrock1
 
 [loc_9714]
 name=Rocks

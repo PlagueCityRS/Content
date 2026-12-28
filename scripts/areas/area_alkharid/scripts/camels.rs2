@@ -31,3 +31,4 @@ switch_int(random(3)) {
     case 2 :
     mes("The camel turns its head and glares at you.");
 }
+sound_synth(camel_disgruntled, 1, 0);

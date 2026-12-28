@@ -981,7 +981,7 @@ p_delay(0);
 queue(fade_clear, 2, 0);
 if(stat_random(agility, 150, 300) = false) {
     // strongqueue
-    queue(damage_player, 0, divide(stat(hitpoints), 3)); // 1/3rd of hp
+    strongqueue(damage_player, 0, divide(stat(hitpoints), 3)); // 1/3rd of hp
     anim(m_human_land, 0);
     walktrigger(mm_land_getup);
     ~mesbox("... and fall to the bottom of a very deep cavern!");
@@ -1038,7 +1038,7 @@ if(~mm_wearing_greegree = true) {
     mes("You do not want to do that as a monkey.");
     return;
 }
-queue(damage_player, 0, 1);
+strongqueue(damage_player, 0, 1);
 ~agility_exactmove(agilityarena_dive_player, 20, 1, coord, movecoord(coord, 0, 0, -2), 30, 49, ^exact_south, false);
 p_teleport(0_43_42_51_36);
 

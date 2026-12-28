@@ -2569,37 +2569,37 @@ startbit=26
 endbit=26
 
 [varbit_693]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=2
 
 [varbit_694]
-basevar=xplamp
+basevar=varp_79
 startbit=3
 endbit=5
 
 [varbit_695]
-basevar=xplamp
+basevar=varp_79
 startbit=6
 endbit=8
 
 [varbit_696]
-basevar=xplamp
+basevar=varp_79
 startbit=9
 endbit=11
 
 [varbit_697]
-basevar=xplamp
+basevar=varp_79
 startbit=12
 endbit=14
 
 [varbit_698]
-basevar=xplamp
+basevar=varp_79
 startbit=15
 endbit=17
 
 [varbit_699]
-basevar=xplamp
+basevar=varp_79
 startbit=18
 endbit=31
 
@@ -3494,22 +3494,22 @@ startbit=15
 endbit=19
 
 [varbit_878]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=7
 
 [varbit_879]
-basevar=xplamp
+basevar=varp_79
 startbit=8
 endbit=15
 
 [varbit_880]
-basevar=xplamp
+basevar=varp_79
 startbit=16
 endbit=23
 
 [varbit_881]
-basevar=xplamp
+basevar=varp_79
 startbit=24
 endbit=31
 
@@ -5669,17 +5669,17 @@ startbit=26
 endbit=26
 
 [varbit_1332]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=3
 
 [varbit_1333]
-basevar=xplamp
+basevar=varp_79
 startbit=4
 endbit=7
 
 [varbit_1334]
-basevar=xplamp
+basevar=varp_79
 startbit=8
 endbit=8
 

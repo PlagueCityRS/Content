@@ -191,6 +191,3 @@ while ($src ! $dst) {
         $src = add($src, 1);
     }
 }
-
-[oploc1,loc_9722]
-loc_anim(gas);

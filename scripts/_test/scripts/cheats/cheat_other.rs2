@@ -20,13 +20,13 @@ if (p_finduid(uid) = false) {
 ~player_combat_stat;
 
 [debugproc,hit](int $amount)
-queue(damage_player, 0, $amount);
+strongqueue(damage_player, 0, $amount);
 
 [debugproc,death]
 ~damage_self(999);
 
 [debugproc,damage]
-queue(damage_player, 0, 100);
+strongqueue(damage_player, 0, 100);
 
 [debugproc,wildy]
 mes("Wilderness level: <tostring(~wilderness_level(coord))>");

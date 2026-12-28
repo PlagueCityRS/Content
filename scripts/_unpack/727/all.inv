@@ -401,9 +401,6 @@ stock13=yanillian_hop_seed,10
 stock14=krandorian_hop_seed,10
 stock15=wildblood_hop_seed,10
 
-[skill_guide_prayer]
-size=1
-
 [darkruneshop_crap]
 scope=shared
 size=8

@@ -277,3 +277,6 @@ if (%skill_guide_pages < 7) {
     $page = sub($page, 1);
 }
 @skill_guide(%skill_guide_skill, $page);
+
+[if_close,skill_guide]
+%skill_guide_pages = 0;

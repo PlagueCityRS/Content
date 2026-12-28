@@ -47,7 +47,7 @@ switch_int (%if1) {
     case ^xplamp_woodcutting : @xplamp_confirm(woodcutting);
     case ^xplamp_fletching : @xplamp_confirm(fletching);
 }
-error("case not found for xplamp varp: <tostring(%xplamp)>");
+error("case not found for xplamp: <tostring(%if1)>");
 
 [label,xplamp_select](stat $stat)
 if (map_members = ^false & ~stat_members($stat) = ^true) {
@@ -100,7 +100,7 @@ switch_int ($selection) {
 // sanity check
 if (map_members = ^false & ~stat_members($stat) = ^true) {
     mes("You need to be on a members' world to gain experience in <~stat_name($stat)>.");
-    %xplamp = ^xplamp_none;
+    %if1 = ^xplamp_none;
     return;
 }
 

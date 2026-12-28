@@ -8,7 +8,7 @@ while ($i <= enum_getoutputcount(stats)) {
         if ($stat ! hitpoints) {
             stat_sub($stat, 1, 0);
         } else {
-            queue(damage_player, 0, 1);
+            strongqueue(damage_player, 0, 1);
         }
     }
     $i = calc($i + 1);

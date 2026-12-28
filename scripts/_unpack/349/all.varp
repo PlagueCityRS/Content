@@ -273,6 +273,8 @@ scope=perm
 [macro_evil_bob_var]
 
 [macro_transmit]
+scope=perm
+transmit=yes
 
 [varp_532]
 

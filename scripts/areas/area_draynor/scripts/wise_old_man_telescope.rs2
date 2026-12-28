@@ -70,7 +70,7 @@ if(npc_findexact(0_48_50_16_55, wise_old_man) = true) {
     ~chatnpc("<p,shifty>Oh, do I? Well, why does that interest you?");
 
     // These messages change if you've watched the bank robbery
-    if (testbit(%wise_old_man_misc, ^has_seen_draynor_robbery) = ^true) {
+    if (%wom_bankjob > 1) {
         ~chatplayer("<p,shifty>Well, you robbed a bank, and I bet you're now planning something to do with that Tower!");
         ~chatnpc("<p,neutral>No, no, I'm not planning anything like that again.");
         ~chatplayer("<p,neutral>Well I'll be watching you...");

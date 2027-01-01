@@ -551,6 +551,10 @@
 [command,set_player_op](string $text, int $index, int $primary)
 // info: transform a player into an npc
 [command,p_transmogrify](npc $npc)
+// info: Set a model component's xan, yan, and zoom. 
+[command,if_setangle](component $component, int $xan, int $yan, int $zoom)
+// info: Set a model component's x and y angular velocity. 
+[command,if_setrotation](component $component, int $xAngleSpeed, int $yAngleSpeed)
 
 // Npc ops (2500-2999)
 // info: Get access to the npc if they are in the world

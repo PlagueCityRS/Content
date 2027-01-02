@@ -61912,6 +61912,7 @@ forceapproach=south
 active=yes
 ambient=15
 contrast=10
+category=dairychurn
 
 [dairy_churn_metal]
 name=Dairy churn
@@ -61923,6 +61924,7 @@ forceapproach=south
 active=yes
 ambient=15
 contrast=10
+category=dairychurn
 
 [milk_churn_icon]
 model=floor_invisableicon

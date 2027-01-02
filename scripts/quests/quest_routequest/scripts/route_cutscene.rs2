@@ -74,7 +74,7 @@ npc_add(movecoord($roomcoords, 5, 0, -3), route_radigad_ponfit, 1000);
 // this 2005 guide shows the dialogue in the cutscene without "click here to continue", but by 2007 this is changed
 // meaning the cutscene was probably reworked at some point in 2006-2007 (maybe darkness of hallowvale)
 // the delays and timing here are guessed, cam packets likely need an extra check
-~chatnc_cutscene(nc_name(route_veliaf_hurtz), route_veliaf_hurtz, "<p,angry>Hey, what's that mist coming in through the door!|! TEAM WE HAVE A VAMPIRE IN THE ROOM !");
+~npcchat_nopause(nc_name(route_veliaf_hurtz), route_veliaf_hurtz, "<p,angry>Hey, what's that mist coming in through the door!|! TEAM WE HAVE A VAMPIRE IN THE ROOM !");
 p_delay(3);
 mes("You see a shifting mist enter the room!");
 npc_add(movecoord($roomcoords, -2, 0, -5), route_vanstrom_klause_vamp_misty, 1000);
@@ -97,7 +97,7 @@ cam_lookat($roomcoords, 125, 2, 2);
 // turn facesquare manually
 .npc_facesquare(coord);
 facesquare(.npc_coord);
-~chatnc_cutscene(.npc_name, .npc_type, "<p,angry>Ha...ha...ha...you took me straight to them!");
+~npcchat_nopause(.npc_name, .npc_type, "<p,angry>Ha...ha...ha...you took me straight to them!");
 p_delay(4);
 ~.route_cutscene_say_macro("<p,angry>", "The little dears are going to wonder which side you're on!");
 p_delay(4);
@@ -216,12 +216,12 @@ return (0_54_153_50_45);
 [proc,route_cutscene_say_macro](string $expression, string $text)
 npc_say($text);
 mes("<npc_name> : <$text>");
-~chatnc_cutscene(npc_name, npc_type, "<$expression><$text>");
+~npcchat_nopause(npc_name, npc_type, "<$expression><$text>");
 
 [proc,.route_cutscene_say_macro](string $expression, string $text)
 .npc_say($text);
 mes("<.npc_name> : <$text>");
-~chatnc_cutscene(.npc_name, .npc_type, "<$expression><$text>");
+~npcchat_nopause(.npc_name, .npc_type, "<$expression><$text>");
 
 [proc,bailout_route_cutscene](int $offset_x, int $offset_z)
 cam_reset();

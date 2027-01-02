@@ -1,0 +1,203 @@
+// https://www.youtube.com/watch?v=lISiXnOAoNE
+
+[proc,quiz_entry_point]
+%macro_event_target_coord = coord;
+if_close;
+p_telejump(1_30_74_32_28);
+p_delay(0);
+~macro_events_set_tabs;
+anim(quiz_sit, 0);
+facesquare(movecoord(coord, 0, 0, 1));
+spotanim_map(smokepuff, coord, 124, 0);
+~.sound_area(smokepuff, 0, coord, 7);
+p_delay(2);
+
+[mapzone,0_30_74]
+%macro_event = ^macro_quiz;
+longqueue(start_macro_quiz, 0, 0, ^discard); // not sure if this should block logout or not
+@music_playbyregion(coord);
+
+[mapzoneexit,0_30_74]
+clearqueue(start_macro_quiz);
+~initalltabs;
+~macro_events_varps_reset;
+
+[queue,start_macro_quiz]
+longqueue(start_macro_quiz, 0, 0, ^discard);
+~macro_events_set_tabs;
+anim(quiz_sit, 0);
+facesquare(movecoord(coord, 0, 0, 1));
+p_delay(0);
+%macro_event = ^macro_quiz;
+~npcchat_nopause(nc_name(macro_magneson), macro_magneson,"<p,happy>WELCOME to the GREATEST QUIZ SHOW in the|entire of RuneScape!");
+p_delay(2);
+~npcchat_nopause(nc_name(macro_magneson), macro_magneson,"<p,happy>@dre@O @dbl@D @dre@D @bla@!|@dbl@O @dre@N @dbl@E @bla@!|@dre@O @dbl@U @dre@T @bla@!");
+p_delay(2);
+~npcchat_nopause(nc_name(macro_magneson), macro_magneson,"<p,happy>Please welcome our newest contestant:|@dre@<displayname()>@bla@!|Four questions right, and then you win!|You know the rules, so let's begin!");
+p_delay(4);
+@macro_quiz_ask;
+
+[label,macro_quiz_ask]
+~macro_quiz_random_question;
+if_addresumebutton(macro_quizshow:com_5);
+if_addresumebutton(macro_quizshow:com_6);
+if_addresumebutton(macro_quizshow:com_7);
+p_pausebutton;
+
+def_int $slot = 2;
+switch_component (last_com) {
+    case macro_quizshow:com_5 : $slot = 0;
+    case macro_quizshow:com_6 : $slot = 1;
+}
+
+if ($slot ! %temp) {
+    %macro_event = ^macro_quiz;
+    sound_synth(pillory_wrong, 1, 0);
+    ~npcchat_nopause(nc_name(macro_magneson), macro_magneson, ~macro_quiz_wrong_mes);
+    p_delay(2);
+    @macro_quiz_ask;
+}
+
+switch_int (%macro_event) {
+    case ^macro_quiz : %macro_event = ^macro_quiz_solve_1;
+    case ^macro_quiz_solve_1 : %macro_event = ^macro_quiz_solve_2;
+    case ^macro_quiz_solve_2 : %macro_event = ^macro_quiz_solve_3;
+    case ^macro_quiz_solve_3 : @macro_quiz_reward;
+}
+sound_synth(quiz_correct, 1, 0);
+~npcchat_nopause(nc_name(macro_magneson), macro_magneson, ~macro_quiz_correct_mes);
+p_delay(2);
+@macro_quiz_ask;
+
+[proc,macro_quiz_random_question]
+def_int $same = ~macro_quiz_random_category;
+def_int $other = ~macro_quiz_random_category;
+while ($other = $same) {
+    $other = ~macro_quiz_random_category;
+}
+
+def_obj $same1;
+def_obj $same2;
+$same1, $same2 = ~macro_quiz_category($same);
+
+def_obj $odd1;
+def_obj $odd2;
+$odd1, $odd2 = ~macro_quiz_category($other);
+if (random(2) = 0) {
+    $odd1 = $odd2;
+}
+~macro_quiz_show_question($odd1, $same1, $same2);
+
+[proc,macro_quiz_category](int $category)(obj, obj)
+switch_int ($category) {
+    case 0 : return(macro_quiz_food1, macro_quiz_food2);
+    case 1 : return(macro_quiz_weapon1, macro_quiz_weapon2);
+    case 2 : return(macro_quiz_armour1, macro_quiz_armour2);
+    case 3 : return(macro_quiz_jewel1, macro_quiz_jewel2);
+    case 4 : return(macro_quiz_tool1, macro_quiz_tool2);
+}
+
+// food is the most common, tools the least... maybe? 
+[proc,macro_quiz_random_category]()(int)
+def_int $roll = random(20);
+if ($roll < 10) return(0);
+if ($roll < 13) return(1);
+if ($roll < 16) return(2);
+if ($roll < 19) return(3);
+return(4);
+
+[proc,macro_quiz_show_question](obj $odd, obj $same1, obj $same2)
+%temp = random(3);
+switch_int (%temp) {
+    case 0 : ~macro_quiz_set_objs($odd, $same1, $same2);
+    case 1 : ~macro_quiz_set_objs($same1, $odd, $same2);
+    case default : ~macro_quiz_set_objs($same1, $same2, $odd);
+}
+if_openchat(macro_quizshow);
+
+[proc,macro_quiz_set_objs](obj $left, obj $middle, obj $right)
+if_setobject(macro_quizshow:com_5, $left, 200);
+if_setobject(macro_quizshow:com_6, $middle, 200);
+if_setobject(macro_quizshow:com_7, $right, 200);
+if_setrotation(macro_quizshow:com_5, ~macro_quiz_spin_speed, ~macro_quiz_spin_speed);
+if_setrotation(macro_quizshow:com_6, ~macro_quiz_spin_speed, ~macro_quiz_spin_speed);
+if_setrotation(macro_quizshow:com_7, ~macro_quiz_spin_speed, ~macro_quiz_spin_speed);
+
+[proc,macro_quiz_spin_speed]()(int)
+def_int $speed = 0;
+while ($speed < 7 & $speed > -7) {
+    $speed = ~random_range(-15, 15);
+}
+return($speed);
+
+[label,macro_quiz_reward]
+~music_jingle("boardgames victory");
+~npcchat_nopause(nc_name(macro_magneson), macro_magneson,"<p,happy>@dbl@CONGRATULATIONS@bla@!|You are a @dre@WINNER@bla@!|Please choose your @dbl@PRIZE@bla@!");
+p_delay(2);
+@macro_quiz_choose_prize;
+
+[label,macro_quiz_choose_prize]
+def_int $choice = ~p_choice2_header("1000 Coins", 1, "Mystery Box", 2, "Select Your Prize");
+clearqueue(start_macro_quiz);
+~macro_return_teleport;
+anim(null, 0);
+if ($choice = 1) {
+    inv_add(inv, coins, 1000);
+} else {
+    inv_add(inv, macro_quiz_mystery_box, 1);
+}
+
+[opheld1,macro_quiz_mystery_box]
+inv_del(inv, macro_quiz_mystery_box, 1);
+def_namedobj $reward_obj;
+def_int $reward_amt;
+def_string $reward_mes;
+$reward_obj, $reward_amt, $reward_mes = ~macro_quiz_mystery_box_reward;
+inv_add(inv, $reward_obj, $reward_amt);
+mes($reward_mes);
+
+[proc,macro_quiz_mystery_box_reward]()(namedobj, int, string)
+def_string $str = "Inside the box you find ";
+def_int $rand = random(12);
+if (map_members = ^false) {
+    $rand = random(6);
+}
+
+switch_int ($rand) {
+    case 0 : return(coins, 500, append($str,"500 coins! Excellent!")); // Changed to Well, could have been worse. In 2007+
+    case 1 : return(cabbage, 1, append($str,"a cabbage! Better luck next time!"));
+    case 2 : return(diamond, 1, append($str,"a diamond! Excellent!"));
+    case 3 : return(bucket_empty, 1, append($str,"a bucket! Better luck next time!"));
+    case 4 : return(flier, 1, append($str,"a flier! Better luck next time!"));
+    case 5 : return(steel_platebody, 1, append($str,"a steel platebody! Excellent!"));
+    case 6 : return(old_boot, 1, append($str,"a boot! Better luck next time!"));
+    case 7 : return(onion, 1, append($str,"an onion! Better luck next time!"));
+    case 8 : return(mithril_scimitar, 1, append($str,"a mithril scimitar! Excellent!"));
+    case 9 : return(casket, 1, append($str,"a casket! Excellent!"));
+    case 10 : return(bodyrune, 1, append($str,"a body rune! Better luck next time!"));
+    case 11 : return(naturerune, 20, append($str,"20 nature runes! Excellent!"));
+}
+
+[proc,macro_quiz_correct_mes]()(string)
+switch_int (random(6)) {
+    case 0 : return("<p,happy>DING DING DING!|That's RIGHT! Good for you!|Okay, next question!");
+    case 1 : return("<p,happy>Absolutely RIGHT!|Keep going for the win!|Okay, next question!");
+    case 2 : return("<p,happy>COR-RECT!|Okay, next question!");
+    case 3 : return("<p,happy>Hey, you're good at this!|CORRECT!|Okay, next question!");
+    case 4 : return("<p,happy>Wow, you're a smart one!|You're absolutely RIGHT!|Okay, next question!");
+    case 5 : return("<p,happy>YES!|You're RIGHT!|Okay, next question!");
+}
+
+[proc,macro_quiz_wrong_mes]()(string)
+switch_int (random(10)) {
+    case 0 : return("<p,sad>WRONG!|That's just WRONG!|Okay, next question!");
+    case 1 : return("<p,sad>BZZZZZZZ!|WRONG!|Okay, next question!");
+    case 2 : return("<p,sad>No, you're WRONG!|Okay, next question!");
+    case 3 : return("<p,sad>No, sorry.|Try harder!|Okay, next question!");
+    case 4 : return("<p,sad>Better luck next time!|Okay, next question!");
+    case 5 : return("<p,sad>Nope, that's not it.|Okay, next question!");
+    case 6 : return("<p,sad>Huh...?|Didn't you know that one?|Okay, next question!");
+    case 7 : return("<p,sad>No, no, no...|That's completely WRONG!|Okay, next question!");
+    case 8 : return("<p,sad>WRONG WRONG WRONG!|Okay, next question!");
+    case 9 : return("<p,sad>No.|No, that's not right at all.|Okay, next question!");
+}

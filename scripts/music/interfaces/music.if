@@ -5108,7 +5108,7 @@ text=Frogland
 colour=0xFF0000
 activecolour=0x00FF00
 
-[com_93]
+[the_quizmaster]
 layer=com_0
 type=text
 x=10

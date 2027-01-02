@@ -33,6 +33,13 @@ switch_int ($random_old_man_event) {
         %macro_event = ^macro_maze;
         ~start_macro_maze;
         return;
+    case ^macro_quiz : // Quizmaster
+        npc_say("Hey, <displayname>! It's your lucky day!"); // No bowing for quizmaster event, either according to https://youtu.be/X8nINi7LXdE?si=VxfxmCmzFHE_TPRw&t=710
+        p_delay(1);
+        npc_del;
+        %macro_event = ^macro_quiz;
+        ~quiz_entry_point;
+        return;
     case ^macro_mysterious_old_man : // Gift
         npc_anim(emote_bow, 20);
         npc_say("Greetings <displayname>!");

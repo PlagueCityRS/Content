@@ -14,7 +14,12 @@
 
 ^macro_maze = 8
 
-^macro_freaky_forester = 9
+^macro_quiz = 9
+^macro_quiz_solve_1 = 103
+^macro_quiz_solve_2 = 104
+^macro_quiz_solve_3 = 105
+
+^macro_freaky_forester = 10
 
 ^forester_no_task = 0
 ^forester_task_twotail = 2

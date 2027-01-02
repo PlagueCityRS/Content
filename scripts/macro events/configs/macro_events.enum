@@ -9,7 +9,8 @@ val=5,macro_triffidseed
 val=6,macro_mage
 val=7,macro_mage
 val=8,macro_mage
-val=9,macro_forester_m
+val=9,macro_mage
+val=10,macro_forester_m
 
 [macro_event_zombie_levels]
 inputtype=int

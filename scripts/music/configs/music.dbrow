@@ -1527,6 +1527,13 @@ data=playbutton,music:the_tower
 data=unlock,4,26
 data=track,the tower
 
+[music_The_Quizmaster]
+table=music
+data=name,The Quizmaster
+data=playbutton,music:the_quizmaster
+data=unlock,10,30
+data=track,the quizmaster
+
 [music_Theme]
 table=music
 data=name,Theme

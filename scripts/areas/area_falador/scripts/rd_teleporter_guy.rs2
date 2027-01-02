@@ -1,0 +1,6 @@
+[opnpc1,rd_teleporter_guy] // will need switch-int cases when the quest is written in p2p. dialogue and chatanims from osrs / rsprox
+~chatplayer("<p,neutral>Hello.");
+~chatnpc("<p,happy>What ho, <text_gender("sir", "milady")>.|Spiffing day for a walk in the park, what?");
+~chatplayer("<p,confused>...spiffing?");
+~chatnpc("<p,happy>Absolutely, top-hole!|Well, can't stay and chat all day, dontchaknow!|Ta-ta for now!");
+~chatplayer("<p,confused>Erm... goodbye.");

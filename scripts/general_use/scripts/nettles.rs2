@@ -1,0 +1,27 @@
+[oploc1,nettles]
+@pick_nettles;
+
+[oploc1,nettles1]
+@pick_nettles;
+
+[oploc1,nettles2]
+@pick_nettles;
+
+[oploc1,nettles3]
+@pick_nettles;
+
+[oploc1,nettles4]
+@pick_nettles;
+
+[oploc1,nettles5]
+@pick_nettles;
+
+[oploc1,nettles6]
+@pick_nettles;
+
+[label,pick_nettles] //matches osrs
+if (map_members = ^false) {
+     mes(^mes_members_do_that);
+} else {
+    // Will be updated for P2P launch.
+}

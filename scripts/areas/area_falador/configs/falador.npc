@@ -341,6 +341,42 @@ recol6s=7328
 recol6d=6445
 wanderrange=4
 moverestrict=indoors
+timer=400
+//based on osrs
+
+[makeover_mage_female]
+vislevel=hide
+name=Make-over mage
+desc=Master of the mystical make-over.
+walkanim=human_halberdwalk_f,human_halberdwalk_b,human_halberdwalk_l,human_halberdwalk_r
+readyanim=human_staffready
+op1=Talk-to
+model1=npc_2676
+model2=woman_head_longhair
+model3=npc_2676i2
+model4=woman_torso_basic4
+model5=woman_arms_longsleeves2
+model6=woman_hands_basic
+model7=human_weapons_staff
+model8=obj_4093_womanwear
+model9=woman_feet_basic
+head1=chat_female_head_longhair
+head2=npc_2676_head
+recol1s=6273
+recol1d=14594
+recol2s=14724
+recol2d=8559
+recol3s=11839
+recol3d=7502
+recol4s=30653
+recol4d=5388
+recol5s=8599
+recol5d=6445
+recol6s=7328
+recol6d=6445
+wanderrange=4
+timer=400
+//based on osrs
 
 [sir_vyvin]
 vislevel=hide

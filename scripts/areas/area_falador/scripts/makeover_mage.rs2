@@ -1,4 +1,24 @@
+[ai_timer,makeover_mage] // delays come from rsprox
+npc_anim(human_castentangle_staff, 0); 
+spotanim_npc(curse_impact, 124, 15);
+npc_say("Ooh!");
+npc_changetype(makeover_mage_female, ^max_32bit_int);
+// can switch mode mid-dialogue 
+
+[ai_timer,makeover_mage_female]
+npc_anim(human_castentangle_staff, 0);
+spotanim_npc(curse_impact, 124, 15);
+npc_say("Aha!"); 
+npc_changetype(makeover_mage, ^max_32bit_int);
+ // can switch mode mid-dialogue 
+
 [opnpc1,makeover_mage]
+@makeover_mage_intro;
+
+[opnpc1,makeover_mage_female]
+@makeover_mage_intro;
+
+[label,makeover_mage_intro]
 // https://youtu.be/Jo7pLNCeS_Y?si=jePemLxbhlJYZRid&t=214, try to find a source for 2004 (probably something before Sept 2005)
 ~chatnpc("<p,happy>Hello there! I am known as the make-over mage! I have spent many years researching magics that can change your physical appearance!");
 ~chatnpc("<p,happy>I can alter your physical form for a small fee of only 3000 gold coins! Would you like me to perform my magics upon you?");

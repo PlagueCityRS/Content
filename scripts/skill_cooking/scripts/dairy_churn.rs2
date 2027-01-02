@@ -1,0 +1,12 @@
+[oploc1,dairy_churn]
+@use_dairy_churn;
+
+[oploc1,dairy_churn_metal]
+@use_dairy_churn;
+
+[label,use_dairy_churn] //osrs
+if (map_members = ^false) {
+     mes(^mes_members_feature);
+} else {
+    // Will be updated for P2P launch.
+}

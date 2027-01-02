@@ -48832,6 +48832,7 @@ forceapproach=east
 op1=Milk
 ambient=20
 contrast=20
+category=dairy_cow
 
 [milk_urns]
 name=Milk Urns

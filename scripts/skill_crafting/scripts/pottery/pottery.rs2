@@ -28,7 +28,7 @@ if(loc_type = viking_potteryoven) {
 }
 switch_obj (last_useitem)
 {
-    case bowl_unfired, piedish_unfired, pot_unfired : @fire_pottery(last_useslot);
+    case bowl_unfired, piedish_unfired, pot_unfired, plantpot_unfired : @fire_pottery(last_useslot);
     case default : ~displaymessage(^dm_default);
 }
 
@@ -56,21 +56,32 @@ inv_add(inv, softclay, 1);
 p_delay(1); // 2 ticks
 mes("You now have some soft workable clay.");
 
+// https://www.youtube.com/watch?v=48JsDRNXWAc
+// https://youtu.be/J-IXjDOYqws?t=119
+// https://www.youtube.com/watch?v=WGbO-Xwk8b8&t=226s Pot lid for later
 [label,craft_pottery_interface] 
 def_namedobj $item;
 def_int $count;
-$item, $count = ~skill_multi3(
+$item, $count = ~skill_multi4(
     pot_unfired, 0, 2, 185, "\\n\\n\\n\\nPot",
     piedish_unfired, 0, -4, 190, "\\n\\n\\n\\nPie Dish",
-    bowl_unfired, 0, 0, 200, "\\n\\n\\n\\nBowl"
+    bowl_unfired, 0, 0, 200, "\\n\\n\\n\\nBowl",
+    plantpot_unfired, 0, 0, 190, "\\n\\n\\n\\nPlantpot"
 );
 if ($item = null) {
     ~displaymessage(^dm_default);
     return;
 }
+
+if (oc_members($item) = ^true) {
+    mes(^mes_members_crafting); // osrs
+    return;
+}
+
 def_struct $struct = oc_param($item, crafting_pottery_struct);
 def_string $name = lowercase(oc_name($item));
 def_int $level = struct_param($struct, levelrequire);
+
 if (stat(crafting) < $level) {
     ~objbox($item, "You need a Crafting level of <tostring($level)> to make a <$name>.", 250, 0, divide(^objbox_height, 2));
     return;
@@ -104,15 +115,22 @@ if(sub($count, 1) < 1) {
 def_namedobj $item;
 def_int $count;
 // https://youtu.be/WGbO-Xwk8b8?si=ISoIMVCPIAg37Hp4&t=197 uses unfired objs
-$item, $count = ~skill_multi3(
+$item, $count = ~skill_multi4(
     pot_unfired, 0, 2, 185, "\\n\\n\\n\\nPot",
     piedish_unfired, 0, -4, 190, "\\n\\n\\n\\nPie Dish",
-    bowl_unfired, 0, 0, 200, "\\n\\n\\n\\nBowl"
+    bowl_unfired, 0, 0, 200, "\\n\\n\\n\\nBowl",
+    plantpot_unfired, 0, 0, 190, "\\n\\n\\n\\nPlantpot"
 );
 if ($item = null) {
     ~displaymessage(^dm_default);
     return;
 }
+
+if (oc_members($item) = ^true) {
+    mes(^mes_members_crafting); // osrs
+    return;
+}
+
 def_struct $struct = oc_param($item, crafting_pottery_struct);
 if(inv_total(inv, $item) = 0) {
     ~mesbox("You don't have any <struct_param($struct, pottery_name)> which need firing."); // osrs

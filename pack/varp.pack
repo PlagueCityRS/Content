@@ -77,7 +77,7 @@
 76=scorpcatcher
 77=barcrawl
 78=pk_skull
-79=xplamp
+79=varp_79
 80=druidquest
 81=warning_wilderness_teleport_lever
 82=varp_82
@@ -562,8 +562,8 @@
 561=tzhaar_temp
 562=bankpin_1
 563=bankpin_2
-564=varp_564
-565=varp_565
+564=bankpin_date
+565=bankpin_lockout
 566=farming_growth_data
 567=varp_567
 568=twocats_varbit

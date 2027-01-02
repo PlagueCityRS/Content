@@ -4,6 +4,10 @@
 // create an apnpct trigger for it in this script
 
 [label,player_magic_attack]
+if (npc_category = macro_pheasant) {
+    mes("You don't need to attack any more pheasants, you're allowed to leave.");
+    return;
+}
 if (~npc_is_attackable = false) { // test: wormbrain's special mes shows before if you dont have enough runes to autocast a specific spell
     return;
 }

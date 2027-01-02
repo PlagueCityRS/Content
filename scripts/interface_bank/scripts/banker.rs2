@@ -19,15 +19,16 @@ if (npc_range(coord) > 2) {
 @openbank;
 
 [label,talk_to_banker]
-// todo: Confirm this for 2004.
 ~chatnpcrange("<p,quiz>Good day, how may I help you?");
 
-def_int $option = ~p_choice2("I'd like to access my bank account, please.", 1, "What is this place?", 2);
+def_int $option = ~p_choice3_header("I'd like to access my bank account, please.", 1, "I'd like to check my PIN settings.", 2, "What is this place?", 3, "What would you like to say?");
 switch_int ($option) {
     case 1 :
         ~chatplayer("<p,quiz>I'd like to access my bank account, please.");
         @openbank;
     case 2 :
+        @bankpin_settings_open;
+    case 3 :
         ~chatplayer("<p,neutral>What is this place?");
         ~chatnpcrange("<p,happy>This is a branch of the Bank of RuneScape. We have branches in many towns.");
         $option = ~p_choice2("And what do you do?", 1, "Didn't you used to be called the Bank of Varrock?", 2);

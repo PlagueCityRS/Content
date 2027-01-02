@@ -155,6 +155,17 @@ p_arrivedelay;
 p_arrivedelay;
 ~climb_ladder(0_48_50_46_43, true);
 
+[oploc1,prison_ladder_up]
+p_arrivedelay;
+~climb_ladder(movecoord(coord(), 0, 1, 0), true);
+
+[oploc1,prison_laddertop]
+p_arrivedelay;
+~climb_ladder(movecoord(coord(), 0, -1, 0), false);
+
+[oploc1,prison_trapdoor]
+p_arrivedelay;
+~climb_ladder(movecoord(coord(), 0, -1, 0), false);
 
 [proc,climb_ladder](coord $coord, boolean $up)
 if ($up = true) {

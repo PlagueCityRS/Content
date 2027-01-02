@@ -98,9 +98,7 @@ transmit=yes
 protect=no
 scope=perm
 
-[xplamp]
-transmit=yes
-scope=perm
+[varp_79]
 
 [qp]
 transmit=yes

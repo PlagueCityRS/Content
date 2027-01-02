@@ -1,0 +1,2 @@
+[oploc1,pillory_rotten_tomato_crate] // rotten tomatos were purchasable on f2p at some point per this source. likely coincides with the dec 10, 2007 update to make the duel arena f2p https://www.youtube.com/watch?v=MFv61VW1ttU
+mes(^mes_members_feature);

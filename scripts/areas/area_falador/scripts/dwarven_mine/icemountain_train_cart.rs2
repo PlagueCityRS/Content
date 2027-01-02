@@ -1,0 +1,5 @@
+[oploc1,icemountain_train_cart]
+if(map_members = ^false) { // OSRS
+    mes(^mes_members_do_that);
+    return;
+}

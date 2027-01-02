@@ -421,7 +421,7 @@ if (npc_findexact(movecoord($baseCoord, 17, 0, 14), wom_cutscene_1) = true) {
 
         .npc_del;
         obj_add(movecoord($baseCoord, 20, 0, 12), ashes, 1, 7);
-        obj_add(movecoord($baseCoord, 20, 0, 12), obj_2422, 1, 199);
+        obj_add(movecoord($baseCoord, 20, 0, 12), cert_plainwig, 1, 199);
     }
     p_delay(0);
 
@@ -478,7 +478,7 @@ if (npc_findexact(movecoord($baseCoord, 17, 0, 14), wom_cutscene_1) = true) {
     }
     p_delay(0);
 
-    if (obj_find(movecoord($baseCoord, 20, 0, 12), obj_2422) = true) { // no telegrab anim if partyhat isn't there https://youtu.be/Bxz9429xFMk?si=py-unIVTspYWFSZv&t=26
+    if (obj_find(movecoord($baseCoord, 20, 0, 12), cert_plainwig) = true) { // no telegrab anim if partyhat isn't there https://youtu.be/Bxz9429xFMk?si=py-unIVTspYWFSZv&t=26
         spotanim_npc(telegrab_casting, 92, 0);
         npc_anim(human_casttelegrab, 0);
         projanim_map(movecoord($baseCoord, 18, 0, 14), movecoord($baseCoord, 20, 0, 12), telegrab_travel, 35, 0, 48, 86, 16, 64);
@@ -600,6 +600,6 @@ if (.npc_find(npc_coord, wom_marketguard, 10, 0) = false) {
 }
 npc_settimer(7);
 
-[opobj2,obj_2422]
-inv_del(inv, obj_2422, 1);
+[opobj2,cert_plainwig]
+inv_del(inv, cert_plainwig, 1);
 mes("Please send a bug report to Jagex telling them how you got that hat.");

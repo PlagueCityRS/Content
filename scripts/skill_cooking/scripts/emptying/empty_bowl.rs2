@@ -1,0 +1,7 @@
+[opheld4,bowl_water] @empty_bowl(last_slot);
+
+[label,empty_bowl](int $last_slot)
+inv_setslot(inv, $last_slot, bowl_empty, 1);
+
+// osrs: 
+mes("You empty the contents of the bowl on the floor.");

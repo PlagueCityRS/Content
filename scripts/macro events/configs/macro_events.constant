@@ -14,7 +14,15 @@
 
 ^macro_maze = 8
 
-^macro_lost_and_found = 9
+^macro_freaky_forester = 9
+^macro_lost_and_found = 10
+
+^forester_no_task = 0
+^forester_task_twotail = 2
+^forester_task_threetail = 3
+^forester_task_fourtail = 4
+^forester_complete = 5
+^forester_wrong = 6
 
 ^no_macro_event = 0
 

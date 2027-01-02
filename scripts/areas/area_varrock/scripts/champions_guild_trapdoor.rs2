@@ -1,0 +1,10 @@
+[oploc1,champions_trap_door_closed] // no message for opening the trapdoor: https://www.youtube.com/watch?v=D9m_DUJ7Z_4 
+sound_synth(door_open, 1, 0);
+loc_change(champions_trap_door_open, 500);
+
+[oploc1,champions_trap_door_open]
+mes(^mes_members_feature);
+
+[oploc2,champions_trap_door_open]
+sound_synth(door_open, 1, 0);
+loc_change(champions_trap_door_closed, 500);

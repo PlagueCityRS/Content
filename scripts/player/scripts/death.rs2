@@ -20,6 +20,9 @@ if (~in_castlewars_game(coord) = true) {
 if (~in_castlewars_waitingroom(coord) = true) {
     if (p_finduid(uid) = true) @player_death_castlewars_waitingroom;
 }
+if (~inzone_coord_pair_table(random_event_freaky_forester_zones, coord) = true) {
+    if (p_finduid(uid) = true) @player_death_freaky_forester;
+}
 ~player_death;
 ~music_jingle(death2);
 

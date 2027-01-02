@@ -1,0 +1,234 @@
+[proc,macro_event_freaky_forester_spawn]
+if (~macro_event_kidnap_allowed = false) {
+    ~macro_event_general_spawn(~macro_event_set_random);
+    return;
+}
+def_coord $event_coord = map_findsquare(coord, 1, 1, ^map_findsquare_lineofwalk);
+if ($event_coord = null) {
+    return;
+}
+npc_add($event_coord, macro_forester_m, 10);
+~macro_freaky_forester_kidnap;
+
+[proc,macro_freaky_forester_kidnap]
+spotanim_map(smokepuff, npc_coord, 124, 0);
+sound_synth(smokepuff, 1, 0);
+npc_setmode(playerfollow);
+npc_say("Ah, <displayname>, just the person I need!");
+%macro_event = ^macro_freaky_forester;
+p_delay(1);
+~macro_event_disappear;
+%macro_transmit = ^forester_no_task;
+~macro_event_kidnap(0_40_74_39_41);
+~macro_freaky_forester_talk;
+
+[mapzone,0_40_74]
+%macro_event = ^macro_freaky_forester;
+@music_playbyregion(coord);
+
+[mapzoneexit,0_40_74]
+~macro_events_varps_reset;
+
+[opnpc1,macro_forester_m]
+if (%macro_event ! ^macro_freaky_forester | ~inzone_coord_pair_table(random_event_freaky_forester_zones, coord) = false) {
+    mes("They aren't interested in talking to you.");
+    return;
+}
+~macro_freaky_forester_talk;
+
+[opnpcu,macro_forester_m]
+if ((last_useitem = raw_macro_pheasant_good | last_useitem = raw_macro_pheasant_bad) & %macro_event = ^macro_freaky_forester & ~inzone_coord_pair_table(random_event_freaky_forester_zones, coord) = true) {
+    ~macro_freaky_forester_talk;
+    return;
+}
+~displaymessage(^dm_default);
+
+[proc,macro_freaky_forester_talk]
+if (%macro_transmit = ^forester_no_task) {
+    inv_del(inv, raw_macro_pheasant_good, ^max_32bit_int);
+    inv_del(inv, raw_macro_pheasant_bad, ^max_32bit_int);
+    %macro_transmit = ~random_range(^forester_task_twotail, ^forester_task_fourtail);
+}
+if (%macro_transmit = ^forester_wrong) {
+    if (npc_find(coord, macro_forester_m, 15, 0) = true) {
+        npc_say("Ok, <displayname>, you can leave the area now.");
+    }
+    ~macro_freaky_forester_chat("<p,neutral>Ok, <displayname>, you can leave the area now.");
+    return;
+}
+if (%macro_transmit = ^forester_complete) {
+    if (npc_find(coord, macro_forester_m, 15, 0) = true) {
+        npc_say("Thanks, <displayname>, you may leave the area now.");
+    }
+    ~macro_freaky_forester_chat("<p,neutral>Thanks, <displayname>, you may leave the area now.");
+    return;
+}
+if (inv_total(inv, raw_macro_pheasant_bad) > 0) {
+    inv_del(inv, raw_macro_pheasant_bad, 1);
+    %macro_transmit = ^forester_wrong;
+    ~macro_freaky_forester_chat("<p,neutral>No, that was not what I asked for. I'm afraid I cannot give you a reward this time.");
+    return;
+}
+if (inv_total(inv, raw_macro_pheasant_good) > 0) {
+    inv_del(inv, raw_macro_pheasant_good, 1);
+    %macro_transmit = ^forester_complete;
+    if (npc_find(coord, macro_forester_m, 15, 0) = true) {
+        npc_say("Thanks, <displayname>, you may leave the area now.");
+    }
+    ~macro_freaky_forester_chat("<p,neutral>Thanks, <displayname>, you may leave the area now.");
+    return;
+}
+def_string $tails = "one";
+switch_int (%macro_transmit) {
+    case ^forester_task_twotail : $tails = "two";
+    case ^forester_task_threetail : $tails = "three";
+    case ^forester_task_fourtail : $tails = "four";
+}
+~macro_freaky_forester_chat("<p,neutral>Hey there <displayname>. Can you kill the <$tails> tailed pheasant please. Bring me the raw pheasant when you're done.");
+
+[proc,macro_freaky_forester_chat](string $string)
+if (npc_find(coord, macro_forester_m, 15, 0) = true) {
+    ~chatnpc($string);
+    return;
+}
+~chatnpc_specific("Freaky Forester", macro_forester_m, $string);
+
+[proc,macro_freaky_forester_pheasant_attackable]()(boolean)
+if (%macro_transmit = ^forester_no_task) {
+    return(true);
+}
+if (%macro_transmit = ^forester_complete | %macro_transmit = ^forester_wrong) {
+    mes("You don't need to attack any more pheasants, you're allowed to leave.");
+    return(false);
+}
+if (inv_total(inv, raw_macro_pheasant_good) > 0 | inv_total(inv, raw_macro_pheasant_bad) > 0) {
+    facesquare(npc_coord);
+    mes("You already have a pheasant carcass in your inventory, you don't need to kill");
+    mes("another.");
+    if_settext(message2:mes2a, "You already have a pheasant carcass in your inventory, you don't");
+    if_settext(message2:mes2b, "need to kill another.");
+    if_openchat(message2);
+    p_pausebutton;
+    return(false);
+}
+return(true);
+
+[opobj3,raw_macro_pheasant_good]
+if (inv_total(inv, raw_macro_pheasant_good) > 0 | inv_total(inv, raw_macro_pheasant_bad) > 0) {
+    mes("You already have a pheasant carcass in your inventory.");
+    return;
+}
+@pickup_obj;
+
+[opobj3,raw_macro_pheasant_bad]
+if (inv_total(inv, raw_macro_pheasant_good) > 0 | inv_total(inv, raw_macro_pheasant_bad) > 0) {
+    mes("You already have a pheasant carcass in your inventory.");
+    return;
+}
+@pickup_obj;
+
+[ai_queue2,_macro_pheasant]
+~npc_default_damage(npc_stat(hitpoints));
+
+[ai_queue3,_macro_pheasant]
+gosub(npc_death);
+if (npc_findhero = ^false) {
+    if (finduid(%npc_aggressive_player) = false) {
+        return;
+    }
+}
+if (%macro_event = ^macro_freaky_forester) {
+    if (npc_type = enum(int, npc, macro_pheasants, %macro_transmit)) {
+        obj_add(npc_coord, raw_macro_pheasant_good, 1, ^lootdrop_duration);
+    } else {
+        obj_add(npc_coord, raw_macro_pheasant_bad, 1, ^lootdrop_duration);
+    }
+}
+
+[oploc1,forester_forcewall]
+if (%macro_transmit = ^forester_wrong) {
+    ~macro_freaky_forester_cleanup;
+    queue(macro_freaky_forester_fail_teleport, 0, 0);
+    return;
+}
+if (%macro_transmit ! ^forester_complete) {
+    mes("A supernatural force prevents you from leaving.");
+    return;
+}
+~macro_return_teleport;
+~macro_freaky_forester_cleanup;
+p_delay(1);
+~macro_freaky_forester_reward;
+
+[queue,macro_freaky_forester_fail_teleport]
+~macro_event_fail_teleport;
+p_delay(1);
+~chatnpc_specific("Freaky Forester", macro_forester_m, "<p,neutral>You get no reward; that was the wrong pheasant!");
+mes("You gave the Forester the wrong pheasant, so he did not reward you.");
+
+[proc,macro_freaky_forester_cleanup]
+%macro_transmit = ^forester_no_task;
+inv_del(inv, raw_macro_pheasant_good, ^max_32bit_int);
+inv_del(bank, raw_macro_pheasant_good, ^max_32bit_int);
+inv_del(inv, raw_macro_pheasant_bad, ^max_32bit_int);
+inv_del(bank, raw_macro_pheasant_bad, ^max_32bit_int);
+
+[proc,macro_freaky_forester_reward]
+def_boolean $need_hat = false;
+def_boolean $need_top = false;
+def_boolean $need_legs = false;
+def_int $missing_count = 0;
+if (~obj_gettotal(laderhosen_hat) = 0) {
+    $need_hat = true;
+    $missing_count = add($missing_count, 1);
+}
+if (~obj_gettotal(laderhosen_top) = 0) {
+    $need_top = true;
+    $missing_count = add($missing_count, 1);
+}
+if (~obj_gettotal(laderhosen_legs) = 0) {
+    $need_legs = true;
+    $missing_count = add($missing_count, 1);
+}
+if ($missing_count = 0) {
+    inv_add(inv, coins, 500);
+    ~chatnpc_specific("Freaky Forester", macro_forester_m, "<p,neutral>You get some money for your help, many thanks!");
+    return;
+}
+def_int $pick = random($missing_count);
+def_string $item = "legs";
+def_namedobj $reward = laderhosen_legs;
+if ($need_hat = true) {
+    if ($pick = 0) {
+        $item = "hat";
+        $reward = laderhosen_hat;
+    }
+    $pick = sub($pick, 1);
+}
+if ($need_top = true) {
+    if ($pick = 0) {
+        $item = "top";
+        $reward = laderhosen_top;
+    }
+    $pick = sub($pick, 1);
+}
+inv_add(inv, $reward, 1);
+~chatnpc_specific("Freaky Forester", macro_forester_m, "<p,neutral>You get a lederhosen <$item> as a reward for your help, many thanks!");
+
+[label,player_death_freaky_forester]
+~player_death;
+~music_jingle(death2);
+mes("Oh dear you are dead!");
+~combat_clearqueue;
+clearqueue(player_death);
+buildappearance(worn);
+~prayer_deactivate_all;
+anim(null, 0);
+p_stopaction;
+~stat_reset_all;
+healenergy(10000);
+~clear_pk_skull;
+~clear_poison;
+~update_all(null);
+~initalltabs;
+mes("The power of this special place protects your possessions.");

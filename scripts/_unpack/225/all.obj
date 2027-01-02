@@ -918,8 +918,7 @@ weight=3lb
 members=yes
 tradeable=no
 
-// rename: cert_grip_keys
-[obj_1589]
+[cert_grip_keys]
 name=Pretty girl
 recol1s=2340
 recol1d=25073
@@ -1052,8 +1051,7 @@ recol1d=7400
 members=yes
 tradeable=no
 
-// rename: cert_blondwig
-[obj_2420]
+[cert_blondwig]
 name=Brass monkey
 recol1s=2340
 recol1d=25073
@@ -1067,8 +1065,7 @@ model=inv_robebottoms
 dummyitem=inv_only
 
 
-// rename: cert_skinpaste
-[obj_2425]
+[cert_skinpaste]
 name=Orbital knife
 recol1s=2340
 recol1d=25073
@@ -1081,8 +1078,7 @@ model=inv_robebottoms
 2dxan=572
 dummyitem=inv_only
 
-// rename: cert_ground_charcoal
-[obj_2480]
+[cert_ground_charcoal]
 name=Firestarter
 recol1s=2340
 recol1d=25073
@@ -1108,8 +1104,7 @@ model=inv_robebottoms
 2dxan=572
 dummyitem=inv_only
 
-// rename: cert_newbieshrimp
-[obj_2513]
+[cert_newbieshrimp]
 name=Waste disposal
 recol1s=2340
 recol1d=25073

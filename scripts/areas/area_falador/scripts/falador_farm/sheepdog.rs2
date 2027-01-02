@@ -1,0 +1,25 @@
+[opnpcu,sheepdog]
+switch_obj(last_useitem){
+    case raw_chicken, raw_beef, raw_rat_meat, raw_bear_meat : @meat_message(last_useitem);
+}
+switch_category(oc_category(last_useitem)) {
+    case meat : @meat_message(last_useitem);
+    case bones : @bones_message(last_useitem);
+    case default : mes("The dog doesn't seem interested in that.");
+}
+
+[label,meat_message](obj $obj)
+anim(human_pickupfloor, 0);
+p_delay(0);
+npc_say("Woof woof!");
+inv_del(inv, $obj, 1); 
+~mesbox("You give the dog a nice piece of meat.| It gobbles it up.");
+
+[label,bones_message](obj $obj)
+anim(human_pickupfloor, 0);
+p_delay(0);
+npc_say("Woof woof!");
+inv_del(inv, $obj, 1);
+~mesbox("You give the dog some nice bones.| It happily gnaws on them.");
+
+// matched osrs behavior, can't find an older source to suggest otherwise. will need to update raw meats during p2p release

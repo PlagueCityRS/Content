@@ -1,6 +1,7 @@
 [mapzoneexit,0_45_71]
 ~macro_events_varps_reset;
 ~macro_maze_cleanup;
+~initalltabs;
 
 [mapzone,0_45_71]
 %macro_event = ^macro_maze;
@@ -8,12 +9,14 @@ settimer(macro_maze, 5);
 ~update_macro_maze_progress;
 if_openoverlay(mazetimer);
 // https://youtu.be/LWfcA_C2bJY?si=9sY2pzIesH4AkEjO&t=107 tabs not hidden originally
+// https://www.youtube.com/watch?v=fF2jkRZTSqg tabs were hidden in may '06
+~macro_events_set_tabs;
 //https://youtu.be/yCBpihIGy68?si=CsTkheu7cAfGpjHa&t=13 login inside maze
 @music_playbyregion(coord);
 
 [proc,start_macro_maze]
 def_coord $coord = enum(int, coord, macro_maze_teleports, random(enum_getoutputcount(macro_maze_teleports)));
-%xplamp = 100;
+%macro_transmit = 100;
 %macro_event_target_coord = coord;
 p_telejump($coord);
 ~update_macro_maze_progress;
@@ -28,21 +31,21 @@ cleartimer(macro_maze);
 anim(emote_cheer, 20);
 p_delay(5);
 ~macro_return_teleport;
-if (%xplamp > 0) {
-    ~macro_maze_give_reward(~total_level, %xplamp);
+if (%macro_transmit > 0) {
+    ~macro_maze_give_reward(~total_level, %macro_transmit);
 }
 
 [proc,update_macro_maze_progress]
-if_settext(mazetimer:com_2, "<tostring(%xplamp)>%");
+if_settext(mazetimer:com_2, "<tostring(%macro_transmit)>%");
 
 [proc,macro_maze_cleanup]
 cleartimer(macro_maze);
 if_openoverlay(null);
-%xplamp = 0;
+%macro_transmit = 0;
 
 [timer,macro_maze]
-if (%xplamp > 0) {
-    %xplamp = sub(%xplamp, 1);
+if (%macro_transmit > 0) {
+    %macro_transmit = sub(%macro_transmit, 1);
 }
 ~update_macro_maze_progress;
 
@@ -148,7 +151,7 @@ return($total);
 // https://www.youtube.com/watch?v=yCBpihIGy68
 p_arrivedelay;
 
-if (%xplamp <= 0) {
+if (%macro_transmit <= 0) {
     ~mesbox("Awww, it's empty!");
     return;
 }

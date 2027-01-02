@@ -146,5 +146,6 @@ if (p_finduid(uid) = true) {
 [label,lockemote_terrified]
 if_close;
 if (p_finduid(uid) = true) {
-    ~mesbox("You can't use that emote yet.");
+    // https://github.com/PlagueCityRS/Content/issues/29#issuecomment-7253446083
+    ~mesbox("This emote can be unlocked by doing a Halloween seasonal event.");
 }

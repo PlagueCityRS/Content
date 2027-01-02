@@ -1,0 +1,249 @@
+// Set pin button
+[if_button,bankpin_settings:com_148]
+if (%bankpin_status ! ^bankpin_status_none) {
+    return;
+}
+
+if (~bankpin_ask("Do you really wish to set a PIN on your bank account?", "Yes, I really want a Bank PIN. I will never forget it!", "No, I might forget it!") = false) {
+    ~bankpin_no_changes;
+    return;
+}
+
+if (%bankpin_status = ^bankpin_status_none) {
+    ~bankpin_keypad_open(^bankpin_mode_set_first);
+}
+
+// Change pin button
+[if_button,bankpin_settings:com_151]
+if (%bankpin_status ! ^bankpin_status_set | %bankpin_unlocked = 0) {
+    return;
+}
+
+if (~bankpin_ask("Do you really wish to change your Bank PIN?", "Yes, I am ready for a new one.", "No thanks, I'll stick with my present one.") = false) {
+    ~bankpin_no_changes;
+    return;
+}
+
+if (%bankpin_status = ^bankpin_status_set & %bankpin_unlocked = 1) {
+    ~bankpin_keypad_open(^bankpin_mode_set_first);
+}
+
+// Delete pin button
+[if_button,bankpin_settings:com_152]
+if (%bankpin_status ! ^bankpin_status_set | %bankpin_unlocked = 0) {
+    return;
+}
+
+if (~bankpin_ask("Do you really wish to delete your Bank PIN?", "Yes, I don't need a PIN anymore.", "No thanks, I'd rather keep the extra security.") = false) {
+    ~bankpin_no_changes;
+    return;
+}
+
+if (%bankpin_status ! ^bankpin_status_set | %bankpin_unlocked = 0) {
+    return;
+}
+
+%bankpin_true = 0;
+%bankpin_next = 0;
+%bankpin_date = 0;
+%bankpin_status = ^bankpin_status_none;
+sound_synth(PIN_cancel, 1, 0);
+~bankpin_settings_show;
+~bankpin_msg_clear;
+~bankpin_msg(1, "Your Bank PIN has now");
+~bankpin_msg(2, "been deleted.");
+~bankpin_msg(4, "This means that there");
+~bankpin_msg(5, "is no PIN protection on");
+~bankpin_msg(6, "your bank account.");
+
+// Change delay button
+[if_button,bankpin_settings:com_149]
+~bankpin_change_delay;
+
+// Change delay button (with pin)
+[if_button,bankpin_settings:com_153]
+~bankpin_change_delay;
+
+// Cancel pending pin button
+[if_button,bankpin_settings:com_155]
+if (%bankpin_status ! ^bankpin_status_pending_set) {
+    return;
+}
+
+%bankpin_status = ^bankpin_status_none;
+%bankpin_next = 0;
+%bankpin_date = 0;
+sound_synth(PIN_cancel, 1, 0);
+~bankpin_settings_show;
+~bankpin_msg_clear;
+~bankpin_msg(1, "The PIN you requested");
+~bankpin_msg(2, "has been cancelled.");
+
+[label,bankpin_settings_open]
+~bankpin_update;
+if (%bankpin_status = ^bankpin_status_pending_set & %bankpin_unlocked = 0) {
+    if (~bankpin_pending_confirm = false) {
+        ~bankpin_settings_show;
+        ~bankpin_msg_clear;
+        ~bankpin_msg(1, "The PIN has been");
+        ~bankpin_msg(2, "cancelled and will NOT");
+        ~bankpin_msg(3, "be set.");
+        ~bankpin_msg(5, "You still do not have a");
+        ~bankpin_msg(6, "Bank PIN.");
+        return;
+    }
+}
+
+if ((%bankpin_status = ^bankpin_status_set | %bankpin_status = ^bankpin_status_pending_delete) & %bankpin_unlocked = 0) {
+    ~bankpin_keypad_open(^bankpin_mode_settings);
+    return;
+}
+
+~bankpin_settings_show;
+~bankpin_settings_default_message;
+
+[proc,bankpin_ask](string $question, string $yes, string $no)(boolean)
+if_settext(bankpin_settings:bankpin_warning_text, $question);
+if_settext(bankpin_settings:bankpin_warning_yes, $yes);
+if_settext(bankpin_settings:com_250, $no);
+if_sethide(bankpin_settings:com_240, false);
+if_addresumebutton(bankpin_settings:bankpin_warning_yes);
+if_addresumebutton(bankpin_settings:com_250);
+p_pausebutton;
+if (last_com = bankpin_settings:bankpin_warning_yes) {
+    return(true);
+}
+
+return(false);
+
+[proc,bankpin_no_changes]
+~bankpin_settings_show;
+~bankpin_msg_clear;
+~bankpin_msg(1, "No changes made.");
+
+[proc,bankpin_settings_show]
+~bankpin_settings_no_sound;
+sound_synth(PIN_pending, 1, 0);
+
+[proc,bankpin_settings_no_sound]
+if_openmain(bankpin_settings);
+if_sethide(bankpin_settings:com_240, true);
+if_sethide(bankpin_settings:com_147, true);
+if_sethide(bankpin_settings:com_150, true);
+if_sethide(bankpin_settings:com_154, true);
+
+def_int $delay = ~bankpin_delay_days;
+if_settext(bankpin_settings:com_180, "<tostring($delay)> days");
+
+switch_int (%bankpin_status) {
+    case ^bankpin_status_none :
+        if_settext(bankpin_settings:com_178, "No PIN set");
+        if_sethide(bankpin_settings:com_147, false);
+    case ^bankpin_status_set :
+        if_settext(bankpin_settings:com_178, "You have a PIN");
+        if_sethide(bankpin_settings:com_150, false);
+    case ^bankpin_status_pending_delete :
+        if_settext(bankpin_settings:com_178, "PIN being deleted");
+        if_sethide(bankpin_settings:com_150, false);
+    case ^bankpin_status_pending_set :
+        if_settext(bankpin_settings:com_178, "PIN coming soon");
+        if_sethide(bankpin_settings:com_154, false);
+}
+
+[proc,bankpin_settings_default_message]
+~bankpin_msg_clear;
+switch_int (%bankpin_status) {
+    case ^bankpin_status_pending_set :
+        ~bankpin_msg(1, "You have requested that");
+        ~bankpin_msg(2, "a PIN be set on your bank");
+        ~bankpin_msg(3, "account. This will take");
+        ~bankpin_msg(4, "effect in <~bankpin_time_another>.");
+        ~bankpin_msg(6, "If you wish to cancel this");
+        ~bankpin_msg(7, "PIN, please use the");
+        ~bankpin_msg(8, "button on the left.");
+    case ^bankpin_status_pending_delete :
+        ~bankpin_msg(1, "You have requested that");
+        ~bankpin_msg(2, "your PIN be deleted.");
+        ~bankpin_msg(3, "This will take effect in");
+        ~bankpin_msg(4, "<~bankpin_time_another>.");
+    case default :
+        // https://web.archive.org/web/20060502021530/http://www.runescape.com:80/img/kbase/misc_screenshots/bank_pin.gif
+        ~bankpin_msg(1, "Customers are reminded");
+        ~bankpin_msg(2, "that they should NEVER");
+        ~bankpin_msg(3, "tell anyone their Bank");
+        ~bankpin_msg(4, "PINs or passwords, nor");
+        ~bankpin_msg(5, "should they ever enter");
+        ~bankpin_msg(6, "their PINs on any website");
+        ~bankpin_msg(7, "form.");
+        ~bankpin_msg(9, "Have you read the PIN");
+        ~bankpin_msg(10, "Frequently Asked");
+        ~bankpin_msg(11, "Questions on the");
+        ~bankpin_msg(12, "website?");
+}
+
+[proc,bankpin_change_delay]
+if ((%bankpin_status = ^bankpin_status_set | %bankpin_status = ^bankpin_status_pending_delete) & %bankpin_unlocked = 0) {
+    return;
+}
+
+%bankpin_delay = togglebit(%bankpin_delay, 0);
+def_int $days = ~bankpin_delay_days;
+~bankpin_settings_show;
+~bankpin_msg_clear;
+
+// https://web.archive.org/web/20070221232038/http://haianh.scorpions.cz:80/rune/phprs/image/200701021259_PIN2.png
+if(%bankpin_status = ^bankpin_status_none) {
+    ~bankpin_msg(1, "Your recovery delay has");
+    ~bankpin_msg(2, "now been set to <tostring($days)> days.");
+    ~bankpin_msg(4, "You would have to wait");
+    ~bankpin_msg(5, "this long to delete your");
+    ~bankpin_msg(6, "PIN if you forgot it. But");
+    ~bankpin_msg(7, "you haven't got one...");
+} else {
+    ~bankpin_msg(1, "Your recovery delay has");
+    ~bankpin_msg(2, "now been set to <tostring($days)> days.");
+    ~bankpin_msg(4, "You will have to wait");
+    ~bankpin_msg(5, "this long to delete your");
+    ~bankpin_msg(6, "PIN if you forget it.");
+}
+
+[proc,bankpin_pending_confirm]()(boolean)
+~bankpin_settings_no_sound;
+~bankpin_settings_default_message;
+if (~bankpin_ask("A PIN will be set on your bank account in <~bankpin_time_another>.", "Yes, I asked for this. I want this PIN.", "No, I didn't ask for this. Cancel it.") = true) {
+    %bankpin_unlocked = 1;
+    mes("Your PIN is still pending.");
+    sound_synth(PIN_pending, 1, 0);
+    return(true);
+}
+
+%bankpin_status = ^bankpin_status_none;
+%bankpin_next = 0;
+%bankpin_date = 0;
+mes("The PIN has been cancelled and will NOT be set.");
+mes("You still do not have a Bank PIN.");
+sound_synth(PIN_cancel, 1, 0);
+return(false);
+
+[proc,bankpin_msg_clear]
+def_int $i = 1;
+while ($i <= 12) {
+    ~bankpin_msg($i, "");
+    $i = add($i, 1);
+}
+
+[proc,bankpin_msg](int $line, string $text)
+switch_int ($line) {
+    case 1 : if_settext(bankpin_settings:bankpin_message_1, $text);
+    case 2 : if_settext(bankpin_settings:bankpin_message_2, $text);
+    case 3 : if_settext(bankpin_settings:bankpin_message_3, $text);
+    case 4 : if_settext(bankpin_settings:bankpin_message_4, $text);
+    case 5 : if_settext(bankpin_settings:bankpin_message_5, $text);
+    case 6 : if_settext(bankpin_settings:bankpin_message_6, $text);
+    case 7 : if_settext(bankpin_settings:bankpin_message_7, $text);
+    case 8 : if_settext(bankpin_settings:bankpin_message_8, $text);
+    case 9 : if_settext(bankpin_settings:bankpin_message_9, $text);
+    case 10 : if_settext(bankpin_settings:bankpin_message_10, $text);
+    case 11 : if_settext(bankpin_settings:bankpin_message_11, $text);
+    case 12 : if_settext(bankpin_settings:bankpin_message_12, $text);
+}

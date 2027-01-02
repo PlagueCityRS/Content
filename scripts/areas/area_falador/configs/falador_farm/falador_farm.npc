@@ -1,0 +1,43 @@
+[sheepdog]
+name=Sheepdog
+desc=Farmer-sheep liaison officer. Go on - give the dog a bone!
+readyanim=sittingdog_ready
+vislevel=hide
+model1=npc_2311
+wanderrange=0
+moverestrict=nomove
+
+[farming_shopkeeper_1]
+name=Sarah
+desc=She sells farming equipment.
+walkanim=human_walk_f,human_walk_b,human_walk_l,human_walk_r
+readyanim=human_ready
+op1=Talk-to
+op3=Trade
+vislevel=hide
+model1=woman_head_bun
+model2=woman_torso_apron
+model3=woman_arms_longsleeves
+model4=woman_hands_basic
+model5=woman_legs_longskirt_narrow
+model6=obj_5345_womanwear
+head1=chat_female_head_bun
+recol1s=32735
+recol1d=20973
+recol2s=2340
+recol2d=11526
+recol3s=14724
+recol3d=17736
+recol4s=14801
+recol4d=24075
+recol5s=6273
+recol5d=13603
+category=shop_keeper
+param=owned_shop,farming_shop_1
+param=shop_sell_multiplier,1000
+param=shop_buy_multiplier,700
+param=shop_delta,1
+param=shop_title,Sarah's Farming shop.
+wanderrange=1
+maxrange=1
+members=yes

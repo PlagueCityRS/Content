@@ -1,4 +1,8 @@
-[ai_queue3,_ice_warrior]
+[ai_queue3,_ice_warrior] @ice_warrior_drops;
+[ai_queue3,icewarrior_low_wanderrange] @ice_warrior_drops;
+
+
+[label,ice_warrior_drops]
 gosub(npc_death);
 if (npc_findhero = ^false) {
     return;

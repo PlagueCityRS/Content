@@ -2569,37 +2569,37 @@ startbit=26
 endbit=26
 
 [varbit_693]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=2
 
 [varbit_694]
-basevar=xplamp
+basevar=varp_79
 startbit=3
 endbit=5
 
 [varbit_695]
-basevar=xplamp
+basevar=varp_79
 startbit=6
 endbit=8
 
 [varbit_696]
-basevar=xplamp
+basevar=varp_79
 startbit=9
 endbit=11
 
 [varbit_697]
-basevar=xplamp
+basevar=varp_79
 startbit=12
 endbit=14
 
 [varbit_698]
-basevar=xplamp
+basevar=varp_79
 startbit=15
 endbit=17
 
 [varbit_699]
-basevar=xplamp
+basevar=varp_79
 startbit=18
 endbit=31
 
@@ -3494,22 +3494,22 @@ startbit=15
 endbit=19
 
 [varbit_878]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=7
 
 [varbit_879]
-basevar=xplamp
+basevar=varp_79
 startbit=8
 endbit=15
 
 [varbit_880]
-basevar=xplamp
+basevar=varp_79
 startbit=16
 endbit=23
 
 [varbit_881]
-basevar=xplamp
+basevar=varp_79
 startbit=24
 endbit=31
 
@@ -4087,101 +4087,6 @@ endbit=3
 basevar=tzhaar_temp
 startbit=4
 endbit=4
-
-[bankpin_a]
-basevar=bankpin_1
-startbit=0
-endbit=3
-
-[bankpin_b]
-basevar=bankpin_1
-startbit=4
-endbit=7
-
-[bankpin_c]
-basevar=bankpin_1
-startbit=8
-endbit=11
-
-[bankpin_d]
-basevar=bankpin_1
-startbit=12
-endbit=15
-
-[bankpin_e]
-basevar=bankpin_1
-startbit=16
-endbit=19
-
-[bankpin_f]
-basevar=bankpin_1
-startbit=20
-endbit=23
-
-[bankpin_g]
-basevar=bankpin_1
-startbit=24
-endbit=27
-
-[bankpin_h]
-basevar=bankpin_1
-startbit=28
-endbit=31
-
-[bankpin_i]
-basevar=bankpin_2
-startbit=0
-endbit=3
-
-[bankpin_j]
-basevar=bankpin_2
-startbit=4
-endbit=7
-
-[bankpin_guess]
-basevar=bankpin_2
-startbit=8
-endbit=21
-
-[bankpin_unlocked]
-basevar=bankpin_2
-startbit=22
-endbit=22
-
-[bankpin_counter]
-basevar=bankpin_2
-startbit=23
-endbit=25
-
-[varbit_1010]
-basevar=bankpin_2
-startbit=26
-endbit=28
-
-[varbit_1011]
-basevar=bankpin_2
-startbit=29
-endbit=30
-
-[bankpin_true]
-basevar=villrand
-startbit=0
-endbit=13
-
-[bankpin_next]
-basevar=villrand
-startbit=14
-endbit=27
-
-[bankpin_status]
-basevar=villrand
-startbit=28
-endbit=29
-
-[bankpin_delay]
-basevar=villrand
-startbit=30
-endbit=30
 
 [farming_protection_start]
 basevar=farming_state_temp_2
@@ -5764,17 +5669,17 @@ startbit=26
 endbit=26
 
 [varbit_1332]
-basevar=xplamp
+basevar=varp_79
 startbit=0
 endbit=3
 
 [varbit_1333]
-basevar=xplamp
+basevar=varp_79
 startbit=4
 endbit=7
 
 [varbit_1334]
-basevar=xplamp
+basevar=varp_79
 startbit=8
 endbit=8
 

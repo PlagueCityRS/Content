@@ -191,6 +191,8 @@
 [rcu_pouch_degradation_giant]
 
 [abyssal_warp]
+transmit=yes
+scope=perm
 
 [abyssal_miniquest]
 
@@ -271,6 +273,7 @@
 [macro_evil_bob_var]
 
 [macro_transmit]
+scope=perm
 transmit=yes
 
 [varp_532]
@@ -280,8 +283,6 @@ transmit=yes
 [tai_bwo_villagerchat]
 
 [tbw_cleanup_temp]
-
-[villrand]
 
 [varp_537]
 
@@ -332,14 +333,6 @@ transmit=yes
 [tzhaar_fightpit_remaining]
 
 [tzhaar_temp]
-
-[bankpin_1]
-
-[bankpin_2]
-
-[varp_564]
-
-[varp_565]
 
 [farming_growth_data]
 

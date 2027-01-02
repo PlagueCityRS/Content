@@ -2122,7 +2122,7 @@ frame6=anim_665
 frame1=anim_12597
 frame2=anim_12598
 
-[claw_attack_burst]
+[seq_1674]
 priority=6
 frame1=anim_12693
 frame2=anim_12694

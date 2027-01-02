@@ -106,6 +106,9 @@ if ($rune_count3 > 0) {
 }
 
 [proc,give_spell_xp](dbrow $spell_data)
+if (~inzone_coord_pair_table(random_event_freaky_forester_zones, coord) = true) {
+    return;
+}
 stat_advance(magic, db_getfield($spell_data, magic_spell_table:experience, 0));
 
 // spells that convert one item into another are generalized

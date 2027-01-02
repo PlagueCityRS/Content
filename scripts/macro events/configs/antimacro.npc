@@ -1711,6 +1711,11 @@ recol2d=5314
 recol3s=10570
 recol3d=7298
 param=ent_tree_loc,mm_bush_kharazi_jungle_tree1
+param=ent_anim,seq_1741
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_jungle_tree2]
 name=Jungle Tree
@@ -1723,6 +1728,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1792
 param=ent_tree_loc,mm_bush_kharazi_jungle_tree2
+param=ent_anim,seq_1741
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree1]
 name=Tree
@@ -1737,6 +1747,11 @@ model1=npc_1719
 recol1s=5218
 recol1d=12548
 param=ent_tree_loc,tree
+param=ent_anim,seq_1674
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree2]
 name=Tree
@@ -1751,6 +1766,11 @@ model1=npc_1719
 recol1s=5218
 recol1d=17633
 param=ent_tree_loc,lighttree
+param=ent_anim,seq_1674
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree3]
 name=Tree
@@ -1765,6 +1785,11 @@ model1=npc_1721
 recol1s=5218
 recol1d=12548
 param=ent_tree_loc,tree2
+param=ent_anim,seq_1676
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree1]
 name=Dead tree
@@ -1777,6 +1802,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1722
 param=ent_tree_loc,deadtree1
+param=ent_anim,seq_1678
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree2]
 name=Dead tree
@@ -1791,6 +1821,11 @@ model1=npc_1722
 recol1s=4194
 recol1d=13602
 param=ent_tree_loc,lightdeadtree1
+param=ent_anim,seq_1678
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree3]
 name=Dead tree
@@ -1806,6 +1841,11 @@ recol1d=5218
 recol2s=7296
 recol2d=5218
 param=ent_tree_loc,deadtree2
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree4]
 name=Dead tree
@@ -1821,6 +1861,11 @@ recol1d=3203
 recol2s=6240
 recol2d=3203
 param=ent_tree_loc,deadtree2_swamp
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 // unused ?
 [macro_ent_dead_tree5]
@@ -1832,6 +1877,11 @@ vislevel=hide
 op1=Chop down
 op3=hidden
 model1=npc_1724
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree6]
 name=Dead tree
@@ -1847,6 +1897,11 @@ recol1d=4194
 recol2s=6240
 recol2d=4194
 param=ent_tree_loc,deadtree2_dark
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree7]
 name=Dead tree
@@ -1859,6 +1914,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1728
 param=ent_tree_loc,deadtree3
+param=ent_anim,seq_1682
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree8]
 name=Dead tree
@@ -1872,6 +1932,11 @@ model1=npc_1724
 recol1s=7296
 recol1d=30619
 param=ent_tree_loc,deadtree2_snowy
+param=ent_anim,seq_1680
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 // unused ?
 [macro_ent_dead_tree9]
@@ -1884,6 +1949,11 @@ vislevel=hide
 op1=Chop down
 op3=hidden
 model1=npc_1730
+param=ent_anim,seq_1684
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree10]
 name=Dead tree
@@ -1898,6 +1968,11 @@ model1=npc_1730
 recol1s=4193
 recol1d=5218
 param=ent_tree_loc,deadtree6
+param=ent_anim,seq_1684
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree11]
 name=Dead tree
@@ -1910,6 +1985,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1732
 param=ent_tree_loc,deadtree1_large
+param=ent_anim,seq_1686
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dramen]
 name=Dramen tree
@@ -1922,6 +2002,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1733
 param=ent_tree_loc,dramentree
+param=ent_anim,seq_1688
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_magic]
 name=Magic tree
@@ -1934,6 +2019,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1734
 param=ent_tree_loc,magictree
+param=ent_anim,seq_1690
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_maple]
 name=Maple tree
@@ -1946,6 +2036,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1735
 param=ent_tree_loc,mapletree
+param=ent_anim,seq_1692
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_willow1]
 name=Willow
@@ -1958,6 +2053,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1736
 param=ent_tree_loc,willowtree
+param=ent_anim,seq_1694
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_willow2]
 name=Willow
@@ -1970,6 +2070,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1737
 param=ent_tree_loc,willow_tree2
+param=ent_anim,seq_1696
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_willow3]
 name=Willow
@@ -1982,6 +2087,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1738
 param=ent_tree_loc,willow_tree4
+param=ent_anim,seq_1698
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_oak]
 name=Oak
@@ -1994,6 +2104,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1739
 param=ent_tree_loc,oaktree
+param=ent_anim,seq_1720
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_yew]
 name=Yew
@@ -2006,6 +2121,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1740
 param=ent_tree_loc,yewtree
+param=ent_anim,seq_1700
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_evergreen1]
 name=Evergreen
@@ -2018,6 +2138,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1741
 param=ent_tree_loc,evergreen
+param=ent_anim,seq_1702
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_evergreen2]
 name=Evergreen
@@ -2030,6 +2155,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1742
 param=ent_tree_loc,evergreen_large
+param=ent_anim,seq_1704
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_evergreen3]
 name=Evergreen
@@ -2042,6 +2172,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1743
 param=ent_tree_loc,evergreen_vsnowy_large
+param=ent_anim,seq_1706
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree4]
 name=Tree
@@ -2054,6 +2189,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1744
 param=ent_tree_loc,snowtree1
+param=ent_anim,seq_1708
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_dead_tree12]
 name=Dead tree
@@ -2066,6 +2206,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1745
 param=ent_tree_loc,deadtree_burnt
+param=ent_anim,seq_1710
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_achey]
 name=Achey Tree
@@ -2078,6 +2223,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1746
 param=ent_tree_loc,achey_tree
+param=ent_anim,seq_1712
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree5]
 name=tree1
@@ -2090,6 +2240,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1747
 param=ent_tree_loc,regicide_tree_large
+param=ent_anim,seq_1714
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_tree6]
 name=tree1
@@ -2104,6 +2259,11 @@ op1=Chop down
 op3=hidden
 model1=npc_1747
 param=ent_tree_loc,regicide_tree_small
+param=ent_anim,seq_1714
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_hollow1]
 name=tree1
@@ -2119,6 +2279,11 @@ recol1d=7428
 recol2s=7330
 recol2d=5283
 param=ent_tree_loc,hollow_tree
+param=ent_anim,seq_1716
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_ent_hollow2]
 name=tree1
@@ -2135,6 +2300,11 @@ recol1d=7428
 recol2s=7330
 recol2d=5283
 param=ent_tree_loc,hollow_tree_big
+param=ent_anim,seq_1718
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_mahogany_ent]
 name=Mahogany
@@ -2147,6 +2317,11 @@ op1=Chop down
 op3=hidden
 model1=npc_2534
 param=ent_tree_loc,mahoganytree
+param=ent_anim,seq_2407
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
 
 [macro_teak_ent]
 name=Teak
@@ -2158,3 +2333,8 @@ op1=Chop down
 op3=hidden
 model1=npc_2535
 param=ent_tree_loc,teaktree
+param=ent_anim,seq_2405
+category=macro_event_ent
+wanderrange=0
+moverestrict=nomove
+defaultmode=none
